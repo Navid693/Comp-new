@@ -1,40 +1,4 @@
-﻿Category Path,Product Name,Live Price (Raw),Specifications,Screenshot Path,Page URL,MB,CPU,RAM,Storage,GPU,COLOR,Cooling,PSU,Screen Size,Capacity,Color,Form factor,Form Factor,Size,Resolution,SSD,Aspect Ratio,Curved,Panel Type,Refresh Rate,Response Time,HDR,Stand,Live Price (Formatted)
-Mini PC/MSI PRO DP,PRO DP130 11TH,"32,700,000 تومان","<BR>
-<BR>
-MB: H510
-<BR>
-CPU: i5 11400F
-<BR>
-RAM: 16GB DDR4 (8 G*2)3200MHZ
-<BR>
-Storage: 500GB
-<BR>
-GPU : GeForce GT 1650 4G LP OC",C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\Mini PC\MSI PRO DP\PRO DP130 11TH_Softmenu_14040625.png,https://softmenu.ir/menu/childmenu/childmenu2/3759,H510,i5 11400F,16GB DDR4 (8 G*2)3200MHZ,500GB,GeForce GT 1650 4G LP OC,,,,,,,,,,,,,,,,,,,"32,700,000"
-Mini PC/MSI PRO DP,PRO DP10 13M i5,"34,600,000 تومان","<BR>
-<BR>
-MB: Intel Soc
-<BR>
-CPU: i5 1340P
-<BR>
-RAM: 8GB DDR 4 3200MHZ
-<BR>
-Storage: 500GB
-<BR>
-COLOR: BLACK",C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\Mini PC\MSI PRO DP\PRO DP10 13M i5_Softmenu_14040625.png,https://softmenu.ir/menu/childmenu/childmenu2/3759,Intel Soc,i5 1340P,8GB DDR 4 3200MHZ,500GB,,BLACK,,,,,,,,,,,,,,,,,,"34,600,000"
-Mini PC/MSI PRO DP,PRO DP21 12M i5,"43,500,000 تومان","<BR>
-<BR>
-MB: H610
-<BR>
-CPU: i5 12400
-<BR>
-RAM: 16GB DDR 4 (8G*2) 3200MHZ
-<BR>
-GPU: Intel UHD
-<BR>
-Storage: 500GB SSD M2 PCIE
-<BR>
-COLOR:BLACK
-<BR>",C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\Mini PC\MSI PRO DP\PRO DP21 12M i5_Softmenu_14040625.png,https://softmenu.ir/menu/childmenu/childmenu2/3759,H610,i5 12400,16GB DDR 4 (8G*2) 3200MHZ,500GB SSD M2 PCIE,Intel UHD,BLACK,,,,,,,,,,,,,,,,,,"43,500,000"
+﻿Category Path,Product Name,Live Price (Raw),Specifications,Screenshot Path,Page URL,MB,CPU,RAM,GPU,Storage,Cooling,PSU,COLOR,Screen Size,chipset,VRAM,Aspect Ratio,Curved,Panel Type,Resolution,Refresh Rate,Response Time,HDR,Stand,Panel,GRAPHIC,Display,Color,Size,SSD,Type,SPEAKER,Resoloution,Live Price (Formatted)
 Gaming Desktops/MAG,MAG Infinite S3 13TC,"93,000,000 تومان","<BR>
 <BR>
 MB:H610
@@ -50,7 +14,7 @@ Storage: 1TB SSD NVMe + 2TB HDD
 Cooling: Air cooled
 <BR>
 PSU:500W
-<BR>",C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\Gaming Desktops\MAG\MAG Infinite S3 13TC_Softmenu_14040625.png,https://softmenu.ir/menu/childmenu/childmenu2/3737,H610,13400F,16GB DDR 5 4800MHZ,1TB SSD NVMe + 2TB HDD,RTX 3060,,Air cooled,500W,,,,,,,,,,,,,,,,"93,000,000"
+<BR>",C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\Gaming Desktops\MAG\MAG Infinite S3 13TC_14040628.png,https://softmenu.ir/menu/childmenu/childmenu2/3737,H610,13400F,16GB DDR 5 4800MHZ,RTX 3060,1TB SSD NVMe + 2TB HDD,Air cooled,500W,,,,,,,,,,,,,,,,,,,,,,"93,000,000"
 Gaming Desktops/MAG,MAG INFINITE E1 14TH,"99,000,000 تومان","<BR>
 <BR>
 MB:H610
@@ -65,223 +29,137 @@ Storage: 1TB SSD NVMe
 <BR>
 <BR>
 PSU:500W
-<BR>",C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\Gaming Desktops\MAG\MAG INFINITE E1 14TH_Softmenu_14040625.png,https://softmenu.ir/menu/childmenu/childmenu2/3737,H610,I5-14400F,16GB DDR5,1TB SSD NVMe,RTX 4060 VENTUS 2X 8GB,,,500W,,,,,,,,,,,,,,,,"99,000,000"
-Gaming Notebooks/Bravo,BRAVO 15 C7VFKP,تومان,"<BR>
+<BR>",C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\Gaming Desktops\MAG\MAG INFINITE E1 14TH_14040628.png,https://softmenu.ir/menu/childmenu/childmenu2/3737,H610,I5-14400F,16GB DDR5,RTX 4060 VENTUS 2X 8GB,1TB SSD NVMe,,500W,,,,,,,,,,,,,,,,,,,,,,"99,000,000"
+Mini PC/Asus Nuc,MINI PC NUC 13 PRO KIT NUC13ANKI3,"44,500,000 تومان","<BR>
 <BR>
 <BR>
-CPU: R9-7940HS
+CPU: I3-1315U
 <BR>
-RAM: 16GB DDR5
+RAM: 8GB DDR4 3200MHz
 <BR>
-Storage: 1TB SSD
+GPU: Intel UHD
 <BR>
-GPU: RTX 4060
+Storage: 500GB SSD M2
 <BR>
-Display: 15.6"" FHD 144HZ IPS",C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\Gaming Notebooks\Bravo\BRAVO 15 C7VFKP_Softmenu_14040625.png,https://softmenu.ir/menu/childmenu/childmenu2/6075,,R9-7940HS,16GB DDR5,1TB SSD,RTX 4060,,,,"15.6"" FHD 144HZ IPS",,,,,,,,,,,,,,,N/A
-Gaming Notebooks/Katana,KATANA 15 B13VFK,"126,000,000 تومان","<BR>
+COLOR: BLACK
+<BR>",C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\Mini PC\Asus Nuc\MINI PC NUC 13 PRO KIT NUC13ANKI3_14040628.png,https://softmenu.ir/menu/childmenu/childmenu2/4404,,I3-1315U,8GB DDR4 3200MHz,Intel UHD,500GB SSD M2,,,BLACK,,,,,,,,,,,,,,,,,,,,,"44,500,000"
+Mini PC/Asus Nuc,MINI PC NUC 13 PRO KIT NUC13ANKI5,"58,000,000 تومان","<BR>
 <BR>
 <BR>
-CPU: i7-13620H
+CPU: I5-1340P
 <BR>
-RAM: 16GB DDR5
+RAM: 8GB DDR4 3200MHz
 <BR>
-Storage: 1TB SSD
+Storage: 500GB SSD M2
 <BR>
-GPU: RTX 4060
+COLOR: BLACK
+<BR>",C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\Mini PC\Asus Nuc\MINI PC NUC 13 PRO KIT NUC13ANKI5_14040628.png,https://softmenu.ir/menu/childmenu/childmenu2/4404,,I5-1340P,8GB DDR4 3200MHz,,500GB SSD M2,,,BLACK,,,,,,,,,,,,,,,,,,,,,"58,000,000"
+Mini PC/MSI PRO DP,PRO DP130 11TH,"37,400,000 تومان","<BR>
 <BR>
-Display: 15.6"" FHD 144HZ IPS",C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\Gaming Notebooks\Katana\KATANA 15 B13VFK_Softmenu_14040625.png,https://softmenu.ir/menu/childmenu/childmenu2/6074,,i7-13620H,16GB DDR5,1TB SSD,RTX 4060,,,,"15.6"" FHD 144HZ IPS",,,,,,,,,,,,,,,"126,000,000"
-Gaming Notebooks/Sword,SWORD 16 HX B13VGKG,"194,000,000 تومان","<BR>
+MB: H510
 <BR>
+CPU: i5 11400F
 <BR>
-CPU: i7-13700HX
+RAM: 16GB DDR4 (8 G*2)3200MHZ
 <BR>
-RAM: 32GB DDR5
+Storage: 500GB
 <BR>
-Storage: 1TB SSD
+GPU : GeForce GT 1650 4G LP OC",C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\Mini PC\MSI PRO DP\PRO DP130 11TH_14040628.png,https://softmenu.ir/menu/childmenu/childmenu2/3759,H510,i5 11400F,16GB DDR4 (8 G*2)3200MHZ,GeForce GT 1650 4G LP OC,500GB,,,,,,,,,,,,,,,,,,,,,,,,"37,400,000"
+Mini PC/MSI PRO DP,PRO DP10 13M i5,"52,000,000 تومان","<BR>
 <BR>
-GPU: RTX 4070
+MB: Intel Soc
 <BR>
-Display: 16"" FHD 144HZ IPS",C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\Gaming Notebooks\Sword\SWORD 16 HX B13VGKG_Softmenu_14040625.png,https://softmenu.ir/menu/childmenu/childmenu2/6081,,i7-13700HX,32GB DDR5,1TB SSD,RTX 4070,,,,"16"" FHD 144HZ IPS",,,,,,,,,,,,,,,"194,000,000"
-Gaming Notebooks/Stealth,STEALTH 14 STUDIO A13VF,"137,000,000 تومان","<BR>
+CPU: i5 1340P
 <BR>
+RAM: 8GB DDR 4 3200MHZ
 <BR>
-CPU: i7-13700H
+Storage: 500GB
 <BR>
-RAM: 16GB DDR5
+COLOR: BLACK",C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\Mini PC\MSI PRO DP\PRO DP10 13M i5_14040628.png,https://softmenu.ir/menu/childmenu/childmenu2/3759,Intel Soc,i5 1340P,8GB DDR 4 3200MHZ,,500GB,,,BLACK,,,,,,,,,,,,,,,,,,,,,"52,000,000"
+Mini PC/MSI PRO DP,PRO DP21 12M i5,"45,000,000 تومان","<BR>
 <BR>
-Storage: 1TB SSD
+MB: H610
 <BR>
-GPU: RTX 4060
+CPU: i5 12400
 <BR>
-Display: 14"" QHD 240HZ IPS",C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\Gaming Notebooks\Stealth\STEALTH 14 STUDIO A13VF_Softmenu_14040625.png,https://softmenu.ir/menu/childmenu/childmenu2/6077,,i7-13700H,16GB DDR5,1TB SSD,RTX 4060,,,,"14"" QHD 240HZ IPS",,,,,,,,,,,,,,,"137,000,000"
-Gaming Notebooks/Cyborg,CYBORG 15 A12UDX,"78,000,000 تومان","<BR>
+RAM: 16GB DDR 4 (8G*2) 3200MHZ
 <BR>
+GPU: Intel UHD
 <BR>
-CPU: i7-12620H
+Storage: 500GB SSD M2 PCIE
 <BR>
-RAM: 16GB DDR5
+COLOR:BLACK
+<BR>",C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\Mini PC\MSI PRO DP\PRO DP21 12M i5_14040628.png,https://softmenu.ir/menu/childmenu/childmenu2/3759,H610,i5 12400,16GB DDR 4 (8G*2) 3200MHZ,Intel UHD,500GB SSD M2 PCIE,,,BLACK,,,,,,,,,,,,,,,,,,,,,"45,000,000"
+Mini PC/Cubi,Cubi 5 12 N200,"27,000,000 تومان","<BR>
 <BR>
-Storage: 1TB SSD
+MB: Intel SOC
 <BR>
-GPU: RTX 3050
+CPU: N200
 <BR>
-Display: 15.6"" FHD 144HZ IPS",C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\Gaming Notebooks\Cyborg\CYBORG 15 A12UDX_Softmenu_14040625.png,https://softmenu.ir/menu/childmenu/childmenu2/6073,,i7-12620H,16GB DDR5,1TB SSD,RTX 3050,,,,"15.6"" FHD 144HZ IPS",,,,,,,,,,,,,,,"78,000,000"
-Gaming Notebooks/Cyborg,CYBORG 15 A12UCX,تومان,"<BR>
+RAM: 8GB DDR4 3200MHz
 <BR>
+GPU: Intel UHD
 <BR>
-CPU: i5-12450H
+Storage: 500GB SSD M2
 <BR>
-RAM: 16GB DDR5
+COLOR: BLACK
+<BR>",C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\Mini PC\Cubi\Cubi 5 12 N200_14040628.png,https://softmenu.ir/menu/childmenu/childmenu2/4300,Intel SOC,N200,8GB DDR4 3200MHz,Intel UHD,500GB SSD M2,,,BLACK,,,,,,,,,,,,,,,,,,,,,"27,000,000"
+Mini PC/Cubi,Cubi 5 12 I3,"40,500,000 تومان","<BR>
 <BR>
-Storage: 1TB SSD
+MB: Intel SOC
 <BR>
-GPU: RTX 2050
+CPU: I3 1215U
 <BR>
-Display: 15.6"" FHD 144HZ IPS",C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\Gaming Notebooks\Cyborg\CYBORG 15 A12UCX_Softmenu_14040625.png,https://softmenu.ir/menu/childmenu/childmenu2/6073,,i5-12450H,16GB DDR5,1TB SSD,RTX 2050,,,,"15.6"" FHD 144HZ IPS",,,,,,,,,,,,,,,N/A
-Gaming Notebooks/Cyborg,CYBORG 15 A13VF,"118,000,000 تومان","<BR>
+RAM: 8GB DDR4 3200MHz
 <BR>
+GPU: Intel UHD
 <BR>
-CPU: i7-13620H
+Storage: 500GB SSD M2
 <BR>
-RAM: 16GB DDR5
+COLOR: BLACK
+<BR>",C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\Mini PC\Cubi\Cubi 5 12 I3_14040628.png,https://softmenu.ir/menu/childmenu/childmenu2/4300,Intel SOC,I3 1215U,8GB DDR4 3200MHz,Intel UHD,500GB SSD M2,,,BLACK,,,,,,,,,,,,,,,,,,,,,"40,500,000"
+Mini PC/Cubi,Cubi 5 12 I5,تومان,"<BR>
 <BR>
-Storage: 1TB SSD
+MB: Intel SOC
 <BR>
-GPU: RTX 4060
+CPU: i5-1235u
 <BR>
-Display: 15.6"" FHD 144HZ IPS",C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\Gaming Notebooks\Cyborg\CYBORG 15 A13VF_Softmenu_14040625.png,https://softmenu.ir/menu/childmenu/childmenu2/6073,,i7-13620H,16GB DDR5,1TB SSD,RTX 4060,,,,"15.6"" FHD 144HZ IPS",,,,,,,,,,,,,,,"118,000,000"
-Gaming Notebooks/Cyborg,CYBORG 15 A13VEK,"104,000,000 تومان","<BR>
+RAM: 8GB DDR4 3200MHz
 <BR>
+GPU: Intel UHD
 <BR>
-CPU: i7-13620H
+Storage: 500GB SSD M2
 <BR>
-RAM: 16GB DDR5
+COLOR: BLACK
+<BR>",C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\Mini PC\Cubi\Cubi 5 12 I5_14040628.png,https://softmenu.ir/menu/childmenu/childmenu2/4300,Intel SOC,i5-1235u,8GB DDR4 3200MHz,Intel UHD,500GB SSD M2,,,BLACK,,,,,,,,,,,,,,,,,,,,,N/A
+Mini PC/Maya MD A 12,Maya MD A12 I3,"37,000,000 تومان","<BR>
 <BR>
-Storage: 1TB SSD
+MB: H610
 <BR>
-GPU: RTX 4050
+CPU: I3 12100
 <BR>
-Display: 15.6"" FHD 144HZ IPS",C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\Gaming Notebooks\Cyborg\CYBORG 15 A13VEK_Softmenu_14040625.png,https://softmenu.ir/menu/childmenu/childmenu2/6073,,i7-13620H,16GB DDR5,1TB SSD,RTX 4050,,,,"15.6"" FHD 144HZ IPS",,,,,,,,,,,,,,,"104,000,000"
-Gaming Notebooks/Cyborg,CYBORG 15 AI A1VEK,تومان,"<BR>
+RAM: 8GB DDR 4 3200MHZ
 <BR>
+GPU: Intel UHD
 <BR>
-CPU: Core Ultra 7 155H
+Storage: 500GB SSD M2
 <BR>
-RAM: 16GB DDR5
+COLOR: BLACK
+<BR>",C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\Mini PC\Maya MD A 12\Maya MD A12 I3_14040628.png,https://softmenu.ir/menu/childmenu/childmenu2/3760,H610,I3 12100,8GB DDR 4 3200MHZ,Intel UHD,500GB SSD M2,,,BLACK,,,,,,,,,,,,,,,,,,,,,"37,000,000"
+Mini PC/Maya MD A 12,MAYA MD A12 (H13),تومان,"<BR>
 <BR>
-Storage: 1TB SSD
+MB: H610
 <BR>
-GPU: RTX 4050
+CPU: i5 12400
 <BR>
-Display: 15.6"" FHD 144HZ IPS",C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\Gaming Notebooks\Cyborg\CYBORG 15 AI A1VEK_Softmenu_14040625.png,https://softmenu.ir/menu/childmenu/childmenu2/6073,,Core Ultra 7 155H,16GB DDR5,1TB SSD,RTX 4050,,,,"15.6"" FHD 144HZ IPS",,,,,,,,,,,,,,,N/A
-Gaming Notebooks/Cyborg,CYBORG 15 A13UDX,تومان,"<BR>
+RAM: 8GB DDR 4 3200MHZ
 <BR>
+GPU: Intel UHD
 <BR>
-CPU: i7-13620H
+Storage: 500GB SSD M2
 <BR>
-RAM: 16GB DDR5
-<BR>
-Storage: 1TB SSD
-<BR>
-GPU: RTX 3050
-<BR>
-Display: 15.6"" FHD 144HZ IPS",C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\Gaming Notebooks\Cyborg\CYBORG 15 A13UDX_Softmenu_14040625.png,https://softmenu.ir/menu/childmenu/childmenu2/6073,,i7-13620H,16GB DDR5,1TB SSD,RTX 3050,,,,"15.6"" FHD 144HZ IPS",,,,,,,,,,,,,,,N/A
-Work-Productivity Notebooks/Summit,Summit E13AI EVO A1MTG,"140,000,000 تومان","<BR>
-<BR>
-<BR>
-CPU: Core Ultra 7 155H
-<BR>
-RAM: 32GB LPDDR5
-<BR>
-Storage: 1TB SSD
-<BR>
-GPU: Intel ARC Graphics
-<BR>
-Display: 13.3"" FHD 60HZ IPS",C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\Work-Productivity Notebooks\Summit\Summit E13AI EVO A1MTG_Softmenu_14040625.png,https://softmenu.ir/menu/childmenu/childmenu2/6076,,Core Ultra 7 155H,32GB LPDDR5,1TB SSD,Intel ARC Graphics,,,,"13.3"" FHD 60HZ IPS",,,,,,,,,,,,,,,"140,000,000"
-Work-Productivity Notebooks/Modern,Modern 15 B12MO/i3,تومان,"<BR>
-<BR>
-<BR>
-CPU: I3-1215U
-<BR>
-RAM: 8GB LPDDR4
-<BR>
-Storage: 512GB SSD
-<BR>
-GPU: Intel Iris Xe
-<BR>
-Display: 15.6"" FHD 60HZ",C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\Work-Productivity Notebooks\Modern\Modern 15 B12MO_i3_Softmenu_14040625.png,https://softmenu.ir/menu/childmenu/childmenu2/6072,,I3-1215U,8GB LPDDR4,512GB SSD,Intel Iris Xe,,,,"15.6"" FHD 60HZ",,,,,,,,,,,,,,,N/A
-Work-Productivity Notebooks/Modern,Modern 15 B12MO/i5,"46,000,000 تومان","<BR>
-<BR>
-<BR>
-CPU: I5-1235U
-<BR>
-RAM: 16GB LPDDR4
-<BR>
-Storage: 512GB SSD
-<BR>
-GPU: Intel Iris Xe
-<BR>
-Display: 15.6"" FHD 60HZ",C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\Work-Productivity Notebooks\Modern\Modern 15 B12MO_i5_Softmenu_14040625.png,https://softmenu.ir/menu/childmenu/childmenu2/6072,,I5-1235U,16GB LPDDR4,512GB SSD,Intel Iris Xe,,,,"15.6"" FHD 60HZ",,,,,,,,,,,,,,,"46,000,000"
-Work-Productivity Notebooks/Modern,Modern 15 B12MO/i7,"53,000,000 تومان","<BR>
-<BR>
-<BR>
-CPU: I7-1255U
-<BR>
-RAM: 16GB LPDDR4
-<BR>
-Storage: 512GB SSD
-<BR>
-GPU: Intel Iris Xe
-<BR>
-Display: 15.6"" FHD 60HZ",C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\Work-Productivity Notebooks\Modern\Modern 15 B12MO_i7_Softmenu_14040625.png,https://softmenu.ir/menu/childmenu/childmenu2/6072,,I7-1255U,16GB LPDDR4,512GB SSD,Intel Iris Xe,,,,"15.6"" FHD 60HZ",,,,,,,,,,,,,,,"53,000,000"
-Work-Productivity Notebooks/Modern,Modern 14 C13M,"52,000,000 تومان","<BR>
-<BR>
-<BR>
-CPU: I5-1335U
-<BR>
-RAM: 16GB LPDDR4
-<BR>
-Storage: 512GB SSD
-<BR>
-GPU: INtel Iris Xe
-<BR>
-Display:14"" FHD 60HZ",C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\Work-Productivity Notebooks\Modern\Modern 14 C13M_Softmenu_14040625.png,https://softmenu.ir/menu/childmenu/childmenu2/6072,,I5-1335U,16GB LPDDR4,512GB SSD,INtel Iris Xe,,,,"14"" FHD 60HZ",,,,,,,,,,,,,,,"52,000,000"
-Work-Productivity Notebooks/Modern,Modern 15 H B13M/i7,"70,000,000 تومان","<BR>
-<BR>
-<BR>
-CPU: I7-13700H
-<BR>
-RAM: 16GB LPDDR4
-<BR>
-Storage: 1TB SSD
-<BR>
-GPU: Intel Iris Xe
-<BR>
-Display: 15.6"" FHD 60HZ",C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\Work-Productivity Notebooks\Modern\Modern 15 H B13M_i7_Softmenu_14040625.png,https://softmenu.ir/menu/childmenu/childmenu2/6072,,I7-13700H,16GB LPDDR4,1TB SSD,Intel Iris Xe,,,,"15.6"" FHD 60HZ",,,,,,,,,,,,,,,"70,000,000"
-Work-Productivity Notebooks/Modern,Modern 15 H B13M/i9,"80,000,000 تومان","<BR>
-<BR>
-<BR>
-CPU: I9-13900H
-<BR>
-RAM: 32GB LPDDR4
-<BR>
-Storage: 1TB SSD
-<BR>
-GPU: Intel Iris Xe
-<BR>
-Display: 15.6"" FHD 60HZ",C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\Work-Productivity Notebooks\Modern\Modern 15 H B13M_i9_Softmenu_14040625.png,https://softmenu.ir/menu/childmenu/childmenu2/6072,,I9-13900H,32GB LPDDR4,1TB SSD,Intel Iris Xe,,,,"15.6"" FHD 60HZ",,,,,,,,,,,,,,,"80,000,000"
-Work-Productivity Notebooks/Modern,Modern 15 B12MO,تومان,"<BR>
-<BR>
-<BR>
-CPU: I5-1235U
-<BR>
-RAM: 8GB LPDDR4
-<BR>
-Storage: 512GB SSD
-<BR>
-GPU: INtel Iris Xe
-<BR>
-Display:15.6"" FHD 60HZ",C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\Work-Productivity Notebooks\Modern\Modern 15 B12MO_Softmenu_14040625.png,https://softmenu.ir/menu/childmenu/childmenu2/6072,,I5-1235U,8GB LPDDR4,512GB SSD,INtel Iris Xe,,,,"15.6"" FHD 60HZ",,,,,,,,,,,,,,,N/A
+COLOR: BLACK
+<BR>",C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\Mini PC\Maya MD A 12\MAYA MD A12 (H13)_14040628.png,https://softmenu.ir/menu/childmenu/childmenu2/3760,H610,i5 12400,8GB DDR 4 3200MHZ,Intel UHD,500GB SSD M2,,,BLACK,,,,,,,,,,,,,,,,,,,,,N/A
 Gaming Notebooks/Thin,THIN 15 B13UC/i7,"80,000,000 تومان","<BR>
 <BR>
 <BR>
@@ -293,7 +171,7 @@ Storage: 1TB SSD
 <BR>
 GPU: RTX 3050
 <BR>
-Display: 15.6"" FHD 144HZ IPS",C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\Gaming Notebooks\Thin\THIN 15 B13UC_i7_Softmenu_14040625.png,https://softmenu.ir/menu/childmenu/childmenu2/6080,,i7-13620H,16GB DDR5,1TB SSD,RTX 3050,,,,"15.6"" FHD 144HZ IPS",,,,,,,,,,,,,,,"80,000,000"
+Display: 15.6"" FHD 144HZ IPS",C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\Gaming Notebooks\Thin\THIN 15 B13UC_i7_14040628.png,https://softmenu.ir/menu/childmenu/childmenu2/6080,,i7-13620H,16GB DDR5,RTX 3050,1TB SSD,,,,"15.6"" FHD 144HZ IPS",,,,,,,,,,,,,,,,,,,,"80,000,000"
 Gaming Notebooks/Thin,THIN 15 B13UCX,"68,000,000 تومان","<BR>
 <BR>
 <BR>
@@ -305,233 +183,311 @@ Storage: 1TB SSD
 <BR>
 GPU: RTX 2050
 <BR>
-Display: 15.6"" FHD 144HZ IPS",C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\Gaming Notebooks\Thin\THIN 15 B13UCX_Softmenu_14040625.png,https://softmenu.ir/menu/childmenu/childmenu2/6080,,i5-13420H,16GB DDR5,1TB SSD,RTX 2050,,,,"15.6"" FHD 144HZ IPS",,,,,,,,,,,,,,,"68,000,000"
-Storage Devices/MicroSD cards,Ram Maya Micro SD Flash 64,تومان,MSD 64GB,C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\Storage Devices\MicroSD cards\Ram Maya Micro SD Flash 64_Softmenu_14040625.png,https://softmenu.ir/menu/childmenu/childmenu2/3767,,,,,,,,,,,,,,,,,,,,,,,,N/A
-Storage Devices/MicroSD cards,Ram Maya Micro SD Flash 128,تومان,"MSD 128
-128 GB",C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\Storage Devices\MicroSD cards\Ram Maya Micro SD Flash 128_Softmenu_14040625.png,https://softmenu.ir/menu/childmenu/childmenu2/3767,,,,,,,,,,,,,,,,,,,,,,,,N/A
-Storage Devices/MicroSD cards,Ram Maya Micro SD Flash MSD 256,تومان,256GB,C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\Storage Devices\MicroSD cards\Ram Maya Micro SD Flash MSD 256_Softmenu_14040625.png,https://softmenu.ir/menu/childmenu/childmenu2/3767,,,,,,,,,,,,,,,,,,,,,,,,N/A
-Storage Devices/MicroSD cards,Ram Maya Micro SD Flash 512,تومان,512 GB,C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\Storage Devices\MicroSD cards\Ram Maya Micro SD Flash 512_Softmenu_14040625.png,https://softmenu.ir/menu/childmenu/childmenu2/3767,,,,,,,,,,,,,,,,,,,,,,,,N/A
-Storage Devices/External HDDS,CANVIO Flex 1TB,"5,800,000 تومان","<BR>
+Display: 15.6"" FHD 144HZ IPS",C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\Gaming Notebooks\Thin\THIN 15 B13UCX_14040628.png,https://softmenu.ir/menu/childmenu/childmenu2/6080,,i5-13420H,16GB DDR5,RTX 2050,1TB SSD,,,,"15.6"" FHD 144HZ IPS",,,,,,,,,,,,,,,,,,,,"68,000,000"
+Gaming Notebooks/Stealth,STEALTH 14 STUDIO A13VF,"137,000,000 تومان","<BR>
 <BR>
 <BR>
-Capacity: 14TB
-<BR>
-Color: Silver
-<BR>
-Form factor: 2.5""",C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\Storage Devices\External HDDS\CANVIO Flex 1TB_Softmenu_14040625.png,https://softmenu.ir/menu/childmenu/childmenu2/3765,,,,,,,,,,14TB,Silver,"2.5""",,,,,,,,,,,,"5,800,000"
-Storage Devices/External HDDS,CANVIO ADVANCE 1TB,"5,200,000 تومان","<BR>
-<BR>
-<BR>
-Capacity: 1TB
-<BR>
-Color: Black/Red/Beige
-<BR>
-Form factor: 2.5""",C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\Storage Devices\External HDDS\CANVIO ADVANCE 1TB_Softmenu_14040625.png,https://softmenu.ir/menu/childmenu/childmenu2/3765,,,,,,,,,,1TB,Black/Red/Beige,"2.5""",,,,,,,,,,,,"5,200,000"
-Storage Devices/External HDDS,CANVIO Basic 1TB,"4,600,000 تومان","<BR>
-<BR>
-<BR>
-Capacity: 1TB
-<BR>
-Color: Black
-<BR>
-Form factor: 2.5""",C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\Storage Devices\External HDDS\CANVIO Basic 1TB_Softmenu_14040625.png,https://softmenu.ir/menu/childmenu/childmenu2/3765,,,,,,,,,,1TB,Black,"2.5""",,,,,,,,,,,,"4,600,000"
-Storage Devices/External HDDS,CANVIO Basic 2TB,"6,000,000 تومان","<BR>
-<BR>
-<BR>
-Capacity: 2TB
-<BR>
-Color: Black
-<BR>
-Form factor: 2.5""",C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\Storage Devices\External HDDS\CANVIO Basic 2TB_Softmenu_14040625.png,https://softmenu.ir/menu/childmenu/childmenu2/3765,,,,,,,,,,2TB,Black,"2.5""",,,,,,,,,,,,"6,000,000"
-Storage Devices/External HDDS,CANVIO Basic 4TB,"9,900,000 تومان","<BR>
-<BR>
-<BR>
-Capacity: 4TB
-<BR>
-Color: Black
-<BR>
-Form factor: 2.5""",C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\Storage Devices\External HDDS\CANVIO Basic 4TB_Softmenu_14040625.png,https://softmenu.ir/menu/childmenu/childmenu2/3765,,,,,,,,,,4TB,Black,"2.5""",,,,,,,,,,,,"9,900,000"
-Storage Devices/External HDDS,CANVIO READY 4TB,"11,100,000 تومان","<BR>
-<BR>
-<BR>
-Capacity: 4TB
-<BR>
-Color: Black
-<BR>
-Form factor: 2.5""",C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\Storage Devices\External HDDS\CANVIO READY 4TB_Softmenu_14040625.png,https://softmenu.ir/menu/childmenu/childmenu2/3765,,,,,,,,,,4TB,Black,"2.5""",,,,,,,,,,,,"11,100,000"
-Storage Devices/External HDDS,CANVIO GAMING 1TB,"5,500,000 تومان","<BR>
-<BR>
-<BR>
-Capacity: 1TB
-<BR>
-Color: Black
-<BR>
-Form factor: 2.5""",C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\Storage Devices\External HDDS\CANVIO GAMING 1TB_Softmenu_14040625.png,https://softmenu.ir/menu/childmenu/childmenu2/3765,,,,,,,,,,1TB,Black,"2.5""",,,,,,,,,,,,"5,500,000"
-Storage Devices/External HDDS,CANVIO Flex 4TB,"11,100,000 تومان","<BR>
-<BR>
-<BR>
-Capacity: 4TB
-<BR>
-Color: Silver
-<BR>
-Form Factor: 2.5",C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\Storage Devices\External HDDS\CANVIO Flex 4TB_Softmenu_14040625.png,https://softmenu.ir/menu/childmenu/childmenu2/3765,,,,,,,,,,4TB,Silver,,2.5,,,,,,,,,,,"11,100,000"
-Storage Devices/External HDDS,CANVIO Flex 2TB,"7,300,000 تومان","<BR>
-<BR>
-<BR>
-Capacity: 2TB
-<BR>
-Color: Silver
-<BR>
-Form Factor: 2.5",C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\Storage Devices\External HDDS\CANVIO Flex 2TB_Softmenu_14040625.png,https://softmenu.ir/menu/childmenu/childmenu2/3765,,,,,,,,,,2TB,Silver,,2.5,,,,,,,,,,,"7,300,000"
-Storage Devices/External HDDS,CANVIO GAMING 2TB,"7,000,000 تومان","<BR>
-<BR>
-<BR>
-Capacity: 2TB
-<BR>
-Color: Black
-<BR>
-Form Factor: 2.5",C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\Storage Devices\External HDDS\CANVIO GAMING 2TB_Softmenu_14040625.png,https://softmenu.ir/menu/childmenu/childmenu2/3765,,,,,,,,,,2TB,Black,,2.5,,,,,,,,,,,"7,000,000"
-Storage Devices/External HDDS,CANVIO GAMING 4TB,"10,900,000 تومان","<BR>
-<BR>
-<BR>
-Capacity: 4 TB
-<BR>
-Color: Black
-<BR>
-Form Factor:2.5",C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\Storage Devices\External HDDS\CANVIO GAMING 4TB_Softmenu_14040625.png,https://softmenu.ir/menu/childmenu/childmenu2/3765,,,,,,,,,,4 TB,Black,,2.5,,,,,,,,,,,"10,900,000"
-Storage Devices/External HDDS,Canvio Advance 2TB,"6,500,000 تومان","<BR>
-<BR>
-<BR>
-Capacity: 2TB
-<BR>
-Color: Black
-<BR>
-Form factor: 2.5""",C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\Storage Devices\External HDDS\Canvio Advance 2TB_Softmenu_14040625.png,https://softmenu.ir/menu/childmenu/childmenu2/3765,,,,,,,,,,2TB,Black,"2.5""",,,,,,,,,,,,"6,500,000"
-AIO/MSI,AIO MSI MODERN AM273QP AI 1UM,"93,900,000 تومان","<BR>
-Color: Black
-<BR>
-Size: 27""
-<BR>
-Resolution: QHD (2560X1440)
-<BR>
-CPU: Core 5 Ultra 125H
+CPU: i7-13700H
 <BR>
 RAM: 16GB DDR5
 <BR>
-SSD: 1TB M.2",C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\AIO\MSI\AIO MSI MODERN AM273QP AI 1UM_Softmenu_14040625.png,https://softmenu.ir/menu/childmenu/childmenu2/3741,,Core 5 Ultra 125H,16GB DDR5,,,,,,,,Black,,,"27""",QHD (2560X1440),1TB M.2,,,,,,,,"93,900,000"
-AIO/MSI,AIO MSI MODERN AM272P 1M,"102,500,000 تومان","<BR>
-Color: Black
+Storage: 1TB SSD
 <BR>
-Size: 27""
+GPU: RTX 4060
 <BR>
-Resolution: FHD (1920X1080)
+Display: 14"" QHD 240HZ IPS",C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\Gaming Notebooks\Stealth\STEALTH 14 STUDIO A13VF_14040628.png,https://softmenu.ir/menu/childmenu/childmenu2/6077,,i7-13700H,16GB DDR5,RTX 4060,1TB SSD,,,,"14"" QHD 240HZ IPS",,,,,,,,,,,,,,,,,,,,"137,000,000"
+Gaming Desktops/MPG,MPG Infinite X2 13NUE,"180,000,000 تومان","<BR>
 <BR>
-CPU: Core 7 150U
+MB:Z690
 <BR>
-RAM: 16GB DDR5
+CPU: 13700KF
 <BR>
-SSD: 1TB M.2",C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\AIO\MSI\AIO MSI MODERN AM272P 1M_Softmenu_14040625.png,https://softmenu.ir/menu/childmenu/childmenu2/3741,,Core 7 150U,16GB DDR5,,,,,,,,Black,,,"27""",FHD (1920X1080),1TB M.2,,,,,,,,"102,500,000"
-AIO/MSI,AIO MSI MODERN AM272P 1M,"69,900,000 تومان","<BR>
-Color: White
+RAM: 16GB DDR 5 4800MHZ
 <BR>
-Size: 27""
+GPU: RTX 4070 12 GB GDDR6
 <BR>
-Resolution: FHD (1920X1080)
+Storage: 1TB SSD NVMe + 2TB HDD
 <BR>
-CPU: Core 3 100U
+Cooling: Liquid cooled
 <BR>
-RAM: 8GB DDR5
+PSU:850W
+<BR>",C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\Gaming Desktops\MPG\MPG Infinite X2 13NUE_14040628.png,https://softmenu.ir/menu/childmenu/childmenu2/3805,Z690,13700KF,16GB DDR 5 4800MHZ,RTX 4070 12 GB GDDR6,1TB SSD NVMe + 2TB HDD,Liquid cooled,850W,,,,,,,,,,,,,,,,,,,,,,"180,000,000"
+Gaming Desktops/MPG,MPG TRIDENT AS 14NUB,تومان,"<BR>
 <BR>
-SSD: 512 GB M.2",C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\AIO\MSI\AIO MSI MODERN AM272P 1M_Softmenu_14040625.png,https://softmenu.ir/menu/childmenu/childmenu2/3741,,Core 3 100U,8GB DDR5,,,,,,,,White,,,"27""",FHD (1920X1080),512 GB M.2,,,,,,,,"69,900,000"
-AIO/MSI,AIO MSI MODERN AM242P 1M,"96,800,000 تومان","<BR>
-Color: Black
 <BR>
-Size: 24""
+CPU: I5-14400f
 <BR>
-Resolution: FHD (1920X1080)
+chipset:MSI B760
 <BR>
-CPU: Core 7 150U
+RAM: 32GB DDR5 5600 MHz
 <BR>
-RAM: 16GB DDR5
+Storage: 1TB SSD NVME GEN 4.0
 <BR>
-SSD: 512GB",C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\AIO\MSI\AIO MSI MODERN AM242P 1M_Softmenu_14040625.png,https://softmenu.ir/menu/childmenu/childmenu2/3741,,Core 7 150U,16GB DDR5,,,,,,,,Black,,,"24""",FHD (1920X1080),512GB,,,,,,,,"96,800,000"
-AIO/MSI,AIO MSI MODERN AM242P 1M,"80,600,000 تومان","<BR>
-Color: Black
+VRAM:RTX4060 TI Ventus 2x 16G
 <BR>
-Size: 24""
+COLOR: BLACK
+<BR>",C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\Gaming Desktops\MPG\MPG TRIDENT AS 14NUB_14040628.png,https://softmenu.ir/menu/childmenu/childmenu2/3805,,I5-14400f,32GB DDR5 5600 MHz,,1TB SSD NVME GEN 4.0,,,BLACK,,MSI B760,RTX4060 TI Ventus 2x 16G,,,,,,,,,,,,,,,,,,N/A
+Gaming Notebooks/Bravo,BRAVO 15 C7VFKP,تومان,"<BR>
 <BR>
-Resolution: FHD (1920X1080)
 <BR>
-CPU: Core 5 120U
+CPU: R9-7940HS
 <BR>
 RAM: 16GB DDR5
 <BR>
-SSD: 1TB",C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\AIO\MSI\AIO MSI MODERN AM242P 1M_Softmenu_14040625.png,https://softmenu.ir/menu/childmenu/childmenu2/3741,,Core 5 120U,16GB DDR5,,,,,,,,Black,,,"24""",FHD (1920X1080),1TB,,,,,,,,"80,600,000"
-AIO/MSI,AIO MSI PRO AP272P 14M,"76,800,000 تومان","<BR>
-Color: Black
+Storage: 1TB SSD
 <BR>
-Size: 27""
+GPU: RTX 4060
 <BR>
-Resolution: FHD (1920X1080)
+Display: 15.6"" FHD 144HZ IPS",C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\Gaming Notebooks\Bravo\BRAVO 15 C7VFKP_14040628.png,https://softmenu.ir/menu/childmenu/childmenu2/6075,,R9-7940HS,16GB DDR5,RTX 4060,1TB SSD,,,,"15.6"" FHD 144HZ IPS",,,,,,,,,,,,,,,,,,,,N/A
+Gaming Notebooks/Sword,SWORD 16 HX B13VGKG,"194,000,000 تومان","<BR>
 <BR>
-CPU: i5-14400
+<BR>
+CPU: i7-13700HX
+<BR>
+RAM: 32GB DDR5
+<BR>
+Storage: 1TB SSD
+<BR>
+GPU: RTX 4070
+<BR>
+Display: 16"" FHD 144HZ IPS",C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\Gaming Notebooks\Sword\SWORD 16 HX B13VGKG_14040628.png,https://softmenu.ir/menu/childmenu/childmenu2/6081,,i7-13700HX,32GB DDR5,RTX 4070,1TB SSD,,,,"16"" FHD 144HZ IPS",,,,,,,,,,,,,,,,,,,,"194,000,000"
+Gaming Notebooks/Katana,KATANA 15 B13VFK,"126,000,000 تومان","<BR>
+<BR>
+<BR>
+CPU: i7-13620H
 <BR>
 RAM: 16GB DDR5
 <BR>
-SSD: 1TB",C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\AIO\MSI\AIO MSI PRO AP272P 14M_Softmenu_14040625.png,https://softmenu.ir/menu/childmenu/childmenu2/3741,,i5-14400,16GB DDR5,,,,,,,,Black,,,"27""",FHD (1920X1080),1TB,,,,,,,,"76,800,000"
-AIO/MSI,AIO MSI MODERN AM272P 13M,"66,900,000 تومان","<BR>
-Color: White
+Storage: 1TB SSD
 <BR>
-Size: 27""
+GPU: RTX 4060
 <BR>
-Resolution: FHD (1920X1080)
+Display: 15.6"" FHD 144HZ IPS",C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\Gaming Notebooks\Katana\KATANA 15 B13VFK_14040628.png,https://softmenu.ir/menu/childmenu/childmenu2/6074,,i7-13620H,16GB DDR5,RTX 4060,1TB SSD,,,,"15.6"" FHD 144HZ IPS",,,,,,,,,,,,,,,,,,,,"126,000,000"
+Gaming Notebooks/Raider,RAIDER GE78 HX 13VH,تومان,"<BR>
 <BR>
-CPU: i3-1315U
 <BR>
-RAM: 8GB DDR5
+CPU: i9-13980HX
 <BR>
-SSD: 512GB",C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\AIO\MSI\AIO MSI MODERN AM272P 13M_Softmenu_14040625.png,https://softmenu.ir/menu/childmenu/childmenu2/3741,,i3-1315U,8GB DDR5,,,,,,,,White,,,"27""",FHD (1920X1080),512GB,,,,,,,,"66,900,000"
-AIO/MSI,AIO MSI MODERN AM272P 13M,"66,900,000 تومان","<BR>
-Color: Black
+RAM: 32GB DDR5
 <BR>
-Size: 27""
+Storage: 2TB SSD
 <BR>
-Resolution: FHD (1920X1080)
+GPU: RTX 4080
 <BR>
-CPU: i3-1315U
+Display: 17"" QHD 240HZ IPS",C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\Gaming Notebooks\Raider\RAIDER GE78 HX 13VH_14040628.png,https://softmenu.ir/menu/childmenu/childmenu2/6079,,i9-13980HX,32GB DDR5,RTX 4080,2TB SSD,,,,"17"" QHD 240HZ IPS",,,,,,,,,,,,,,,,,,,,N/A
+Work-Productivity Notebooks/Creator,CREATOR M16 B13VE,"112,000,000 تومان","<BR>
 <BR>
-RAM: 8GB DDR5
 <BR>
-SSD: 512GB",C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\AIO\MSI\AIO MSI MODERN AM272P 13M_Softmenu_14040625.png,https://softmenu.ir/menu/childmenu/childmenu2/3741,,i3-1315U,8GB DDR5,,,,,,,,Black,,,"27""",FHD (1920X1080),512GB,,,,,,,,"66,900,000"
-Monitors/MAG,MAG401QR,"30,100,000 تومان","<BR>
+CPU: i7-13700H
 <BR>
-Size: 40 Inch
+RAM: 16GB DDR5
 <BR>
-Aspect Ratio: 21:9
+Storage: 1TB SSD
 <BR>
-Curvature:  flat
+GPU: RTX 4050
 <BR>
-Panel Type: IPS
+Display: 16"" QHD 60HZ IPS",C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\Work-Productivity Notebooks\Creator\CREATOR M16 B13VE_14040628.png,https://softmenu.ir/menu/childmenu/childmenu2/6078,,i7-13700H,16GB DDR5,RTX 4050,1TB SSD,,,,"16"" QHD 60HZ IPS",,,,,,,,,,,,,,,,,,,,"112,000,000"
+Work-Productivity Notebooks/Summit,Summit E13AI EVO A1MTG,"140,000,000 تومان","<BR>
 <BR>
-Resolution: :UWQHD (3440X1440)
 <BR>
-Refresh Rate: 155HZ
+CPU: Core Ultra 7 155H
 <BR>
-Response time: 1MS
+RAM: 32GB LPDDR5
 <BR>
-HDR:400
+Storage: 1TB SSD
 <BR>
-Stand: Fix Stand
-<BR>",C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\Monitors\MAG\MAG401QR_Softmenu_14040625.png,https://softmenu.ir/menu/childmenu/childmenu2/3900,,,,,,,,,40 Inch,,,,,,:UWQHD (3440X1440),,21:9,flat,IPS,155HZ,1MS,400,Fix Stand,"30,100,000"
-Monitors/MAG,MAG342CQR,"33,800,000 تومان","<BR>
+GPU: Intel ARC Graphics
+<BR>
+Display: 13.3"" FHD 60HZ IPS",C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\Work-Productivity Notebooks\Summit\Summit E13AI EVO A1MTG_14040628.png,https://softmenu.ir/menu/childmenu/childmenu2/6076,,Core Ultra 7 155H,32GB LPDDR5,Intel ARC Graphics,1TB SSD,,,,"13.3"" FHD 60HZ IPS",,,,,,,,,,,,,,,,,,,,"140,000,000"
+Gaming Notebooks/Cyborg,CYBORG 15 A12UDX,"78,000,000 تومان","<BR>
+<BR>
+<BR>
+CPU: i7-12620H
+<BR>
+RAM: 16GB DDR5
+<BR>
+Storage: 1TB SSD
+<BR>
+GPU: RTX 3050
+<BR>
+Display: 15.6"" FHD 144HZ IPS",C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\Gaming Notebooks\Cyborg\CYBORG 15 A12UDX_14040628.png,https://softmenu.ir/menu/childmenu/childmenu2/6073,,i7-12620H,16GB DDR5,RTX 3050,1TB SSD,,,,"15.6"" FHD 144HZ IPS",,,,,,,,,,,,,,,,,,,,"78,000,000"
+Gaming Notebooks/Cyborg,CYBORG 15 A12UCX,تومان,"<BR>
+<BR>
+<BR>
+CPU: i5-12450H
+<BR>
+RAM: 16GB DDR5
+<BR>
+Storage: 1TB SSD
+<BR>
+GPU: RTX 2050
+<BR>
+Display: 15.6"" FHD 144HZ IPS",C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\Gaming Notebooks\Cyborg\CYBORG 15 A12UCX_14040628.png,https://softmenu.ir/menu/childmenu/childmenu2/6073,,i5-12450H,16GB DDR5,RTX 2050,1TB SSD,,,,"15.6"" FHD 144HZ IPS",,,,,,,,,,,,,,,,,,,,N/A
+Gaming Notebooks/Cyborg,CYBORG 15 A13VF,"118,000,000 تومان","<BR>
+<BR>
+<BR>
+CPU: i7-13620H
+<BR>
+RAM: 16GB DDR5
+<BR>
+Storage: 1TB SSD
+<BR>
+GPU: RTX 4060
+<BR>
+Display: 15.6"" FHD 144HZ IPS",C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\Gaming Notebooks\Cyborg\CYBORG 15 A13VF_14040628.png,https://softmenu.ir/menu/childmenu/childmenu2/6073,,i7-13620H,16GB DDR5,RTX 4060,1TB SSD,,,,"15.6"" FHD 144HZ IPS",,,,,,,,,,,,,,,,,,,,"118,000,000"
+Gaming Notebooks/Cyborg,CYBORG 15 A13VEK,"104,000,000 تومان","<BR>
+<BR>
+<BR>
+CPU: i7-13620H
+<BR>
+RAM: 16GB DDR5
+<BR>
+Storage: 1TB SSD
+<BR>
+GPU: RTX 4050
+<BR>
+Display: 15.6"" FHD 144HZ IPS",C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\Gaming Notebooks\Cyborg\CYBORG 15 A13VEK_14040628.png,https://softmenu.ir/menu/childmenu/childmenu2/6073,,i7-13620H,16GB DDR5,RTX 4050,1TB SSD,,,,"15.6"" FHD 144HZ IPS",,,,,,,,,,,,,,,,,,,,"104,000,000"
+Gaming Notebooks/Cyborg,CYBORG 15 AI A1VEK,تومان,"<BR>
+<BR>
+<BR>
+CPU: Core Ultra 7 155H
+<BR>
+RAM: 16GB DDR5
+<BR>
+Storage: 1TB SSD
+<BR>
+GPU: RTX 4050
+<BR>
+Display: 15.6"" FHD 144HZ IPS",C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\Gaming Notebooks\Cyborg\CYBORG 15 AI A1VEK_14040628.png,https://softmenu.ir/menu/childmenu/childmenu2/6073,,Core Ultra 7 155H,16GB DDR5,RTX 4050,1TB SSD,,,,"15.6"" FHD 144HZ IPS",,,,,,,,,,,,,,,,,,,,N/A
+Gaming Notebooks/Cyborg,CYBORG 15 A13UDX,تومان,"<BR>
+<BR>
+<BR>
+CPU: i7-13620H
+<BR>
+RAM: 16GB DDR5
+<BR>
+Storage: 1TB SSD
+<BR>
+GPU: RTX 3050
+<BR>
+Display: 15.6"" FHD 144HZ IPS",C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\Gaming Notebooks\Cyborg\CYBORG 15 A13UDX_14040628.png,https://softmenu.ir/menu/childmenu/childmenu2/6073,,i7-13620H,16GB DDR5,RTX 3050,1TB SSD,,,,"15.6"" FHD 144HZ IPS",,,,,,,,,,,,,,,,,,,,N/A
+Work-Productivity Notebooks/Prestige,Prestige 13 AI EVO A1MG,"90,000,000 تومان","<BR>
+<BR>
+<BR>
+CPU: Core Ultra 5 125H
+<BR>
+RAM:16GB LPDDR5
+<BR>
+Storage: 1TB M2 PCIE SSD GEN 4.0
+<BR>
+GPU:Intel ARC GRAPHICS
+<BR>
+Display:13.3 INCH OLED 16:10 2.8K (2880x1800)",C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\Work-Productivity Notebooks\Prestige\Prestige 13 AI EVO A1MG_14040628.png,https://softmenu.ir/menu/childmenu/childmenu2/3873,,Core Ultra 5 125H,16GB LPDDR5,Intel ARC GRAPHICS,1TB M2 PCIE SSD GEN 4.0,,,,13.3 INCH OLED 16:10 2.8K (2880x1800),,,,,,,,,,,,,,,,,,,,"90,000,000"
+Work-Productivity Notebooks/Prestige,Prestige 16 AI EVO B1MG,تومان,"<BR>
+<BR>
+<BR>
+CPU: Core Ultra 7 155H
+<BR>
+RAM: 32GB LPDDR5
+<BR>
+Storage: 1TB M2 PCIE SSD GEN 4.0
+<BR>
+GPU:Intel ARC GRAPHICS
+<BR>
+Display:16 INCH IPS PANEL 16: 10 QHD 144 Hz",C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\Work-Productivity Notebooks\Prestige\Prestige 16 AI EVO B1MG_14040628.png,https://softmenu.ir/menu/childmenu/childmenu2/3873,,Core Ultra 7 155H,32GB LPDDR5,Intel ARC GRAPHICS,1TB M2 PCIE SSD GEN 4.0,,,,16 INCH IPS PANEL 16: 10 QHD 144 Hz,,,,,,,,,,,,,,,,,,,,N/A
+Work-Productivity Notebooks/Modern,Modern 15 B12MO/i3,تومان,"<BR>
+<BR>
+<BR>
+CPU: I3-1215U
+<BR>
+RAM: 8GB LPDDR4
+<BR>
+Storage: 512GB SSD
+<BR>
+GPU: Intel Iris Xe
+<BR>
+Display: 15.6"" FHD 60HZ",C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\Work-Productivity Notebooks\Modern\Modern 15 B12MO_i3_14040628.png,https://softmenu.ir/menu/childmenu/childmenu2/6072,,I3-1215U,8GB LPDDR4,Intel Iris Xe,512GB SSD,,,,"15.6"" FHD 60HZ",,,,,,,,,,,,,,,,,,,,N/A
+Work-Productivity Notebooks/Modern,Modern 15 B12MO/i5,تومان,"<BR>
+<BR>
+<BR>
+CPU: I5-1235U
+<BR>
+RAM: 16GB LPDDR4
+<BR>
+Storage: 512GB SSD
+<BR>
+GPU: Intel Iris Xe
+<BR>
+Display: 15.6"" FHD 60HZ",C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\Work-Productivity Notebooks\Modern\Modern 15 B12MO_i5_14040628.png,https://softmenu.ir/menu/childmenu/childmenu2/6072,,I5-1235U,16GB LPDDR4,Intel Iris Xe,512GB SSD,,,,"15.6"" FHD 60HZ",,,,,,,,,,,,,,,,,,,,N/A
+Work-Productivity Notebooks/Modern,Modern 15 B12MO/i7,"53,000,000 تومان","<BR>
+<BR>
+<BR>
+CPU: I7-1255U
+<BR>
+RAM: 16GB LPDDR4
+<BR>
+Storage: 512GB SSD
+<BR>
+GPU: Intel Iris Xe
+<BR>
+Display: 15.6"" FHD 60HZ",C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\Work-Productivity Notebooks\Modern\Modern 15 B12MO_i7_14040628.png,https://softmenu.ir/menu/childmenu/childmenu2/6072,,I7-1255U,16GB LPDDR4,Intel Iris Xe,512GB SSD,,,,"15.6"" FHD 60HZ",,,,,,,,,,,,,,,,,,,,"53,000,000"
+Work-Productivity Notebooks/Modern,Modern 14 C13M,"52,000,000 تومان","<BR>
+<BR>
+<BR>
+CPU: I5-1335U
+<BR>
+RAM: 16GB LPDDR4
+<BR>
+Storage: 512GB SSD
+<BR>
+GPU: INtel Iris Xe
+<BR>
+Display:14"" FHD 60HZ",C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\Work-Productivity Notebooks\Modern\Modern 14 C13M_14040628.png,https://softmenu.ir/menu/childmenu/childmenu2/6072,,I5-1335U,16GB LPDDR4,INtel Iris Xe,512GB SSD,,,,"14"" FHD 60HZ",,,,,,,,,,,,,,,,,,,,"52,000,000"
+Work-Productivity Notebooks/Modern,Modern 15 H B13M/i7,"70,000,000 تومان","<BR>
+<BR>
+<BR>
+CPU: I7-13700H
+<BR>
+RAM: 16GB LPDDR4
+<BR>
+Storage: 1TB SSD
+<BR>
+GPU: Intel Iris Xe
+<BR>
+Display: 15.6"" FHD 60HZ",C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\Work-Productivity Notebooks\Modern\Modern 15 H B13M_i7_14040628.png,https://softmenu.ir/menu/childmenu/childmenu2/6072,,I7-13700H,16GB LPDDR4,Intel Iris Xe,1TB SSD,,,,"15.6"" FHD 60HZ",,,,,,,,,,,,,,,,,,,,"70,000,000"
+Work-Productivity Notebooks/Modern,Modern 15 H B13M/i9,"80,000,000 تومان","<BR>
+<BR>
+<BR>
+CPU: I9-13900H
+<BR>
+RAM: 32GB LPDDR4
+<BR>
+Storage: 1TB SSD
+<BR>
+GPU: Intel Iris Xe
+<BR>
+Display: 15.6"" FHD 60HZ",C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\Work-Productivity Notebooks\Modern\Modern 15 H B13M_i9_14040628.png,https://softmenu.ir/menu/childmenu/childmenu2/6072,,I9-13900H,32GB LPDDR4,Intel Iris Xe,1TB SSD,,,,"15.6"" FHD 60HZ",,,,,,,,,,,,,,,,,,,,"80,000,000"
+Work-Productivity Notebooks/Modern,Modern 15 B12MO,تومان,"<BR>
+<BR>
+<BR>
+CPU: I5-1235U
+<BR>
+RAM: 8GB LPDDR4
+<BR>
+Storage: 512GB SSD
+<BR>
+GPU: INtel Iris Xe
+<BR>
+Display:15.6"" FHD 60HZ",C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\Work-Productivity Notebooks\Modern\Modern 15 B12MO_14040628.png,https://softmenu.ir/menu/childmenu/childmenu2/6072,,I5-1235U,8GB LPDDR4,INtel Iris Xe,512GB SSD,,,,"15.6"" FHD 60HZ",,,,,,,,,,,,,,,,,,,,N/A
+Monitors/MPG,MPG341QR,تومان,"<BR>
 <BR>
 Size: 34 Inch
 <BR>
 Aspect Ratio: 21:9
 <BR>
-Curvature:  Curve 1500R
+Curvature:  Flat
 <BR>
-Panel Type: VA
+Panel Type: IPS
 <BR>
 Resolution: :UWQHD (3440X1440)
 <BR>
@@ -539,21 +495,21 @@ Refresh Rate: 144HZ
 <BR>
 Response time: 1MS
 <BR>
-HDR:Ready
+HDR:400
 <BR>
 Stand: Fix Stand
-<BR>",C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\Monitors\MAG\MAG342CQR_Softmenu_14040625.png,https://softmenu.ir/menu/childmenu/childmenu2/3900,,,,,,,,,34 Inch,,,,,,:UWQHD (3440X1440),,21:9,Curve 1500R,VA,144HZ,1MS,Ready,Fix Stand,"33,800,000"
-Monitors/MAG,MAG342CQPV,تومان,"<BR>
+<BR>",C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\Monitors\MPG\MPG341QR_14040628.png,https://softmenu.ir/menu/childmenu/childmenu2/3740,,,,,,,,,34 Inch,,,21:9,Flat,IPS,:UWQHD (3440X1440),144HZ,1MS,400,Fix Stand,,,,,,,,,,N/A
+Monitors/Maya,Maya MO24BP,"8,450,000 تومان","<BR>
 <BR>
-Size: 34 Inch
+Size: 24 Inch
 <BR>
-Aspect Ratio: 21:9
+Aspect Ratio: 16:9
 <BR>
-Curvature:  Curve 1500R
+Curvature:  Flat
 <BR>
-Panel Type: VA
+Panel Type: IPS
 <BR>
-Resolution: :UWQHD (3440X1440)
+Resolution: :FHD (1920X1080)
 <BR>
 Refresh Rate: 100HZ
 <BR>
@@ -562,24 +518,365 @@ Response time: 1MS
 HDR:N/A
 <BR>
 Stand: Fix Stand
-<BR>",C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\Monitors\MAG\MAG342CQPV_Softmenu_14040625.png,https://softmenu.ir/menu/childmenu/childmenu2/3900,,,,,,,,,34 Inch,,,,,,:UWQHD (3440X1440),,21:9,Curve 1500R,VA,100HZ,1MS,N/A,Fix Stand,N/A
-Monitors/MAG,MAG 274QRFW,"32,100,000 تومان","<BR>
+<BR>",C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\Monitors\Maya\Maya MO24BP_14040628.png,https://softmenu.ir/menu/childmenu/childmenu2/6099,,,,,,,,,24 Inch,,,16:9,Flat,IPS,:FHD (1920X1080),100HZ,1MS,N/A,Fix Stand,,,,,,,,,,"8,450,000"
+Monitors/Maya,Maya MO22A,"6,450,000 تومان","<BR>
+<BR>
+Size: 21.5 Inch
+<BR>
+Aspect Ratio: 16:9
+<BR>
+Panel: VA
+<BR>
+Refresh Rate: 100 Hz
+<BR>
+Response time: 1 ms
+<BR>
+Resolution: :1920*1080 (FHD)
+<BR>
+<BR>",C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\Monitors\Maya\Maya MO22A_14040628.png,https://softmenu.ir/menu/childmenu/childmenu2/6099,,,,,,,,,21.5 Inch,,,16:9,,,:1920*1080 (FHD),100 Hz,1 ms,,,VA,,,,,,,,,"6,450,000"
+Storage Devices/SD Cards,SD CARD EXCERIA 64GB,"500,000 تومان",N/A,C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\Storage Devices\SD Cards\SD CARD EXCERIA 64GB_14040628.png,https://softmenu.ir/menu/childmenu/childmenu2/3766,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"500,000"
+Storage Devices/SD Cards,SD CARD EXCERIA 128GB,"1,200,000 تومان",N/A,C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\Storage Devices\SD Cards\SD CARD EXCERIA 128GB_14040628.png,https://softmenu.ir/menu/childmenu/childmenu2/3766,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"1,200,000"
+Storage Devices/SD Cards,SD CARD EXCERIA 256GB,"1,700,000 تومان",N/A,C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\Storage Devices\SD Cards\SD CARD EXCERIA 256GB_14040628.png,https://softmenu.ir/menu/childmenu/childmenu2/3766,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"1,700,000"
+Storage Devices/SD Cards,SD CARD EXCERIA PLUS 128GB,"900,000 تومان",N/A,C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\Storage Devices\SD Cards\SD CARD EXCERIA PLUS 128GB_14040628.png,https://softmenu.ir/menu/childmenu/childmenu2/3766,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"900,000"
+Handhelds,MSI Claw,"71,000,000 تومان","<BR>
+<BR>
+<BR>
+CPU: Intel Core Ultra 7 155H
+<BR>
+RAM:16 GB LPDDR5
+<BR>
+Storage: 1TB NVMe SSD GEN4
+<BR>
+GRAPHIC: Intel Arc
+<BR>
+Display:7"" FHD (1920X1080),120Hz
+<BR>
+COLOR:  BLACK",C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\Handhelds\MSI Claw_14040628.png,https://softmenu.ir/menu/childmenu/16078,,Intel Core Ultra 7 155H,16 GB LPDDR5,,1TB NVMe SSD GEN4,,,BLACK,,,,,,,,,,,,,Intel Arc,"7"" FHD (1920X1080),120Hz",,,,,,,"71,000,000"
+AIO/Maya,AIO MAYA MA24 D12,"57,100,000 تومان","<BR>
+Color: Black
+<BR>
+Size: 24""
+<BR>
+Resolution:FHD (1920X1080)
+<BR>
+CPU: i5-12400
+<BR>
+RAM: 8GB DDR4
+<BR>
+SSD: 512GB",C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\AIO\Maya\AIO MAYA MA24 D12_14040628.png,https://softmenu.ir/menu/childmenu/childmenu2/3758,,i5-12400,8GB DDR4,,,,,,,,,,,,FHD (1920X1080),,,,,,,,Black,"24""",512GB,,,,"57,100,000"
+AIO/Maya,AIO MAYA MA24 D12,"51,400,000 تومان","<BR>
+Color: White
+<BR>
+Size: 24""
+<BR>
+Resolution: FHD (1920X1080)
+<BR>
+CPU: i3-12100
+<BR>
+RAM: 8GB DDR4
+<BR>
+SSD: 512GB",C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\AIO\Maya\AIO MAYA MA24 D12_14040628.png,https://softmenu.ir/menu/childmenu/childmenu2/3758,,i3-12100,8GB DDR4,,,,,,,,,,,,FHD (1920X1080),,,,,,,,White,"24""",512GB,,,,"51,400,000"
+AIO/Maya,AIO MAYA MA24 D12,"70,700,000 تومان","<BR>
+Color: Black
+<BR>
+Size: 24""
+<BR>
+Resolution: FHD (1920X1080)
+<BR>
+CPU: i7-12700
+<BR>
+RAM: 16GB DDR4
+<BR>
+SSD: 512GB",C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\AIO\Maya\AIO MAYA MA24 D12_14040628.png,https://softmenu.ir/menu/childmenu/childmenu2/3758,,i7-12700,16GB DDR4,,,,,,,,,,,,FHD (1920X1080),,,,,,,,Black,"24""",512GB,,,,"70,700,000"
+AIO/Maya,AIO MAYA MA24P B12,"68,300,000 تومان","<BR>
+Color: Black
+<BR>
+Size: 24""
+<BR>
+Resolution: FHD (1920X1080)
+<BR>
+CPU: i7-12700
+<BR>
+RAM: 16GB DDR4
+<BR>
+SSD: 512GB",C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\AIO\Maya\AIO MAYA MA24P B12_14040628.png,https://softmenu.ir/menu/childmenu/childmenu2/3758,,i7-12700,16GB DDR4,,,,,,,,,,,,FHD (1920X1080),,,,,,,,Black,"24""",512GB,,,,"68,300,000"
+AIO/Maya,AIO MAYA MA24P B12,"67,700,000 تومان","<BR>
+Color: Black
+<BR>
+Size: 24""
+<BR>
+Resolution: FHD (1920X1080)
+<BR>
+CPU: i7-12700
+<BR>
+RAM: 8GB DDR4
+<BR>
+SSD: 512GB",C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\AIO\Maya\AIO MAYA MA24P B12_14040628.png,https://softmenu.ir/menu/childmenu/childmenu2/3758,,i7-12700,8GB DDR4,,,,,,,,,,,,FHD (1920X1080),,,,,,,,Black,"24""",512GB,,,,"67,700,000"
+AIO/Maya,AIO MAYA MA24P E12,"61,400,000 تومان","<BR>
+Color: White
+<BR>
+Size: 24""
+<BR>
+Resolution: FHD (1920X1080)
+<BR>
+CPU: i5-12400
+<BR>
+RAM: 16GB DDR5
+<BR>
+SSD: 1TB",C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\AIO\Maya\AIO MAYA MA24P E12_14040628.png,https://softmenu.ir/menu/childmenu/childmenu2/3758,,i5-12400,16GB DDR5,,,,,,,,,,,,FHD (1920X1080),,,,,,,,White,"24""",1TB,,,,"61,400,000"
+AIO/Maya,AIO MAYA MA24P E12,"61,400,000 تومان","<BR>
+Color: Black
+<BR>
+Size: 24""
+<BR>
+Resolution: FHD (1920X1080)
+<BR>
+CPU: i5-12400
+<BR>
+RAM: 16GB DDR5
+<BR>
+SSD: 1TB",C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\AIO\Maya\AIO MAYA MA24P E12_14040628.png,https://softmenu.ir/menu/childmenu/childmenu2/3758,,i5-12400,16GB DDR5,,,,,,,,,,,,FHD (1920X1080),,,,,,,,Black,"24""",1TB,,,,"61,400,000"
+AIO/Maya,AIO MAYA MA24P E12,"50,600,000 تومان","<BR>
+Color: Black
+<BR>
+Size: 24""
+<BR>
+Resolution: FHD (1920X1080)
+<BR>
+CPU: i3-12100
+<BR>
+RAM: 8GB DDR5
+<BR>
+SSD: 512GB",C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\AIO\Maya\AIO MAYA MA24P E12_14040628.png,https://softmenu.ir/menu/childmenu/childmenu2/3758,,i3-12100,8GB DDR5,,,,,,,,,,,,FHD (1920X1080),,,,,,,,Black,"24""",512GB,,,,"50,600,000"
+AIO/Maya,AIO MAYA MA27P A12,"55,500,000 تومان","<BR>
+Color: Black
+<BR>
+Size: 27""
+<BR>
+Resolution: FHD (1920X1080)
+<BR>
+CPU: i5-12400
+<BR>
+RAM: 8GB DDR5
+<BR>
+SSD: 512GB",C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\AIO\Maya\AIO MAYA MA27P A12_14040628.png,https://softmenu.ir/menu/childmenu/childmenu2/3758,,i5-12400,8GB DDR5,,,,,,,,,,,,FHD (1920X1080),,,,,,,,Black,"27""",512GB,,,,"55,500,000"
+Monitors/G,G244PF E2,"14,300,000 تومان","<BR>
+<BR>
+Size: 23.8 Inch
+<BR>
+Aspect Ratio: 16:9
+<BR>
+Curvature:  Flat
+<BR>
+Panel Type: RAPID IPS
+<BR>
+Resolution: :FHD (1920X1080)
+<BR>
+Refresh Rate: 180HZ
+<BR>
+Response time: 1MS
+<BR>
+HDR:N/A
+<BR>
+Stand: Fix Stand
+<BR>",C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\Monitors\G\G244PF E2_14040628.png,https://softmenu.ir/menu/childmenu/childmenu2/3738,,,,,,,,,23.8 Inch,,,16:9,Flat,RAPID IPS,:FHD (1920X1080),180HZ,1MS,N/A,Fix Stand,,,,,,,,,,"14,300,000"
+Monitors/G,G27C4X,"20,200,000 تومان","<BR>
 <BR>
 Size: 27 Inch
 <BR>
 Aspect Ratio: 16:9
 <BR>
-Curvature: Flat
+Curvature:  CURVE 1500R
+<BR>
+Panel<BR>
+Refresh Rate: 250 Hz
+<BR>
+Response time: 1MS
+Type: VA
+<BR>
+Resolution: :FHD (1920X1080)
+<BR>
+HDR:HDR READY
+<BR>
+Stand: Fix Stand
+<BR>
+SPEAKER: N/A",C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\Monitors\G\G27C4X_14040628.png,https://softmenu.ir/menu/childmenu/childmenu2/3738,,,,,,,,,27 Inch,,,16:9,CURVE 1500R,,:FHD (1920X1080),250 Hz,1MS,HDR READY,Fix Stand,,,,,,,VA,N/A,,"20,200,000"
+Monitors/G,G32C4X,"23,500,000 تومان","<BR>
+<BR>
+Size: 31.5 Inch
+<BR>
+Aspect Ratio: 16:9
+<BR>
+Curvature:  Curve 1500R
+<BR>
+Panel Type: VA
+<BR>
+Resolution: :FHD (1920X1080)
+<BR>
+Refresh Rate: 250HZ
+<BR>
+Response time: 1MS
+<BR>
+HDR: Ready
+<BR>
+Stand: Fix Stand
+<BR>",C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\Monitors\G\G32C4X_14040628.png,https://softmenu.ir/menu/childmenu/childmenu2/3738,,,,,,,,,31.5 Inch,,,16:9,Curve 1500R,VA,:FHD (1920X1080),250HZ,1MS,Ready,Fix Stand,,,,,,,,,,"23,500,000"
+Monitors/G,G321Q,"24,800,000 تومان","<br>
+<br>
+Resoloution:WQHD<br>Size:32Inch<br>Refresh Rate:170HZ<br>Response time:1ms<br>Panel: IPS",C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\Monitors\G\G321Q_14040628.png,https://softmenu.ir/menu/childmenu/childmenu2/3738,,,,,,,,,,,,,,,,,,,,,,,,,,,,WQHD<br>Size:32Inch<br>Refresh Rate:170HZ<br>Response time:1ms<br>Panel: IPS,"24,800,000"
+Monitors/G,G274F,تومان,"<BR>
+<BR>
+Size: 27 Inch
+<BR>
+Aspect Ratio: 16:9
+<BR>
+Curvature:  Flat
 <BR>
 Panel Type: Rapid IPS
 <BR>
-Resolution: : 2560 x 1440 (WQHD)
+Resolution: FHD (1920X1080)
 <BR>
 Refresh Rate: 180HZ
 <BR>
-Response time: 1ms (GTG)
+Response time: 1MS
 <BR>
-HDR: VESA Display HDR 400
+HDR: N/A
 <BR>
-Stand: Adjustable stand
-<BR>",C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\Monitors\MAG\MAG 274QRFW_Softmenu_14040625.png,https://softmenu.ir/menu/childmenu/childmenu2/3900,,,,,,,,,27 Inch,,,,,,: 2560 x 1440 (WQHD),,16:9,Flat,Rapid IPS,180HZ,1ms (GTG),VESA Display HDR 400,Adjustable stand,"32,100,000"
+Stand: Fix Stand
+<BR>",C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\Monitors\G\G274F_14040628.png,https://softmenu.ir/menu/childmenu/childmenu2/3738,,,,,,,,,27 Inch,,,16:9,Flat,Rapid IPS,FHD (1920X1080),180HZ,1MS,N/A,Fix Stand,,,,,,,,,,N/A
+Monitors/G,G274QPF,تومان,"<BR>
+<BR>
+Size: 27 Inch
+<BR>
+Aspect Ratio: 16:9
+<BR>
+Curvature:  Flat
+<BR>
+Panel Type: Rapid IPS
+<BR>
+Resolution: WQHD (2560X1440)
+<BR>
+Refresh Rate: 170HZ
+<BR>
+Response time: 1MS
+<BR>
+HDR: N/A
+<BR>
+Stand: Adjustable Stand
+<BR>",C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\Monitors\G\G274QPF_14040628.png,https://softmenu.ir/menu/childmenu/childmenu2/3738,,,,,,,,,27 Inch,,,16:9,Flat,Rapid IPS,WQHD (2560X1440),170HZ,1MS,N/A,Adjustable Stand,,,,,,,,,,N/A
+Monitors/G,G32CQ4 E2,تومان,"<BR>
+<BR>
+Size: 31.5 Inch
+<BR>
+Aspect Ratio: 16:9
+<BR>
+Curvature:  Curve 1500R
+<BR>
+Panel Type: VA
+<BR>
+Resolution: WQHD (2560X1440)
+<BR>
+Refresh Rate: 170HZ
+<BR>
+Response time: 1MS
+<BR>
+HDR: Ready
+<BR>
+Stand: Fix Stand
+<BR>",C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\Monitors\G\G32CQ4 E2_14040628.png,https://softmenu.ir/menu/childmenu/childmenu2/3738,,,,,,,,,31.5 Inch,,,16:9,Curve 1500R,VA,WQHD (2560X1440),170HZ,1MS,Ready,Fix Stand,,,,,,,,,,N/A
+Monitors/G,G32C4 E2,تومان,"<BR>
+<BR>
+Size: 31.5  Inch
+<BR>
+Aspect Ratio: 16:9
+<BR>
+Curvature:  Curve 1500R
+<BR>
+Panel Type: VA
+<BR>
+Resolution: :FHD (1920X1080)
+<BR>
+Refresh Rate: 170HZ
+<BR>
+Response time: 1MS
+<BR>
+HDR:N/A
+<BR>
+Stand: Fix Stand
+<BR>",C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\Monitors\G\G32C4 E2_14040628.png,https://softmenu.ir/menu/childmenu/childmenu2/3738,,,,,,,,,31.5  Inch,,,16:9,Curve 1500R,VA,:FHD (1920X1080),170HZ,1MS,N/A,Fix Stand,,,,,,,,,,N/A
+Monitors/G,G273CQ,تومان,"<BR>
+<BR>
+Size: 27  Inch
+<BR>
+Aspect Ratio: 16:9
+<BR>
+Curvature:  Curve 1500R
+<BR>
+Panel Type: VA
+<BR>
+Resolution: :WQHD (2560X1440)
+<BR>
+Refresh Rate: 170HZ
+<BR>
+Response time: 1MS
+<BR>
+HDR:Ready
+<BR>
+Stand: Fix Stand
+<BR>",C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\Monitors\G\G273CQ_14040628.png,https://softmenu.ir/menu/childmenu/childmenu2/3738,,,,,,,,,27  Inch,,,16:9,Curve 1500R,VA,:WQHD (2560X1440),170HZ,1MS,Ready,Fix Stand,,,,,,,,,,N/A
+Monitors/G,G281UV,تومان,"<BR>
+<BR>
+Size: 27.9 Inch
+<BR>
+Aspect Ratio: 16:9
+<BR>
+Curvature:   Flat
+<BR>
+Panel Type: IPS
+<BR>
+Resolution: :4K UHD (3840x2160)
+<BR>
+Refresh Rate: 60 Hz
+<BR>
+Response time: 4MS
+<BR>
+HDR: 400
+<BR>
+Stand: Fix Stand
+<BR>",C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\Monitors\G\G281UV_14040628.png,https://softmenu.ir/menu/childmenu/childmenu2/3738,,,,,,,,,27.9 Inch,,,16:9,Flat,IPS,:4K UHD (3840x2160),60 Hz,4MS,400,Fix Stand,,,,,,,,,,N/A
+Monitors/G,G321CQP E2,تومان,"<BR>
+<BR>
+Size: 32 Inch
+<BR>
+Aspect Ratio: 16:9
+<BR>
+Curvature:  Curve 1000R
+<BR>
+Panel Type: VA
+<BR>
+Resolution: :2560x1440 (WQHD)
+<BR>
+Refresh Rate: 170HZ
+<BR>
+Response time: 1ms(MPRT)
+<BR>
+HDR:N/A
+<BR>
+Stand: Fix Stand
+<BR>",Screenshot Failed,https://softmenu.ir/menu/childmenu/childmenu2/3738,,,,,,,,,32 Inch,,,16:9,Curve 1000R,VA,:2560x1440 (WQHD),170HZ,1ms(MPRT),N/A,Fix Stand,,,,,,,,,,N/A
+Storage Devices/Flash,Flash USB 3.2 GEN1 U366 32 GB,تومان,N/A,C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\Storage Devices\Flash\Flash USB 3.2 GEN1 U366 32 GB_14040628.png,https://softmenu.ir/menu/childmenu/childmenu2/3761,,,,,,,,,,,,,,,,,,,,,,,,,,,,,N/A
+Storage Devices/Flash,Flash USB 3.2 GEN1 U366 16GB,"190,000 تومان",N/A,C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\Storage Devices\Flash\Flash USB 3.2 GEN1 U366 16GB_14040628.png,https://softmenu.ir/menu/childmenu/childmenu2/3761,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"190,000"
+Storage Devices/Flash,Flash USB 3.2 GEN1 U365 32GB,تومان,N/A,C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\Storage Devices\Flash\Flash USB 3.2 GEN1 U365 32GB_14040628.png,https://softmenu.ir/menu/childmenu/childmenu2/3761,,,,,,,,,,,,,,,,,,,,,,,,,,,,,N/A
+Storage Devices/Flash,Flash USB 3.2 GEN1 U365 64GB,تومان,N/A,C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\Storage Devices\Flash\Flash USB 3.2 GEN1 U365 64GB_14040628.png,https://softmenu.ir/menu/childmenu/childmenu2/3761,,,,,,,,,,,,,,,,,,,,,,,,,,,,,N/A
+Storage Devices/Flash,Flash USB 3.2 GEN1 U365 128GB,تومان,N/A,C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\Storage Devices\Flash\Flash USB 3.2 GEN1 U365 128GB_14040628.png,https://softmenu.ir/menu/childmenu/childmenu2/3761,,,,,,,,,,,,,,,,,,,,,,,,,,,,,N/A
+Storage Devices/Flash,Flash USB 3.2 GEN1 U301 16GB,تومان,N/A,C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\Storage Devices\Flash\Flash USB 3.2 GEN1 U301 16GB_14040628.png,https://softmenu.ir/menu/childmenu/childmenu2/3761,,,,,,,,,,,,,,,,,,,,,,,,,,,,,N/A
+Storage Devices/Flash,Flash USB 3.2 GEN1 U301 32GB,تومان,N/A,C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\Storage Devices\Flash\Flash USB 3.2 GEN1 U301 32GB_14040628.png,https://softmenu.ir/menu/childmenu/childmenu2/3761,,,,,,,,,,,,,,,,,,,,,,,,,,,,,N/A
+Storage Devices/Flash,Flash USB 2.0 U202 64GB,تومان,COLOR: White/Blue,C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\Storage Devices\Flash\Flash USB 2.0 U202 64GB_14040628.png,https://softmenu.ir/menu/childmenu/childmenu2/3761,,,,,,,,White/Blue,,,,,,,,,,,,,,,,,,,,,N/A
+Storage Devices/Flash,Maya USB flash memory MF B64,تومان,"64GB
+USB3.2
+Metal Silver",C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\Storage Devices\Flash\Maya USB flash memory MF B64_14040628.png,https://softmenu.ir/menu/childmenu/childmenu2/3761,,,,,,,,,,,,,,,,,,,,,,,,,,,,,N/A
+Storage Devices/Flash,Maya flash MF B 128,تومان,"USB 3.2
+Metal silver",C:\Users\navid\Desktop\Comp\COMP\SOFTMENU_SCREENSHOTS\Storage Devices\Flash\Maya flash MF B 128_14040628.png,https://softmenu.ir/menu/childmenu/childmenu2/3761,,,,,,,,,,,,,,,,,,,,,,,,,,,,,N/A
+Storage Devices/Flash,U366 128GB,"670,000 تومان",N/A,Screenshot Failed,https://softmenu.ir/menu/childmenu/childmenu2/3761,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"670,000"
+Storage Devices/Flash,U202 128GB,"470,000 تومان",N/A,Screenshot Failed,https://softmenu.ir/menu/childmenu/childmenu2/3761,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"470,000"
+Storage Devices/Flash,U202 32GB,"240,000 تومان",N/A,Screenshot Failed,https://softmenu.ir/menu/childmenu/childmenu2/3761,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"240,000"

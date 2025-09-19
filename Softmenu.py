@@ -15,21 +15,24 @@ from openpyxl.styles import Alignment, Font, PatternFill # <-- Added for Excel f
 from openpyxl.utils.dataframe import dataframe_to_rows # <-- Added for Excel formatting
 
 # --- Main Configuration ---
-# Configuration for monitoring and alerts
+# --- CORRECTED SITEMAP (Based on your final list) ---
 MONITORING_ENABLED = True
 ALERT_ON_NEW_PRODUCTS = True
 BACKUP_PREVIOUS_DATA = True
 PRICE_CHANGE_THRESHOLD = 10  # 10% price change threshold
 
 SITEMAP = {
-    # This dictionary maps the "Category Path" (used for folders) to the URL
-    # Using "/" in paths for OS-agnostic folder creation
+    # Gaming Desktops
     "Gaming Desktops/MAG": "https://softmenu.ir/menu/childmenu/childmenu2/3737",
     "Gaming Desktops/MPG": "https://softmenu.ir/menu/childmenu/childmenu2/3805",
+
+    # Mini PC
     "Mini PC/Asus Nuc": "https://softmenu.ir/menu/childmenu/childmenu2/4404",
     "Mini PC/Cubi": "https://softmenu.ir/menu/childmenu/childmenu2/4300",
     "Mini PC/Maya MD A 12": "https://softmenu.ir/menu/childmenu/childmenu2/3760",
     "Mini PC/MSI PRO DP": "https://softmenu.ir/menu/childmenu/childmenu2/3759",
+
+    # Gaming Notebooks
     "Gaming Notebooks/Thin": "https://softmenu.ir/menu/childmenu/childmenu2/6080",
     "Gaming Notebooks/Stealth": "https://softmenu.ir/menu/childmenu/childmenu2/6077",
     "Gaming Notebooks/Bravo": "https://softmenu.ir/menu/childmenu/childmenu2/6075",
@@ -37,19 +40,29 @@ SITEMAP = {
     "Gaming Notebooks/Raider": "https://softmenu.ir/menu/childmenu/childmenu2/6079",
     "Gaming Notebooks/Sword": "https://softmenu.ir/menu/childmenu/childmenu2/6081",
     "Gaming Notebooks/Cyborg": "https://softmenu.ir/menu/childmenu/childmenu2/6073",
+
+    # Work/Productivity Notebooks
     "Work-Productivity Notebooks/Creator": "https://softmenu.ir/menu/childmenu/childmenu2/6078",
     "Work-Productivity Notebooks/Summit": "https://softmenu.ir/menu/childmenu/childmenu2/6076",
     "Work-Productivity Notebooks/Prestige": "https://softmenu.ir/menu/childmenu/childmenu2/3873",
     "Work-Productivity Notebooks/Modern": "https://softmenu.ir/menu/childmenu/childmenu2/6072",
+
+    # Monitors
     "Monitors/G": "https://softmenu.ir/menu/childmenu/childmenu2/3738",
     "Monitors/MAG": "https://softmenu.ir/menu/childmenu/childmenu2/3900",
     "Monitors/MPG": "https://softmenu.ir/menu/childmenu/childmenu2/3740",
     "Monitors/PRO": "https://softmenu.ir/menu/childmenu/childmenu2/3739",
     "Monitors/Modern": "https://softmenu.ir/menu/childmenu/childmenu2/5997",
     "Monitors/Maya": "https://softmenu.ir/menu/childmenu/childmenu2/6099",
+
+    # AIO (All-in-One)
     "AIO/MSI": "https://softmenu.ir/menu/childmenu/childmenu2/3741",
     "AIO/Maya": "https://softmenu.ir/menu/childmenu/childmenu2/3758",
+
+    # Handhelds
     "Handhelds": "https://softmenu.ir/menu/childmenu/16078",
+
+    # Storage Devices
     "Storage Devices/SD Cards": "https://softmenu.ir/menu/childmenu/childmenu2/3766",
     "Storage Devices/MicroSD cards": "https://softmenu.ir/menu/childmenu/childmenu2/3767",
     "Storage Devices/Flash": "https://softmenu.ir/menu/childmenu/childmenu2/3761",
@@ -57,8 +70,9 @@ SITEMAP = {
     "Storage Devices/Portable SSD": "https://softmenu.ir/menu/childmenu/childmenu2/3757",
     "Storage Devices/Internal HDD": "https://softmenu.ir/menu/childmenu/childmenu2/3777",
     "Storage Devices/Internal NVMe": "https://softmenu.ir/menu/childmenu/childmenu2/3769",
-    "Storage Devices/SSD SATA 2.5": "https://softmenu.ir/menu/childmenu/childmenu2/3768",
-    "PC internals/MB and CPU bundles": "https://softmenu.ir/menu/childmenu/childmenu2/3776"
+    "Storage Devices/SSD SATA 2.5": "https://softmenu.ir/menu/childmenu/childmenu2/3768", # اصلاح " -> '
+    # PC internals (لینک نهایی را برای این دسته پیدا نکردم، اگر لینک دقیق‌تری دارید جایگزین کنید)
+    # "PC internals/MB and CPU bundles": "https://softmenu.ir/menu/childmenu/childmenu2/3776"
 }
 
 # --- Shamsi Date and Folder Config ---
@@ -432,111 +446,120 @@ def scrape_page_parallel(args):
         driver.quit()
 
 # --- Main Scraper Function (Sequential) ---
+def print_summary_table(found_products, error_products):
+    """Prints and logs a summary table with meaningful messages."""
+    if not found_products and not error_products:
+        return
+    summary_lines = []
+    summary_lines.append("\n" + "="*80)
+    page_path = found_products[0]['Category Path'] if found_products else error_products[0]['Category Path']
+    summary_lines.append(f"| {'SCRAPE SUMMARY FOR PAGE: ' + page_path:<76} |")
+    summary_lines.append("="*80)
+    summary_lines.append(f"| {'Product Name':<45} | {'Status':<8} | {'Details':<20} |")
+    summary_lines.append("|" + "-"*47 + "|" + "-"*10 + "|" + "-"*22 + "|")
+
+    for prod in found_products:
+        p_name = prod['Product Name'][:42] + '...' if len(prod['Product Name']) > 45 else prod['Product Name']
+        details = "OK"
+        if prod.get('Live Price (Raw)') == 'Not Found': details = "Price Missing"
+        elif prod.get('Specifications') == 'Not Found': details = "Specs Missing"
+        summary_lines.append(f"| {p_name:<45} | {'SAVED':<8} | {details:<20} |")
+
+    for err in error_products:
+        p_name = err.get('Product Name', 'Page Level Error')
+        p_name_short = p_name[:42] + '...' if len(p_name) > 45 else p_name
+        error_detail = str(err.get('Error', 'Unknown Error'))
+        summary_lines.append(f"| {p_name_short:<45} | {'FAILED':<8} | {error_detail:<20} |")
+
+    summary_lines.append("="*80 + "\n")
+    summary_text = "\n".join(summary_lines)
+    print(summary_text)
+    logger.info(summary_text)
+
+# --- Main Scraper Function (با تمام تغییرات درخواستی) ---
 def scrape_page(driver, current_path, current_url):
     """
-    Scrapes one page for Name, Price, Specs, and takes clean Screenshots.
-    Returns a list of product dictionaries.
+    Scrapes one page robustly, ensuring all products with a name are captured,
+    even if other details like price or specs are missing.
     """
     products_list = []
+    found_products = []
+    error_products = []
     try:
         driver.get(current_url)
-        # Wait 3s for the PRODUCT CONTAINER (div.itemsMenu) to load - ULTRA SPEED OPTIMIZED
-        WebDriverWait(driver, 3).until(
+        # صبر کن تا کانتینر اصلی لود شود
+        WebDriverWait(driver, 20).until(
             EC.presence_of_element_located((By.CSS_SELECTOR, PRODUCT_CONTAINER_SELECTOR))
         )
-        
-        # Find all product containers (div.itemsMenu)
+        # (مهم) حالا صبر کن تا حداقل یک باکس محصول داخل آن ظاهر شود
+        WebDriverWait(driver, 20).until(
+            EC.presence_of_all_elements_located((By.CSS_SELECTOR, f"{PRODUCT_CONTAINER_SELECTOR} {PRODUCT_BOX_SELECTOR}"))
+        )
         product_containers = driver.find_elements(By.CSS_SELECTOR, PRODUCT_CONTAINER_SELECTOR)
-        logger.info(f"Found {len(product_containers)} product containers. Scraping...")
+        logger.info(f"[INFO] Found {len(product_containers)} product containers on '{current_path}'. Starting scrape...")
 
-        for i, container in enumerate(product_containers):
-            logger.info(f"Processing container {i+1}/{len(product_containers)}")
-            
-            # Find the individual product box (div.forclick) inside each container
+        if not product_containers:
+            logger.warning(f"No product containers found on '{current_path}'. Page might be empty.")
+            error_products.append({"Category Path": current_path, "Error": "No product boxes"})
+
+        for i, container in enumerate(product_containers, 1):
+            name, price_raw, specs_clean, ss_path = "N/A", "N/A", "N/A", "Screenshot Failed"
+            specs_structured = {}
+            error_detail = None
+
             try:
                 box = container.find_element(By.CSS_SELECTOR, PRODUCT_BOX_SELECTOR)
-                logger.info(f"[OK] Found product box in container {i+1}")
-            except Exception as e:
-                logger.warning(f"[ERROR] Could not find product box in container {i+1}: {e}")
-                continue
-            name = ""
-            price_raw = "N/A"
-            specs_clean = "N/A"
-            ss_path = "N/A"
-            
-            try:
-                # 1. Get Name (Required)
                 name = box.find_element(By.CSS_SELECTOR, PRODUCT_NAME_SELECTOR).text.strip()
                 if not name:
-                    continue # Skip if box has no name
+                    raise ValueError("Product name is empty")
 
-                # 2. Try to get Price (Optional)
                 try:
                     price_raw = box.find_element(By.CSS_SELECTOR, PRODUCT_PRICE_SELECTOR).text.strip()
-                except Exception as price_e:
-                    price_raw = "N/A" # BUG FIX: Price is optional
+                except Exception:
+                    price_raw = "Not Found"
+                    logger.warning(f"  [WARN] Price not found for product: {name}")
 
-                # 3. Get Specs (Optional, from hidden element) (Request 1)
                 try:
                     specs_element = box.find_element(By.CSS_SELECTOR, PRODUCT_SPECS_SELECTOR)
                     specs_html = specs_element.get_attribute('innerHTML')
                     specs_clean = parse_specs_html(specs_html)
                     specs_structured = parse_specs_structured(specs_html, current_path)
-                except Exception as specs_e:
-                    specs_clean = "N/A" # No specs found
+                except Exception:
+                    specs_clean = "Not Found"
                     specs_structured = {}
-                    
-                # 4. Create Folder and Take Screenshot (Request 2)
+                    logger.warning(f"  [WARN] Specs not found for product: {name}")
+
                 try:
-                    # Create safe folder path (e.g., .../SCREENSHOTS/Gaming Notebooks/Katana)
-                    # os.path.join handles the / or \ correctly
                     safe_path = os.path.join(SCREENSHOT_BASE_DIR, *current_path.split('/'))
                     os.makedirs(safe_path, exist_ok=True)
-                    
-                    # Create safe filename with new format: ProductName_Website name_date
-                    safe_name = f"{sanitize_filename(name)}_Softmenu_{today_str_ss}.png"
+                    safe_name = f"{sanitize_filename(name)}_{today_str_ss}.png"
                     ss_path = os.path.join(safe_path, safe_name)
-                    
-                    # Take screenshot of the ENTIRE container (div.itemsMenu) for better display
-                    # This includes the image, name, price, and all details
                     container.screenshot(ss_path)
-                    logger.info(f"[SCREENSHOT] Screenshot saved: {safe_name}")
                 except Exception as ss_e:
-                    logger.warning(f"Failed to take screenshot for {name}. Error: {ss_e}")
                     ss_path = "Screenshot Failed"
-                    
-                # 5. Create product data dictionary
+                    logger.error(f"  [ERROR] Screenshot failed for {name}: {ss_e}")
+
                 product_data = {
-                    "Category Path": current_path, 
-                    "Product Name": name,
-                    "Live Price (Raw)": price_raw,
-                    "Specifications": specs_clean,
-                    "Screenshot Path": ss_path,
-                    "Page URL": current_url
+                    "Category Path": current_path, "Product Name": name, "Live Price (Raw)": price_raw,
+                    "Specifications": specs_clean, "Screenshot Path": ss_path, "Page URL": current_url,
+                    **specs_structured
                 }
-                
-                # 6. Add structured specs to product data
-                for spec_key, spec_value in specs_structured.items():
-                    product_data[spec_key] = spec_value
-                
-                # 6. Validate product data before adding to list
-                if validate_product_data(product_data):
-                    products_list.append(product_data)
-                    logger.info(f"[OK] Valid product added: {name}")
-                else:
-                    logger.warning(f"[ERROR] Invalid product data, skipping: {name}")
-                
-                # Stylish Terminal Print (Back to Sequential)
-                name_padded = name[:55].ljust(55)
-                formatted_price = format_price(price_raw)
-                print(f"      -> [FOUND] {name_padded} | PRICE: {formatted_price}")
-                
+                products_list.append(product_data)
+                found_products.append(product_data)
+                logger.info(f"  [OK] Product {i}/{len(product_containers)} captured: {name}")
+
             except Exception as e:
-                logger.warning(f"Failed to parse one product box on page {current_path}. Error: {e}")
-        
+                error_info = { "Category Path": current_path, "Product Name": f"Unknown Product #{i}", "Error": "Name not found" }
+                error_products.append(error_info)
+                logger.error(f"  [FATAL] Could not process product #{i}. Critical error: {e}")
+
     except Exception as e:
-        logger.warning(f"No products found on {current_path} (Timeout waiting for {PRODUCT_CONTAINER_SELECTOR}). Error: {e}")
-        
+        error_info = {"Category Path": current_path, "Error": f"Page level error"}
+        error_products.append(error_info)
+        logger.error(f"[FATAL] Could not process page {current_path} ({current_url}). Reason: {e}")
+
+    if found_products or error_products:
+        print_summary_table(found_products, error_products)
     return products_list
 
 # --- Main Starter Function (v13.0 - PARALLEL SPEED OPTIMIZED) ---
@@ -595,80 +618,48 @@ def start_parallel_speed_mapper():
     if all_found_products:
         print(f"\n[Logger]: Saving {len(all_found_products)} products to {OUTPUT_FILE}...")
         df = pd.DataFrame(all_found_products)
-        
-        # Add the formatted price column
         df['Live Price (Formatted)'] = df['Live Price (Raw)'].apply(format_price)
-        
-        # Create the main Excel writer
         try:
             with pd.ExcelWriter(OUTPUT_FILE, engine='openpyxl') as writer:
-                # Group data by the "Base Category" (e.g., "Gaming Notebooks")
-                # We get the base category by splitting the path: "Gaming Notebooks/Thin" -> "Gaming Notebooks"
                 df['Base Category'] = df['Category Path'].apply(lambda x: x.split('/')[0])
-                
                 for category, group_df in df.groupby('Base Category'):
-                    # Prepare final columns with structured specs
                     base_cols = ['Category Path', 'Product Name', 'Live Price (Formatted)', 'Specifications', 'Screenshot Path', 'Page URL']
-                    
-                    # Get all spec columns (excluding base columns)
                     spec_cols = [col for col in group_df.columns if col not in base_cols and col not in ['Base Category', 'Live Price (Raw)']]
-                    
-                    # Category-specific column ordering for better organization
                     if 'Monitors' in category:
-                        # Monitor-specific columns ONLY
                         monitor_cols = ['Screen Size', 'Resolution', 'Refresh Rate', 'Panel Type', 'Curved', 'Response Time', 'Brightness', 'Contrast Ratio', 'Viewing Angle', 'Color Gamut', 'HDR', 'Stand', 'Connectivity', 'Ports']
                         spec_cols = [col for col in monitor_cols if col in spec_cols]
                     elif 'Gaming Notebooks' in category or 'Work-Productivity Notebooks' in category:
-                        # Laptop-specific columns ONLY
                         laptop_cols = ['CPU', 'RAM', 'Storage', 'GPU', 'Screen Size', 'Resolution', 'Operating System', 'Weight', 'Battery', 'Dimensions', 'Processor', 'Graphics', 'Memory', 'Hard Drive', 'SSD', 'HDD']
                         spec_cols = [col for col in laptop_cols if col in spec_cols]
                     elif 'Storage' in category:
-                        # Storage-specific columns ONLY
                         storage_cols = ['Capacity', 'Type', 'Interface', 'Speed', 'Form Factor', 'Size', 'Storage', 'SSD', 'HDD', 'USB', 'SATA', 'NVMe', 'PCIe']
                         spec_cols = [col for col in storage_cols if col in spec_cols]
                     elif 'Gaming Desktops' in category or 'Mini PC' in category:
-                        # Desktop-specific columns ONLY
                         desktop_cols = ['CPU', 'RAM', 'Storage', 'GPU', 'Operating System', 'Weight', 'Dimensions', 'Processor', 'Graphics', 'Memory', 'Hard Drive', 'SSD', 'HDD', 'Power Supply', 'Motherboard', 'Case']
                         spec_cols = [col for col in desktop_cols if col in spec_cols]
                     elif 'AIO' in category:
-                        # AIO-specific columns ONLY
                         aio_cols = ['CPU', 'RAM', 'Storage', 'GPU', 'Screen Size', 'Resolution', 'Operating System', 'Weight', 'Dimensions', 'Processor', 'Graphics', 'Memory', 'Hard Drive', 'SSD', 'HDD']
                         spec_cols = [col for col in aio_cols if col in spec_cols]
                     elif 'Handhelds' in category:
-                        # Handheld-specific columns ONLY
                         handheld_cols = ['CPU', 'RAM', 'Storage', 'GPU', 'Screen Size', 'Resolution', 'Operating System', 'Weight', 'Battery', 'Dimensions', 'Processor', 'Graphics', 'Memory', 'Storage', 'Controller']
                         spec_cols = [col for col in handheld_cols if col in spec_cols]
                     else:
-                        # Default: sort alphabetically
                         spec_cols.sort()
-                    
-                    # Combine base columns with spec columns
                     final_cols = base_cols + spec_cols
-                    
-                    # Ensure columns exist even if empty
                     sheet_df = pd.DataFrame(columns=final_cols)
                     for col in final_cols:
                         if col in group_df.columns:
                             sheet_df[col] = group_df[col]
-                    
-                    # Sanitize sheet name (max 31 chars, no illegal chars)
                     sheet_name = sanitize_filename(category)[:31]
-                    
-                    # Save this group to its own sheet
                     sheet_df.to_excel(writer, sheet_name=sheet_name, index=False)
-                    
-                    # Format the sheet
                     worksheet = writer.sheets[sheet_name]
                     format_excel_sheet(worksheet, sheet_df)
-                    
                     print(f"       -> Saved sheet: {sheet_name} with {len(spec_cols)} spec columns (formatted)")
-
             print(f"[Logger]: SUCCESS! Multi-sheet data saved to {OUTPUT_FILE}")
         except Exception as e:
             print(f"!!! FATAL ERROR saving Excel file: {e}")
             print("Saving as single-sheet CSV fallback: Softmenu_Database_FALLBACK.csv")
             df.to_csv("Softmenu_Database_FALLBACK.csv", index=False, encoding='utf-8-sig')
-
     else:
         print("[Logger]: WARNING: Mapper finished, but no products were found.")
         print("ACTION: Your selectors (div.forclick, p.nameitem, p.priceitem) are likely incorrect.")
@@ -724,43 +715,48 @@ def start_sequential_deep_mapper():
     if all_found_products:
         print(f"\n[Logger]: Saving {len(all_found_products)} products to {OUTPUT_FILE}...")
         df = pd.DataFrame(all_found_products)
-        
-        # Add the formatted price column
         df['Live Price (Formatted)'] = df['Live Price (Raw)'].apply(format_price)
-        
-        # Create the main Excel writer
         try:
             with pd.ExcelWriter(OUTPUT_FILE, engine='openpyxl') as writer:
-                # Group data by the "Base Category"
                 df['Base Category'] = df['Category Path'].apply(lambda x: x.split('/')[0])
-                
                 for category, group_df in df.groupby('Base Category'):
-                    # Prepare final columns
-                    final_cols = ['Category Path', 'Product Name', 'Live Price (Formatted)', 'Specifications', 'Screenshot Path', 'Page URL']
-                    # Ensure columns exist even if empty
+                    base_cols = ['Category Path', 'Product Name', 'Live Price (Formatted)', 'Specifications', 'Screenshot Path', 'Page URL']
+                    spec_cols = [col for col in group_df.columns if col not in base_cols and col not in ['Base Category', 'Live Price (Raw)']]
+                    if 'Monitors' in category:
+                        monitor_cols = ['Screen Size', 'Resolution', 'Refresh Rate', 'Panel Type', 'Curved', 'Response Time', 'Brightness', 'Contrast Ratio', 'Viewing Angle', 'Color Gamut', 'HDR', 'Stand', 'Connectivity', 'Ports']
+                        spec_cols = [col for col in monitor_cols if col in spec_cols]
+                    elif 'Gaming Notebooks' in category or 'Work-Productivity Notebooks' in category:
+                        laptop_cols = ['CPU', 'RAM', 'Storage', 'GPU', 'Screen Size', 'Resolution', 'Operating System', 'Weight', 'Battery', 'Dimensions', 'Processor', 'Graphics', 'Memory', 'Hard Drive', 'SSD', 'HDD']
+                        spec_cols = [col for col in laptop_cols if col in spec_cols]
+                    elif 'Storage' in category:
+                        storage_cols = ['Capacity', 'Type', 'Interface', 'Speed', 'Form Factor', 'Size', 'Storage', 'SSD', 'HDD', 'USB', 'SATA', 'NVMe', 'PCIe']
+                        spec_cols = [col for col in storage_cols if col in spec_cols]
+                    elif 'Gaming Desktops' in category or 'Mini PC' in category:
+                        desktop_cols = ['CPU', 'RAM', 'Storage', 'GPU', 'Operating System', 'Weight', 'Dimensions', 'Processor', 'Graphics', 'Memory', 'Hard Drive', 'SSD', 'HDD', 'Power Supply', 'Motherboard', 'Case']
+                        spec_cols = [col for col in desktop_cols if col in spec_cols]
+                    elif 'AIO' in category:
+                        aio_cols = ['CPU', 'RAM', 'Storage', 'GPU', 'Screen Size', 'Resolution', 'Operating System', 'Weight', 'Dimensions', 'Processor', 'Graphics', 'Memory', 'Hard Drive', 'SSD', 'HDD']
+                        spec_cols = [col for col in aio_cols if col in spec_cols]
+                    elif 'Handhelds' in category:
+                        handheld_cols = ['CPU', 'RAM', 'Storage', 'GPU', 'Screen Size', 'Resolution', 'Operating System', 'Weight', 'Battery', 'Dimensions', 'Processor', 'Graphics', 'Memory', 'Storage', 'Controller']
+                        spec_cols = [col for col in handheld_cols if col in spec_cols]
+                    else:
+                        spec_cols.sort()
+                    final_cols = base_cols + spec_cols
                     sheet_df = pd.DataFrame(columns=final_cols)
                     for col in final_cols:
                         if col in group_df.columns:
                             sheet_df[col] = group_df[col]
-                    
-                    # Sanitize sheet name (max 31 chars, no illegal chars)
                     sheet_name = sanitize_filename(category)[:31]
-                    
-                    # Save this group to its own sheet
                     sheet_df.to_excel(writer, sheet_name=sheet_name, index=False)
-                    
-                    # Format the sheet
                     worksheet = writer.sheets[sheet_name]
                     format_excel_sheet(worksheet, sheet_df)
-                    
                     print(f"       -> Saved sheet: {sheet_name} with {len(spec_cols)} spec columns (formatted)")
-
             print(f"[Logger]: SUCCESS! Multi-sheet data saved to {OUTPUT_FILE}")
         except Exception as e:
             print(f"!!! FATAL ERROR saving Excel file: {e}")
             print("Saving as single-sheet CSV fallback: Softmenu_Database_FALLBACK.csv")
             df.to_csv("Softmenu_Database_FALLBACK.csv", index=False, encoding='utf-8-sig')
-
     else:
         print("[Logger]: WARNING: Mapper finished, but no products were found.")
         print("ACTION: Your selectors (div.forclick, p.nameitem, p.priceitem) are likely incorrect.")

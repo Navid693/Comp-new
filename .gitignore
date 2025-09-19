@@ -1,0 +1,25 @@
+# Ignore screenshot folders
+SOFTMENU_SCREENSHOTS/
+TEST_SCREENSHOTS/
+
+# Ignore log files
+*.log
+
+# Ignore Excel and CSV outputs
+*.xlsx
+*.csv
+
+# Ignore backup files
+ENHANCED_FEATURES/backup_system.py
+
+# Ignore Python cache and environment
+__pycache__/
+*.pyc
+.env
+
+# Ignore other temporary files
+*.tmp
+*.bak
+
+# Ignore Jupyter notebook checkpoints
+.ipynb_checkpoints/

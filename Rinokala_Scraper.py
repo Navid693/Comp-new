@@ -5,330 +5,355 @@ from selenium.webdriver.chrome.service import Service
 from webdriver_manager.chrome import ChromeDriverManager
 from selenium.webdriver.support.ui import WebDriverWait
 from selenium.webdriver.support import expected_conditions as EC
-from selenium.webdriver.common.keys import Keys
 import time
 import jdatetime
 import os
 import re
 import logging
-from concurrent.futures import ThreadPoolExecutor, as_completed
+import glob
+from concurrent.futures import ThreadPoolExecutor
+from openpyxl.styles import Alignment, Font, PatternFill
 
 # --- Configuration ---
 today = jdatetime.date.today()
 today_str_file = today.strftime("%Y-%m-%d")
 today_str_ss = today.strftime("%Y%m%d")
-OUTPUT_FILE = f"Rinokala_Products_{today_str_file}.xlsx"
+OUTPUT_FILE = f"Rinokala_Database_{today_str_file}.xlsx"
 SCREENSHOT_BASE_DIR = os.path.join(os.getcwd(), "RINOKALA_SCREENSHOTS")
 
 # --- Logging Configuration ---
 logging.basicConfig(
     level=logging.INFO,
-    format='%(asctime)s - %(levelname)s - %(message)s',
+    format='%(asctime)s - %(levelname)s - %(threadName)s - %(message)s',
     handlers=[
         logging.FileHandler(f'rinokala_scraper_{today_str_file}.log', encoding='utf-8'),
         logging.StreamHandler()
     ]
 )
 logger = logging.getLogger(__name__)
+logging.getLogger('WDM').setLevel(logging.WARNING) # Quieter webdriver-manager logs
 
-# --- CSS Selectors ---
-SEARCH_INPUT_SELECTOR = "body > header > div.classic-header-mid.py-1.py-lg-2 > div > div > div.col-6.col-md-9 > div > div.classic-header-search.w-100.ml-lg-3.d-none.d-md-block > form > input.form-control.classic-header-search-input.ng-pristine.ng-valid.ng-empty.ng-valid-maxlength.ng-touched"
-PRODUCT_ARTICLE_SELECTOR = "article.store-full-product"
-PRODUCT_NAME_SELECTOR = "h3.store-full-product-title a"
-PRODUCT_PRICE_SELECTOR = "span.store-full-product-price span"
-PRODUCT_LINK_SELECTOR = "h3.store-full-product-title a"
+# --- Rinokala Category URLs ---
+RINOKALA_CATEGORIES = {
+    "Gaming Notebooks": "https://rinokala.com/laptops-and-notebooks/msi-laptops-and-notebooks",
+    "Work-Productivity Notebooks": "https://rinokala.com/laptops-and-notebooks/msi-laptops-and-notebooks",
+    "AIO": "https://rinokala.com/all-in-one-assembled-and-desktop-computer/all-in-one-computers?available=true&filter=153564820,150542403",
+    "Mini PC": "https://rinokala.com/all-in-one-assembled-and-desktop-computer/mini-pc?available=true&filter=153564820,150542403",
+    "Monitors": "https://rinokala.com/accessories-and-components/components-2/monitors?available=true&filter=153564820,150542403",
+    "Storage Devices": "https://rinokala.com/accessories-and-components/accessories/computers-and-laptops-accessories/internal-ssd-and-hdd?filter=164056294,153564820,150542403", # Internal and External merged for simplicity
+    "Gaming Desktops": "https://rinokala.com/all-in-one-assembled-and-desktop-computer/assembled-desktop-computer?available=true&filter=150542403"
+}
 
-# Single product page selectors
-SINGLE_PRODUCT_NAME_SELECTOR = "body > main > div > div > div.product-header.bg-white.rounded.px-25.py-35.ng-scope > div > div.col-lg-7 > div.product-title-container.bg-lighter.py-25.mb-4 > h1"
-SINGLE_PRODUCT_PRICE_SELECTOR = "body > main > div > div > div.product-header.bg-white.rounded.px-25.py-35.ng-scope > div > div.col-lg-7 > div.information-row.d-flex.flex-column.flex-md-row.justify-content-between > form > div.product-controls > div.product-price-wrap > h5.product-price"
+# --- CSS Selectors for Rinokala ---
+PRODUCT_CONTAINER_SELECTOR = "article.store-list-product"
+PRODUCT_NAME_SELECTOR = "h2.store-list-product-title a"
+PRODUCT_PRICE_SELECTOR = "span.price-style"
+PRODUCT_LINK_SELECTOR = "h2.store-list-product-title a"
+NEXT_PAGE_BUTTON_SELECTOR = "a[rel='next']"
 
 # --- Driver Setup ---
 def setup_driver():
-    """Setup Chrome driver with optimizations"""
     options = webdriver.ChromeOptions()
-    options.add_argument("--headless")
+    # options.add_argument("--headless")
     options.add_argument("--no-sandbox")
     options.add_argument("--disable-dev-shm-usage")
-    options.add_argument("--disable-gpu")
-    options.add_argument("--disable-extensions")
-    options.add_argument("--disable-plugins")
-    options.add_argument("--disable-images")
-    options.add_argument("--disable-javascript")
-    options.add_argument("--disable-css")
-    options.add_argument("--disable-web-security")
-    options.add_argument("--disable-features=VizDisplayCompositor")
-    options.add_argument("--disable-background-timer-throttling")
-    options.add_argument("--disable-backgrounding-occluded-windows")
-    options.add_argument("--disable-renderer-backgrounding")
-    options.add_argument("--disable-field-trial-config")
-    options.add_argument("--disable-ipc-flooding-protection")
-    options.add_argument("--disable-blink-features=AutomationControlled")
-    options.add_argument("--disable-client-side-phishing-detection")
-    options.add_argument("--disable-sync")
-    options.add_argument("--disable-translate")
-    options.add_argument("--hide-scrollbars")
-    options.add_argument("--mute-audio")
-    options.add_argument("--no-first-run")
-    options.add_argument("--disable-default-apps")
-    options.add_argument("--disable-popup-blocking")
-    options.add_argument("--log-level=3")
     options.add_argument("--window-size=1920,1080")
     options.add_argument("user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36")
-    
-    options.add_experimental_option("useAutomationExtension", False)
-    options.add_experimental_option("excludeSwitches", ["enable-automation"])
-    options.add_experimental_option("prefs", {
-        "profile.default_content_setting_values": {
-            "images": 2,
-            "javascript": 2,
-            "css": 2,
-            "plugins": 2,
-            "popups": 2,
-            "geolocation": 2,
-            "notifications": 2,
-            "media_stream": 2,
-        }
-    })
-    
     try:
         service = Service(ChromeDriverManager().install())
         driver = webdriver.Chrome(service=service, options=options)
-        driver.set_page_load_timeout(10)
-        driver.implicitly_wait(2)
+        driver.set_page_load_timeout(30)
+        driver.implicitly_wait(5)
         return driver
     except Exception as e:
-        logger.error(f"Failed to start driver: {e}")
+        logger.error(f"Failed to set up Chrome driver: {e}")
         return None
 
 # --- Utility Functions ---
 def sanitize_filename(name):
-    """Clean filename for safe saving"""
-    name = name.replace("/", "_").replace("\\", "_")
-    return re.sub(r'[<>:"|?*]', "", name).strip()
+    return re.sub(r'[<>:"/\\|?*]', '', name).strip()
 
-def format_price(price_text):
-    """Format price text"""
-    if not price_text:
-        return "N/A"
+def format_price_to_int(price_text):
+    if not isinstance(price_text, str) or 'تماس' in price_text or 'ناموجود' in price_text:
+        return 0
+    price_digits = re.sub(r'\D', '', price_text)
+    return int(price_digits) if price_digits else 0
     
-    # Extract numbers from price
-    price_digits = re.sub(r'[^\d]', '', price_text)
-    if price_digits:
-        try:
-            return f"{int(price_digits):,}"
-        except ValueError:
-            return "N/A"
-    return "N/A"
-
-def search_product_on_rinokala(driver, product_name):
-    """Search for a product on Rinokala and return results"""
-    try:
-        logger.info(f"Searching for: {product_name}")
-        
-        # Direct URL search - much faster!
-        search_url = f"https://rinokala.com/site/store/products?query={product_name}&type=product"
-        driver.get(search_url)
-        time.sleep(3)
-        
-        # Find all product articles
-        products = driver.find_elements(By.CSS_SELECTOR, PRODUCT_ARTICLE_SELECTOR)
-        logger.info(f"Found {len(products)} products for '{product_name}'")
-        
-        results = []
-        for i, product in enumerate(products[:5]):  # Limit to first 5 results
-            try:
-                # Get product name
-                name_elem = product.find_element(By.CSS_SELECTOR, PRODUCT_NAME_SELECTOR)
-                name = name_elem.text.strip()
-                
-                # Get product price
-                try:
-                    price_elem = product.find_element(By.CSS_SELECTOR, PRODUCT_PRICE_SELECTOR)
-                    price = price_elem.text.strip()
-                except:
-                    price = "N/A"
-                
-                # Get product link
-                link_elem = product.find_element(By.CSS_SELECTOR, PRODUCT_LINK_SELECTOR)
-                product_url = link_elem.get_attribute('href')
-                if not product_url.startswith('http'):
-                    product_url = "https://rinokala.com" + product_url
-                
-                # Take screenshot
-                screenshot_path = take_product_screenshot(driver, product, name, "search_results")
-                
-                result = {
-                    "Search Term": product_name,
-                    "Product Name": name,
-                    "Price": price,
-                    "Formatted Price": format_price(price),
-                    "Product URL": product_url,
-                    "Screenshot Path": screenshot_path,
-                    "Search Date": today_str_file
-                }
-                
-                results.append(result)
-                logger.info(f"Found product: {name} - {price}")
-                
-            except Exception as e:
-                logger.warning(f"Error processing product {i+1}: {e}")
-                continue
-        
-        return results
-        
-    except Exception as e:
-        logger.error(f"Error searching for '{product_name}': {e}")
-        return []
-
-def take_product_screenshot(driver, product_element, product_name, context=""):
-    """Take screenshot of product element"""
-    try:
-        # Create screenshot directory
-        os.makedirs(SCREENSHOT_BASE_DIR, exist_ok=True)
-        
-        # Create safe filename
-        safe_name = sanitize_filename(product_name)
-        filename = f"{safe_name}_Rinokala_{today_str_ss}.png"
-        screenshot_path = os.path.join(SCREENSHOT_BASE_DIR, filename)
-        
-        # Take screenshot
-        product_element.screenshot(screenshot_path)
-        logger.info(f"Screenshot saved: {filename}")
-        return screenshot_path
-        
-    except Exception as e:
-        logger.warning(f"Failed to take screenshot for {product_name}: {e}")
-        return "Screenshot Failed"
-
-def get_detailed_product_info(driver, product_url):
-    """Get detailed product information from product page"""
-    try:
-        driver.get(product_url)
-        time.sleep(2)
-        
-        # Get detailed name
-        try:
-            name_elem = WebDriverWait(driver, 5).until(
-                EC.presence_of_element_located((By.CSS_SELECTOR, SINGLE_PRODUCT_NAME_SELECTOR))
-            )
-            detailed_name = name_elem.text.strip()
-        except:
-            detailed_name = "N/A"
-        
-        # Get detailed price
-        try:
-            price_elem = driver.find_element(By.CSS_SELECTOR, SINGLE_PRODUCT_PRICE_SELECTOR)
-            detailed_price = price_elem.text.strip()
-        except:
-            detailed_price = "N/A"
-        
-        return {
-            "Detailed Name": detailed_name,
-            "Detailed Price": detailed_price,
-            "Formatted Detailed Price": format_price(detailed_price)
-        }
-        
-    except Exception as e:
-        logger.warning(f"Error getting detailed info from {product_url}: {e}")
-        return {
-            "Detailed Name": "N/A",
-            "Detailed Price": "N/A",
-            "Formatted Detailed Price": "N/A"
-        }
-
-# --- Main Scraper Function ---
-def scrape_rinokala_products(softmenu_products):
-    """Main function to scrape Rinokala for products from Softmenu"""
-    print("=== Rinokala Scraper Started ===")
-    print(f"Output file: {OUTPUT_FILE}")
-    print(f"Screenshots will be saved to: {SCREENSHOT_BASE_DIR}")
+def simple_text_match(softmenu_name, rinokala_name):
+    """Extracts alphanumeric parts from softmenu_name and checks if they all exist in rinokala_name."""
+    softmenu_name_lower = softmenu_name.lower()
+    rinokala_name_lower = rinokala_name.lower()
     
-    # Create screenshot directory
-    os.makedirs(SCREENSHOT_BASE_DIR, exist_ok=True)
+    # Extract model numbers, series names etc. (e.g., 'b12vfk', 'rtx-4060', 'gf63')
+    key_terms = re.findall(r'[a-zA-Z0-9]{2,}[a-zA-Z0-9-]*[a-zA-Z0-9]', softmenu_name_lower)
+    key_terms = [t for t in key_terms if t not in ['msi', 'laptop', 'gb', 'tb']] # remove generic terms
     
+    if not key_terms:
+        return False
+
+    return all(term in rinokala_name_lower for term in key_terms)
+
+# --- NEW: Enhanced Reporting Functions ---
+def print_rinokala_summary_table(category, results):
+    """Prints a detailed summary table for a single category scrape."""
+    summary_lines = ["\n" + "="*85]
+    summary_lines.append(f"| {'RINOKALA MATCHING SUMMARY FOR CATEGORY: ' + category:<81} |")
+    summary_lines.append("="*85)
+    summary_lines.append(f"| {'Softmenu Product Name':<40} | {'Status':<10} | {'Details / Rinokala Match':<30} |")
+    summary_lines.append("|" + "-"*42 + "|" + "-"*12 + "|" + "-"*32 + "|")
+
+    for res in results['matched']:
+        sm_name = res['softmenu_name'][:37] + '...' if len(res['softmenu_name']) > 40 else res['softmenu_name']
+        rk_name = res['rinokala_name'][:27] + '...' if len(res['rinokala_name']) > 30 else res['rinokala_name']
+        summary_lines.append(f"| {sm_name:<40} | {'MATCHED':<10} | {rk_name:<30} |")
+        
+    for res in results['unmatched']:
+        sm_name = res['softmenu_name'][:37] + '...' if len(res['softmenu_name']) > 40 else res['softmenu_name']
+        summary_lines.append(f"| {sm_name:<40} | {'NO MATCH':<10} | {'Not found on Rinokala':<30} |")
+        
+    for res in results['errors']:
+        sm_name = res['softmenu_name'][:37] + '...' if len(res['softmenu_name']) > 40 else res['softmenu_name']
+        error = res['error'][:27] + '...' if len(res['error']) > 30 else res['error']
+        summary_lines.append(f"| {sm_name:<40} | {'ERROR':<10} | {error:<30} |")
+        
+    summary_lines.append("="*85 + "\n")
+    summary_text = "\n".join(summary_lines)
+    print(summary_text)
+    logger.info(summary_text)
+
+# --- Core Scraping Logic (Refactored for Robustness) ---
+def process_rinokala_category(args):
+    """
+    Scrapes a single Rinokala category, matches products against the Softmenu list,
+    and returns a structured result with detailed stats.
+    """
+    category, softmenu_products = args
+    category_url = RINOKALA_CATEGORIES.get(category)
+    if not category_url:
+        logger.warning(f"No URL defined for category '{category}'. Skipping.")
+        return {'matched': [], 'unmatched': [], 'errors': []}
+
+    logger.info(f"Starting process for category: '{category}' with {len(softmenu_products)} products to find.")
     driver = setup_driver()
     if not driver:
-        print("Failed to setup driver!")
-        return
-    
-    all_results = []
-    total_products = len(softmenu_products)
-    
-    print(f"Searching for {total_products} products on Rinokala...")
-    start_time = time.time()
-    
-    for i, product in enumerate(softmenu_products):
-        product_name = product.get("Product Name", "")
-        if not product_name:
-            continue
-            
-        print(f"[{i+1}/{total_products}] Searching: {product_name[:50]}...")
-        
-        # Search for product
-        search_results = search_product_on_rinokala(driver, product_name)
-        
-        if search_results:
-            # Take the first (most relevant) result
-            best_match = search_results[0]
-            
-            # Get detailed info from product page
-            detailed_info = get_detailed_product_info(driver, best_match["Product URL"])
-            
-            # Combine all information
-            final_result = {
-                "Softmenu Product": product_name,
-                "Softmenu Price": product.get("Live Price (Formatted)", "N/A"),
-                "Rinokala Product": best_match["Product Name"],
-                "Rinokala Price": best_match["Formatted Price"],
-                "Rinokala URL": best_match["Product URL"],
-                "Screenshot Path": best_match["Screenshot Path"],
-                "Search Date": today_str_file,
-                **detailed_info
-            }
-            
-            all_results.append(final_result)
-            print(f"  -> Found: {best_match['Product Name'][:40]} - {best_match['Formatted Price']}")
-        else:
-            print(f"  -> No results found")
-        
-        # Small delay between searches
-        time.sleep(1)
-    
-    driver.quit()
-    
-    end_time = time.time()
-    total_time = end_time - start_time
-    
-    print(f"\n=== Scraping Complete ===")
-    print(f"Total time: {total_time:.2f} seconds")
-    print(f"Found {len(all_results)} matching products")
-    
-    # Save to Excel
-    if all_results:
-        df = pd.DataFrame(all_results)
-        df.to_excel(OUTPUT_FILE, index=False, engine='openpyxl')
-        print(f"Results saved to: {OUTPUT_FILE}")
-    else:
-        print("No results to save")
+        return {'matched': [], 'unmatched': [], 'errors': []}
 
-# --- Test Function ---
-def test_rinokala_scraper():
-    """Test the scraper with a sample product"""
-    print("Testing Rinokala scraper...")
+    all_rinokala_products = []
+    try:
+        # Step 1: Scrape all products from all pages in the category
+        current_url = category_url
+        page_num = 1
+        while current_url:
+            for attempt in range(3): # Retry mechanism
+                try:
+                    logger.info(f"Scraping page {page_num} for '{category}'...")
+                    driver.get(current_url)
+                    WebDriverWait(driver, 15).until(EC.presence_of_element_located((By.CSS_SELECTOR, PRODUCT_CONTAINER_SELECTOR)))
+                    product_elements = driver.find_elements(By.CSS_SELECTOR, PRODUCT_CONTAINER_SELECTOR)
+                    for element in product_elements:
+                        all_rinokala_products.append({
+                            "element": element,
+                            "name": element.find_element(By.CSS_SELECTOR, PRODUCT_NAME_SELECTOR).text.strip(),
+                            "price": element.find_element(By.CSS_SELECTOR, PRODUCT_PRICE_SELECTOR).text.strip(),
+                            "url": element.find_element(By.CSS_SELECTOR, PRODUCT_LINK_SELECTOR).get_attribute('href')
+                        })
+                    break # Success, exit retry loop
+                except Exception as e:
+                    logger.warning(f"Attempt {attempt + 1}/3 failed for page {page_num} of '{category}': {e}")
+                    time.sleep(3)
+            else:
+                logger.error(f"All 3 attempts failed for page {page_num} of '{category}'. Moving on.")
+
+            try:
+                current_url = driver.find_element(By.CSS_SELECTOR, NEXT_PAGE_BUTTON_SELECTOR).get_attribute('href')
+                page_num += 1
+                time.sleep(1) # Be gentle
+            except Exception:
+                current_url = None
+    finally:
+        driver.quit()
+
+    logger.info(f"Scraped {len(all_rinokala_products)} total products from Rinokala for '{category}'. Now matching...")
+
+    # Step 2: Match Softmenu products against the scraped list
+    results = {'matched': [], 'unmatched': [], 'errors': []}
+    sm_products_to_match = list(softmenu_products)
+
+    for rk_product in all_rinokala_products:
+        for sm_product in sm_products_to_match:
+            if simple_text_match(sm_product["Product Name"], rk_product["name"]):
+                try:
+                    # Simplified screenshot path
+                    safe_path = os.path.join(SCREENSHOT_BASE_DIR, sanitize_filename(category))
+                    os.makedirs(safe_path, exist_ok=True)
+                    ss_filename = f"{sanitize_filename(rk_product['name'])}_{today_str_ss}.png"
+                    ss_path = os.path.join(safe_path, ss_filename)
+                    rk_product["element"].screenshot(ss_path)
+
+                    results['matched'].append({
+                        "softmenu_name": sm_product["Product Name"],
+                        "rinokala_name": rk_product["name"],
+                        "Category": category,
+                        "Rinokala Price (Raw)": rk_product["price"],
+                        "Rinokala URL": rk_product["url"],
+                        "Screenshot Path": ss_path
+                    })
+                    sm_products_to_match.remove(sm_product) # Remove from list to avoid re-matching
+                    logger.info(f"MATCH FOUND: '{sm_product['Product Name']}' -> '{rk_product['name']}'")
+                    break # Move to next Rinokala product
+                except Exception as e:
+                    results['errors'].append({"softmenu_name": sm_product["Product Name"], "error": f"Screenshot failed: {e}"})
+                    sm_products_to_match.remove(sm_product)
+                    break
     
-    # Sample product for testing
-    test_products = [
-        {"Product Name": "لپتاپ", "Live Price (Formatted)": "15,000,000"}
-    ]
+    # Any remaining products in sm_products_to_match are unmatched
+    for sm_product in sm_products_to_match:
+        results['unmatched'].append({"softmenu_name": sm_product["Product Name"]})
+
+    print_rinokala_summary_table(category, results)
+    return results
+
+# --- NEW: QA Report and Excel Functions ---
+def generate_qa_report(all_results):
+    """Generates a comprehensive QA report for the entire Rinokala scrape."""
+    matched_count = len(all_results)
+    unmatched_count = sum(len(res.get('unmatched', [])) for res in all_results.values())
+    error_count = sum(len(res.get('errors', [])) for res in all_results.values())
+    total_searched = matched_count + unmatched_count + error_count
     
-    scrape_rinokala_products(test_products)
+    if total_searched == 0:
+        logger.warning("QA REPORT: No products were searched. Cannot generate report.")
+        return
+        
+    match_rate = (matched_count / total_searched) * 100
+
+    logger.info("="*80)
+    logger.info(f"| {'RINOKALA SCRAPER QUALITY ASSURANCE (QA) DASHBOARD':^76} |")
+    logger.info("="*80)
+    logger.info(f"  Total Products Searched For: {total_searched}")
+    logger.info(f"  - Products Matched: {matched_count}")
+    logger.info(f"  - Products Not Found: {unmatched_count}")
+    logger.info(f"  - Errors During Processing: {error_count}")
+    logger.info(f"  - Overall Match Rate: {match_rate:.2f}%")
+    logger.info("-" * 80)
+    logger.info("  [UNMATCHED PRODUCTS SUMMARY (Top 10)]")
+    
+    unmatched_list = [item['softmenu_name'] for res in all_results.values() for item in res.get('unmatched', [])]
+    if unmatched_list:
+        for i, name in enumerate(unmatched_list[:10]):
+            logger.warning(f"    - {name}")
+        if len(unmatched_list) > 10:
+            logger.warning("    - ... and more.")
+    else:
+        logger.info("    ✅ All products were successfully matched or processed!")
+    logger.info("="*80)
+
+def save_to_excel(matched_products, output_filename):
+    """Saves the final matched products to a beautifully formatted Excel file."""
+    if not matched_products:
+        logger.warning("No matched products to save. Excel file will not be created.")
+        return
+
+    df = pd.DataFrame(matched_products)
+    df = df.rename(columns={
+        "rinokala_name": "Product Name",
+        "Rinokala Price (Raw)": "Live Price (Raw)",
+        "Rinokala URL": "Page URL",
+    })
+    
+    # Add Specifications column for consistency
+    df["Specifications"] = "N/A"
+    
+    # Process price
+    df["Live Price (Formatted)"] = df["Live Price (Raw)"].apply(lambda x: f"{format_price_to_int(x):,}")
+
+    # Reorder columns
+    column_order = ["Category", "Product Name", "Live Price (Formatted)", "Specifications", "Screenshot Path", "Page URL"]
+    df = df[column_order]
+
+    try:
+        with pd.ExcelWriter(output_filename, engine='openpyxl') as writer:
+            df.to_excel(writer, sheet_name="Rinokala Products", index=False)
+            worksheet = writer.sheets["Rinokala Products"]
+
+            header_font = Font(bold=True, color="FFFFFF")
+            header_fill = PatternFill(start_color="D9534F", end_color="D9534F", fill_type="solid") # Rinokala Red
+            center_alignment = Alignment(horizontal="center", vertical="center", wrap_text=True)
+
+            for col_num, value in enumerate(df.columns.values, 1):
+                cell = worksheet.cell(row=1, column=col_num)
+                cell.font = header_font
+                cell.fill = header_fill
+                cell.alignment = center_alignment
+
+            for row in worksheet.iter_rows(min_row=2, max_row=len(df)+1):
+                for cell in row:
+                    cell.alignment = center_alignment
+            
+            for column in worksheet.columns:
+                max_length = max(len(str(cell.value)) for cell in column)
+                adjusted_width = min(max(max_length + 2, 15), 50)
+                worksheet.column_dimensions[column[0].column_letter].width = adjusted_width
+        
+        logger.info(f"SUCCESS! Results saved to formatted Excel file: {output_filename}")
+    except Exception as e:
+        logger.error(f"Failed to save Excel file: {e}")
+
 
 # --- Main Execution ---
-if __name__ == "__main__":
-    import sys
+def main():
+    logger.info("=== Rinokala Scraper (Enhanced Version) Started ===")
+    os.makedirs(SCREENSHOT_BASE_DIR, exist_ok=True)
     
-    if len(sys.argv) > 1 and sys.argv[1] == "test":
-        test_rinokala_scraper()
-    else:
-        print("Rinokala Scraper - Ready to use with Softmenu products")
-        print("Usage: python Rinokala_Scraper.py test")
+    # 1. Find and read the latest Softmenu Excel file
+    try:
+        softmenu_file = max(glob.glob("Softmenu_Database_*.xlsx"), key=os.path.getctime)
+        logger.info(f"Using Softmenu data from: {softmenu_file}")
+        xls = pd.ExcelFile(softmenu_file)
+    except (ValueError, FileNotFoundError):
+        logger.error("FATAL: No 'Softmenu_Database_*.xlsx' file found. Run the Softmenu scraper first.")
+        return
+
+    # 2. Group available products by a simplified category key
+    products_to_find = {}
+    for sheet_name in xls.sheet_names:
+        df = pd.read_excel(xls, sheet_name=sheet_name)
+        # Map sheet names to our RINOKALA_CATEGORIES keys
+        category_key = next((cat for cat in RINOKALA_CATEGORIES if cat.startswith(sheet_name.split('/')[0])), None)
+        if not category_key:
+            continue
+        
+        if category_key not in products_to_find:
+            products_to_find[category_key] = []
+        
+        available_products = df[df['Live Price (Formatted)'].notna() & ~df['Live Price (Formatted)'].isin(['N/A', ''])]
+        products_to_find[category_key].extend(available_products.to_dict('records'))
+    
+    total_products_to_find = sum(len(prods) for prods in products_to_find.values())
+    logger.info(f"Found {total_products_to_find} available products from Softmenu to search for on Rinokala.")
+
+    # 3. Scrape concurrently
+    all_category_results = {}
+    start_time = time.time()
+    
+    with ThreadPoolExecutor(max_workers=len(products_to_find), thread_name_prefix='Rinokala') as executor:
+        future_to_category = {
+            executor.submit(process_rinokala_category, (cat, prods)): cat
+            for cat, prods in products_to_find.items()
+        }
+        for future in future_to_category:
+            category = future_to_category[future]
+            try:
+                all_category_results[category] = future.result()
+            except Exception as e:
+                logger.error(f"Thread for category '{category}' raised an exception: {e}")
+
+    # 4. Final Reporting and Saving
+    logger.info(f"--- All Categories Processed in {time.time() - start_time:.2f} seconds ---")
+    generate_qa_report(all_category_results)
+    
+    final_matched_products = [match for res in all_category_results.values() for match in res.get('matched', [])]
+    save_to_excel(final_matched_products, OUTPUT_FILE)
+    
+if __name__ == "__main__":
+    main()
