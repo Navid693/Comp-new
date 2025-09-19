@@ -1,0 +1,20 @@
+# Core Dependencies
+pandas>=1.5.0
+selenium>=4.15.0
+webdriver-manager>=4.0.0
+openpyxl>=3.1.0
+jdatetime>=4.1.0
+requests>=2.31.0
+
+# Enhanced Features Dependencies
+schedule>=1.2.0
+Pillow>=10.0.0
+
+# Optional Dependencies (for email notifications)
+# smtplib (built-in)
+# email (built-in)
+
+# Development Dependencies (optional)
+# pytest>=7.4.0
+# black>=23.0.0
+# flake8>=6.0.0

@@ -1,0 +1,2082 @@
+2025-09-18 17:58:23,039 - INFO - ====== WebDriver manager ======
+2025-09-18 17:58:23,040 - INFO - ====== WebDriver manager ======
+2025-09-18 17:58:23,040 - INFO - ====== WebDriver manager ======
+2025-09-18 17:58:23,041 - INFO - ====== WebDriver manager ======
+2025-09-18 17:58:23,041 - INFO - ====== WebDriver manager ======
+2025-09-18 17:58:23,042 - INFO - ====== WebDriver manager ======
+2025-09-18 17:58:23,042 - INFO - ====== WebDriver manager ======
+2025-09-18 17:58:23,043 - INFO - ====== WebDriver manager ======
+2025-09-18 17:58:24,141 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 17:58:24,143 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 17:58:24,145 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 17:58:24,156 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 17:58:24,161 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 17:58:24,161 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 17:58:24,161 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 17:58:24,180 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 17:58:25,243 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 17:58:25,248 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 17:58:25,256 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 17:58:25,272 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 17:58:25,275 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 17:58:25,296 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 17:58:25,320 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 17:58:26,317 - INFO - There is no [win64] chromedriver "140.0.7339.185" for browser google-chrome "140.0.7339" in cache
+2025-09-18 17:58:26,318 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 17:58:26,351 - INFO - There is no [win64] chromedriver "140.0.7339.185" for browser google-chrome "140.0.7339" in cache
+2025-09-18 17:58:26,351 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 17:58:26,353 - INFO - There is no [win64] chromedriver "140.0.7339.185" for browser google-chrome "140.0.7339" in cache
+2025-09-18 17:58:26,353 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 17:58:26,366 - INFO - There is no [win64] chromedriver "140.0.7339.185" for browser google-chrome "140.0.7339" in cache
+2025-09-18 17:58:26,367 - INFO - There is no [win64] chromedriver "140.0.7339.185" for browser google-chrome "140.0.7339" in cache
+2025-09-18 17:58:26,367 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 17:58:26,367 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 17:58:26,412 - INFO - There is no [win64] chromedriver "140.0.7339.185" for browser google-chrome "140.0.7339" in cache
+2025-09-18 17:58:26,412 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 17:58:26,453 - INFO - There is no [win64] chromedriver "140.0.7339.185" for browser google-chrome "140.0.7339" in cache
+2025-09-18 17:58:26,453 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 17:58:28,835 - INFO - WebDriver version 140.0.7339.185 selected
+2025-09-18 17:58:28,839 - INFO - Modern chrome version https://storage.googleapis.com/chrome-for-testing-public/140.0.7339.185/win32/chromedriver-win32.zip
+2025-09-18 17:58:28,839 - INFO - About to download new driver from https://storage.googleapis.com/chrome-for-testing-public/140.0.7339.185/win32/chromedriver-win32.zip
+2025-09-18 17:58:28,876 - INFO - WebDriver version 140.0.7339.185 selected
+2025-09-18 17:58:28,881 - INFO - Modern chrome version https://storage.googleapis.com/chrome-for-testing-public/140.0.7339.185/win32/chromedriver-win32.zip
+2025-09-18 17:58:28,882 - INFO - About to download new driver from https://storage.googleapis.com/chrome-for-testing-public/140.0.7339.185/win32/chromedriver-win32.zip
+2025-09-18 17:58:28,895 - INFO - WebDriver version 140.0.7339.185 selected
+2025-09-18 17:58:28,899 - INFO - Modern chrome version https://storage.googleapis.com/chrome-for-testing-public/140.0.7339.185/win32/chromedriver-win32.zip
+2025-09-18 17:58:28,927 - INFO - WebDriver version 140.0.7339.185 selected
+2025-09-18 17:58:28,928 - INFO - WebDriver version 140.0.7339.185 selected
+2025-09-18 17:58:28,928 - INFO - About to download new driver from https://storage.googleapis.com/chrome-for-testing-public/140.0.7339.185/win32/chromedriver-win32.zip
+2025-09-18 17:58:28,931 - INFO - Modern chrome version https://storage.googleapis.com/chrome-for-testing-public/140.0.7339.185/win32/chromedriver-win32.zip
+2025-09-18 17:58:28,936 - INFO - Modern chrome version https://storage.googleapis.com/chrome-for-testing-public/140.0.7339.185/win32/chromedriver-win32.zip
+2025-09-18 17:58:28,938 - INFO - About to download new driver from https://storage.googleapis.com/chrome-for-testing-public/140.0.7339.185/win32/chromedriver-win32.zip
+2025-09-18 17:58:28,938 - INFO - About to download new driver from https://storage.googleapis.com/chrome-for-testing-public/140.0.7339.185/win32/chromedriver-win32.zip
+2025-09-18 17:58:28,950 - INFO - WebDriver version 140.0.7339.185 selected
+2025-09-18 17:58:28,954 - INFO - Modern chrome version https://storage.googleapis.com/chrome-for-testing-public/140.0.7339.185/win32/chromedriver-win32.zip
+2025-09-18 17:58:28,954 - INFO - About to download new driver from https://storage.googleapis.com/chrome-for-testing-public/140.0.7339.185/win32/chromedriver-win32.zip
+2025-09-18 17:58:29,264 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 17:58:29,990 - INFO - Driver downloading response is 200
+2025-09-18 17:58:30,018 - INFO - Driver downloading response is 200
+2025-09-18 17:58:30,032 - INFO - Driver downloading response is 200
+2025-09-18 17:58:30,032 - INFO - Driver downloading response is 200
+2025-09-18 17:58:30,051 - INFO - Driver downloading response is 200
+2025-09-18 17:58:30,052 - INFO - Driver downloading response is 200
+2025-09-18 17:58:30,489 - INFO - There is no [win64] chromedriver "140.0.7339.185" for browser google-chrome "140.0.7339" in cache
+2025-09-18 17:58:30,489 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 17:58:35,366 - INFO - WebDriver version 140.0.7339.185 selected
+2025-09-18 17:58:35,368 - INFO - Modern chrome version https://storage.googleapis.com/chrome-for-testing-public/140.0.7339.185/win32/chromedriver-win32.zip
+2025-09-18 17:58:35,368 - INFO - About to download new driver from https://storage.googleapis.com/chrome-for-testing-public/140.0.7339.185/win32/chromedriver-win32.zip
+2025-09-18 17:58:35,394 - INFO - WebDriver version 140.0.7339.185 selected
+2025-09-18 17:58:35,397 - INFO - Modern chrome version https://storage.googleapis.com/chrome-for-testing-public/140.0.7339.185/win32/chromedriver-win32.zip
+2025-09-18 17:58:35,397 - INFO - About to download new driver from https://storage.googleapis.com/chrome-for-testing-public/140.0.7339.185/win32/chromedriver-win32.zip
+2025-09-18 17:58:37,842 - INFO - Driver downloading response is 200
+2025-09-18 17:58:37,844 - INFO - Driver downloading response is 200
+2025-09-18 17:58:49,237 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 17:58:50,424 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 17:58:50,953 - INFO - Driver has been saved in cache [C:\Users\navid\.wdm\drivers\chromedriver\win64\140.0.7339.185]
+2025-09-18 17:58:51,479 - INFO - Driver has been saved in cache [C:\Users\navid\.wdm\drivers\chromedriver\win64\140.0.7339.185]
+2025-09-18 17:58:53,540 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 17:58:54,696 - INFO - Driver has been saved in cache [C:\Users\navid\.wdm\drivers\chromedriver\win64\140.0.7339.185]
+2025-09-18 17:58:55,505 - INFO - Found 2 product containers. Scraping...
+2025-09-18 17:58:55,505 - INFO - Processing container 1/2
+2025-09-18 17:58:55,647 - INFO - [SCREENSHOT] Correct state screenshot saved: THIN 15 B13UC_i7_Softmenu_14040627.png
+2025-09-18 17:58:55,647 - INFO - [OK] Valid product added: THIN 15 B13UC/i7
+2025-09-18 17:58:55,647 - INFO - Processing container 2/2
+2025-09-18 17:58:55,736 - INFO - [SCREENSHOT] Correct state screenshot saved: THIN 15 B13UCX_Softmenu_14040627.png
+2025-09-18 17:58:55,736 - INFO - [OK] Valid product added: THIN 15 B13UCX
+2025-09-18 17:58:55,809 - INFO - Found 2 product containers. Scraping...
+2025-09-18 17:58:55,809 - INFO - Processing container 1/2
+2025-09-18 17:58:55,911 - INFO - [SCREENSHOT] Correct state screenshot saved: Maya MD A12 I3_Softmenu_14040627.png
+2025-09-18 17:58:55,911 - INFO - [OK] Valid product added: Maya MD A12 I3
+2025-09-18 17:58:55,911 - INFO - Processing container 2/2
+2025-09-18 17:58:55,984 - INFO - [SCREENSHOT] Correct state screenshot saved: MAYA MD A12 (H13)_Softmenu_14040627.png
+2025-09-18 17:58:55,984 - INFO - [OK] Valid product added: MAYA MD A12 (H13)
+2025-09-18 17:58:56,498 - INFO - ====== WebDriver manager ======
+2025-09-18 17:58:56,740 - INFO - ====== WebDriver manager ======
+2025-09-18 17:58:57,242 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 17:58:57,453 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 17:58:58,770 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 17:58:58,913 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 17:59:00,891 - INFO - Driver [C:\Users\navid\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver-win32/chromedriver.exe] found in cache
+2025-09-18 17:59:00,897 - INFO - Driver [C:\Users\navid\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver-win32/chromedriver.exe] found in cache
+2025-09-18 17:59:01,149 - INFO - Found 3 product containers. Scraping...
+2025-09-18 17:59:01,149 - INFO - Processing container 1/3
+2025-09-18 17:59:01,248 - INFO - [SCREENSHOT] Correct state screenshot saved: Cubi 5 12 N200_Softmenu_14040627.png
+2025-09-18 17:59:01,250 - INFO - [OK] Valid product added: Cubi 5 12 N200
+2025-09-18 17:59:01,250 - INFO - Processing container 2/3
+2025-09-18 17:59:01,337 - INFO - [SCREENSHOT] Correct state screenshot saved: Cubi 5 12 I3_Softmenu_14040627.png
+2025-09-18 17:59:01,337 - INFO - [OK] Valid product added: Cubi 5 12 I3
+2025-09-18 17:59:01,338 - INFO - Processing container 3/3
+2025-09-18 17:59:01,424 - INFO - [SCREENSHOT] Correct state screenshot saved: Cubi 5 12 I5_Softmenu_14040627.png
+2025-09-18 17:59:01,424 - INFO - [OK] Valid product added: Cubi 5 12 I5
+2025-09-18 17:59:02,504 - INFO - ====== WebDriver manager ======
+2025-09-18 17:59:02,720 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 17:59:02,742 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 17:59:03,271 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 17:59:03,707 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 17:59:03,956 - ERROR - Failed to start driver: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\navid\\.wdm\\drivers\\chromedriver\\win64\\140.0.7339.185\\chromedriver-win32\\THIRD_PARTY_NOTICES.chromedriver' -> 'C:\\Users\\navid\\.wdm\\drivers\\chromedriver\\win64\\140.0.7339.185\\THIRD_PARTY_NOTICES.chromedriver'
+2025-09-18 17:59:03,957 - INFO - ====== WebDriver manager ======
+2025-09-18 17:59:03,962 - ERROR - Failed to start driver: [WinError 2] The system cannot find the file specified: 'C:\\Users\\navid\\.wdm\\drivers\\chromedriver\\win64\\140.0.7339.185\\chromedriver-win32\\LICENSE.chromedriver' -> 'C:\\Users\\navid\\.wdm\\drivers\\chromedriver\\win64\\140.0.7339.185\\LICENSE.chromedriver'
+2025-09-18 17:59:03,963 - INFO - ====== WebDriver manager ======
+2025-09-18 17:59:04,644 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 17:59:04,665 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 17:59:04,700 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 17:59:05,026 - INFO - Driver has been saved in cache [C:\Users\navid\.wdm\drivers\chromedriver\win64\140.0.7339.185]
+2025-09-18 17:59:05,118 - INFO - Found 1 product containers. Scraping...
+2025-09-18 17:59:05,118 - INFO - Processing container 1/1
+2025-09-18 17:59:05,169 - INFO - Found 1 product containers. Scraping...
+2025-09-18 17:59:05,169 - INFO - Processing container 1/1
+2025-09-18 17:59:05,234 - INFO - [SCREENSHOT] Correct state screenshot saved: BRAVO 15 C7VFKP_Softmenu_14040627.png
+2025-09-18 17:59:05,234 - INFO - [OK] Valid product added: BRAVO 15 C7VFKP
+2025-09-18 17:59:05,269 - WARNING - Failed to process one product container. Error: [WinError 2] The system cannot find the file specified: 'C:\\Users\\navid\\Desktop\\Comp\\COMP\\SOFTMENU_SCREENSHOTS\\temp_screenshot_0.png' -> 'C:\\Users\\navid\\Desktop\\Comp\\COMP\\SOFTMENU_SCREENSHOTS\\Gaming Notebooks\\Katana\\KATANA 15 B13VFK_Softmenu_14040627.png'
+2025-09-18 17:59:05,763 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 17:59:05,791 - INFO - ====== WebDriver manager ======
+2025-09-18 17:59:05,802 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 17:59:05,807 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 17:59:05,828 - INFO - ====== WebDriver manager ======
+2025-09-18 17:59:06,492 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 17:59:06,576 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 17:59:06,904 - INFO - Driver [C:\Users\navid\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-18 17:59:06,952 - INFO - Driver [C:\Users\navid\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-18 17:59:07,162 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 17:59:07,534 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 17:59:07,664 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 17:59:08,117 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 17:59:08,284 - INFO - Driver has been saved in cache [C:\Users\navid\.wdm\drivers\chromedriver\win64\140.0.7339.185]
+2025-09-18 17:59:08,324 - WARNING - No products found on Gaming Notebooks/Cyborg. Error: ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))
+2025-09-18 17:59:08,324 - WARNING - No products found on Gaming Notebooks/Sword. Error: ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))
+2025-09-18 17:59:08,336 - WARNING - No products found on Mini PC/Asus Nuc. Error: ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))
+2025-09-18 17:59:08,389 - INFO - WebDriver version 140.0.7339.185 selected
+2025-09-18 17:59:08,392 - INFO - Modern chrome version https://storage.googleapis.com/chrome-for-testing-public/140.0.7339.185/win32/chromedriver-win32.zip
+2025-09-18 17:59:08,392 - INFO - About to download new driver from https://storage.googleapis.com/chrome-for-testing-public/140.0.7339.185/win32/chromedriver-win32.zip
+2025-09-18 17:59:08,696 - INFO - Driver [C:\Users\navid\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-18 17:59:08,762 - INFO - Driver [C:\Users\navid\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-18 17:59:09,337 - INFO - Driver has been saved in cache [C:\Users\navid\.wdm\drivers\chromedriver\win64\140.0.7339.185]
+2025-09-18 17:59:09,443 - INFO - Driver downloading response is 200
+2025-09-18 17:59:10,717 - ERROR - Failed to start driver: Message: Service C:\Users\navid\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe unexpectedly exited. Status code was: 3221225786
+
+2025-09-18 17:59:10,720 - INFO - ====== WebDriver manager ======
+2025-09-18 17:59:10,794 - ERROR - Failed to start driver: Message: Service C:\Users\navid\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe unexpectedly exited. Status code was: 3221225786
+
+2025-09-18 17:59:10,794 - INFO - ====== WebDriver manager ======
+2025-09-18 18:13:22,294 - INFO - ====== WebDriver manager ======
+2025-09-18 18:13:22,295 - INFO - ====== WebDriver manager ======
+2025-09-18 18:13:22,297 - INFO - ====== WebDriver manager ======
+2025-09-18 18:13:22,297 - INFO - ====== WebDriver manager ======
+2025-09-18 18:13:22,298 - INFO - ====== WebDriver manager ======
+2025-09-18 18:13:22,299 - INFO - ====== WebDriver manager ======
+2025-09-18 18:13:22,299 - INFO - ====== WebDriver manager ======
+2025-09-18 18:13:22,300 - INFO - ====== WebDriver manager ======
+2025-09-18 18:13:23,199 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:13:23,208 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:13:23,226 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:13:23,227 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:13:23,227 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:13:23,227 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:13:23,279 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:13:23,289 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:13:24,533 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:13:24,536 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:13:24,540 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:13:24,546 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:13:24,549 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:13:24,577 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:13:24,624 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:13:24,804 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:13:25,669 - INFO - Driver [C:\Users\navid\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-18 18:13:25,672 - INFO - Driver [C:\Users\navid\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-18 18:13:25,672 - INFO - Driver [C:\Users\navid\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-18 18:13:25,674 - INFO - Driver [C:\Users\navid\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-18 18:13:25,681 - INFO - Driver [C:\Users\navid\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-18 18:13:25,684 - INFO - Driver [C:\Users\navid\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-18 18:13:25,717 - INFO - Driver [C:\Users\navid\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-18 18:13:25,907 - INFO - Driver [C:\Users\navid\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-18 18:13:30,386 - INFO - Found 2 product containers. Scraping...
+2025-09-18 18:13:30,387 - INFO - Found 2 product containers. Scraping...
+2025-09-18 18:13:30,387 - INFO - Processing container 1/2
+2025-09-18 18:13:30,387 - INFO - Processing container 1/2
+2025-09-18 18:13:30,389 - INFO - Found 1 product containers. Scraping...
+2025-09-18 18:13:30,389 - INFO - Processing container 1/1
+2025-09-18 18:13:30,397 - INFO - Found 3 product containers. Scraping...
+2025-09-18 18:13:30,397 - INFO - [OK] Found product box in container 1
+2025-09-18 18:13:30,397 - INFO - Processing container 1/3
+2025-09-18 18:13:30,398 - INFO - [OK] Found product box in container 1
+2025-09-18 18:13:30,398 - INFO - [OK] Found product box in container 1
+2025-09-18 18:13:30,407 - INFO - [OK] Found product box in container 1
+2025-09-18 18:13:30,478 - INFO - Found 2 product containers. Scraping...
+2025-09-18 18:13:30,478 - INFO - Processing container 1/2
+2025-09-18 18:13:30,488 - INFO - [OK] Found product box in container 1
+2025-09-18 18:13:30,512 - INFO - Found 2 product containers. Scraping...
+2025-09-18 18:13:30,513 - INFO - Processing container 1/2
+2025-09-18 18:13:30,516 - INFO - [SCREENSHOT] Screenshot saved: MINI PC NUC 13 PRO KIT NUC13ANKI3_Softmenu_14040627.png
+2025-09-18 18:13:30,516 - INFO - [SCREENSHOT] Screenshot saved: Maya MD A12 I3_Softmenu_14040627.png
+2025-09-18 18:13:30,517 - INFO - [SCREENSHOT] Screenshot saved: STEALTH 14 STUDIO A13VF_Softmenu_14040627.png
+2025-09-18 18:13:30,517 - INFO - [OK] Valid product added: MINI PC NUC 13 PRO KIT NUC13ANKI3
+2025-09-18 18:13:30,517 - INFO - [OK] Valid product added: Maya MD A12 I3
+2025-09-18 18:13:30,517 - INFO - [OK] Valid product added: STEALTH 14 STUDIO A13VF
+2025-09-18 18:13:30,517 - INFO - Processing container 2/2
+2025-09-18 18:13:30,518 - INFO - Processing container 2/2
+2025-09-18 18:13:30,528 - INFO - [OK] Found product box in container 1
+2025-09-18 18:13:30,534 - INFO - [OK] Found product box in container 2
+2025-09-18 18:13:30,537 - INFO - [SCREENSHOT] Screenshot saved: Cubi 5 12 N200_Softmenu_14040627.png
+2025-09-18 18:13:30,537 - INFO - [OK] Valid product added: Cubi 5 12 N200
+2025-09-18 18:13:30,537 - INFO - Processing container 2/3
+2025-09-18 18:13:30,539 - INFO - [OK] Found product box in container 2
+2025-09-18 18:13:30,548 - INFO - [OK] Found product box in container 2
+2025-09-18 18:13:30,552 - INFO - Found 2 product containers. Scraping...
+2025-09-18 18:13:30,552 - INFO - Processing container 1/2
+2025-09-18 18:13:30,565 - INFO - [OK] Found product box in container 1
+2025-09-18 18:13:30,647 - INFO - [SCREENSHOT] Screenshot saved: Cubi 5 12 I3_Softmenu_14040627.png
+2025-09-18 18:13:30,647 - INFO - [OK] Valid product added: Cubi 5 12 I3
+2025-09-18 18:13:30,648 - INFO - Processing container 3/3
+2025-09-18 18:13:30,649 - INFO - [SCREENSHOT] Screenshot saved: MINI PC NUC 13 PRO KIT NUC13ANKI5_Softmenu_14040627.png
+2025-09-18 18:13:30,649 - INFO - [SCREENSHOT] Screenshot saved: MAG Infinite S3 13TC_Softmenu_14040627.png
+2025-09-18 18:13:30,649 - INFO - [OK] Valid product added: MINI PC NUC 13 PRO KIT NUC13ANKI5
+2025-09-18 18:13:30,649 - INFO - [OK] Valid product added: MAG Infinite S3 13TC
+2025-09-18 18:13:30,649 - INFO - [SCREENSHOT] Screenshot saved: MPG Infinite X2 13NUE_Softmenu_14040627.png
+2025-09-18 18:13:30,650 - INFO - Processing container 2/2
+2025-09-18 18:13:30,650 - INFO - [OK] Valid product added: MPG Infinite X2 13NUE
+2025-09-18 18:13:30,651 - INFO - Processing container 2/2
+2025-09-18 18:13:30,653 - INFO - [SCREENSHOT] Screenshot saved: MAYA MD A12 (H13)_Softmenu_14040627.png
+2025-09-18 18:13:30,653 - INFO - [OK] Valid product added: MAYA MD A12 (H13)
+2025-09-18 18:13:30,653 - INFO - [OK] Found product box in container 3
+2025-09-18 18:13:30,660 - INFO - [OK] Found product box in container 2
+2025-09-18 18:13:30,660 - INFO - [OK] Found product box in container 2
+2025-09-18 18:13:30,681 - INFO - [SCREENSHOT] Screenshot saved: THIN 15 B13UC_i7_Softmenu_14040627.png
+2025-09-18 18:13:30,681 - INFO - [OK] Valid product added: THIN 15 B13UC/i7
+2025-09-18 18:13:30,682 - INFO - Processing container 2/2
+2025-09-18 18:13:30,686 - INFO - [OK] Found product box in container 2
+2025-09-18 18:13:30,748 - INFO - [SCREENSHOT] Screenshot saved: MAG INFINITE E1 14TH_Softmenu_14040627.png
+2025-09-18 18:13:30,748 - INFO - [SCREENSHOT] Screenshot saved: Cubi 5 12 I5_Softmenu_14040627.png
+2025-09-18 18:13:30,748 - INFO - [OK] Valid product added: MAG INFINITE E1 14TH
+2025-09-18 18:13:30,748 - INFO - [OK] Valid product added: Cubi 5 12 I5
+2025-09-18 18:13:30,765 - INFO - [SCREENSHOT] Screenshot saved: THIN 15 B13UCX_Softmenu_14040627.png
+2025-09-18 18:13:30,765 - INFO - [OK] Valid product added: THIN 15 B13UCX
+2025-09-18 18:13:30,771 - INFO - [SCREENSHOT] Screenshot saved: MPG TRIDENT AS 14NUB_Softmenu_14040627.png
+2025-09-18 18:13:30,772 - INFO - [OK] Valid product added: MPG TRIDENT AS 14NUB
+2025-09-18 18:13:30,922 - INFO - Found 3 product containers. Scraping...
+2025-09-18 18:13:30,922 - INFO - Processing container 1/3
+2025-09-18 18:13:30,929 - INFO - [OK] Found product box in container 1
+2025-09-18 18:13:31,031 - INFO - [SCREENSHOT] Screenshot saved: PRO DP130 11TH_Softmenu_14040627.png
+2025-09-18 18:13:31,032 - INFO - [OK] Valid product added: PRO DP130 11TH
+2025-09-18 18:13:31,032 - INFO - Processing container 2/3
+2025-09-18 18:13:31,036 - INFO - [OK] Found product box in container 2
+2025-09-18 18:13:31,110 - INFO - ====== WebDriver manager ======
+2025-09-18 18:13:31,137 - INFO - [SCREENSHOT] Screenshot saved: PRO DP10 13M i5_Softmenu_14040627.png
+2025-09-18 18:13:31,138 - INFO - [OK] Valid product added: PRO DP10 13M i5
+2025-09-18 18:13:31,138 - INFO - Processing container 3/3
+2025-09-18 18:13:31,147 - INFO - [OK] Found product box in container 3
+2025-09-18 18:13:31,219 - INFO - ====== WebDriver manager ======
+2025-09-18 18:13:31,243 - INFO - ====== WebDriver manager ======
+2025-09-18 18:13:31,255 - INFO - [SCREENSHOT] Screenshot saved: PRO DP21 12M i5_Softmenu_14040627.png
+2025-09-18 18:13:31,255 - INFO - [OK] Valid product added: PRO DP21 12M i5
+2025-09-18 18:13:31,364 - INFO - ====== WebDriver manager ======
+2025-09-18 18:13:31,372 - INFO - ====== WebDriver manager ======
+2025-09-18 18:13:31,399 - INFO - ====== WebDriver manager ======
+2025-09-18 18:13:31,420 - INFO - ====== WebDriver manager ======
+2025-09-18 18:13:32,046 - INFO - ====== WebDriver manager ======
+2025-09-18 18:13:32,066 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:13:32,093 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:13:32,196 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:13:32,292 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:13:32,325 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:13:32,332 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:13:32,373 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:13:32,889 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:13:33,204 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:13:33,402 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:13:33,693 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:13:33,693 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:13:33,694 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:13:33,807 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:13:34,150 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:13:34,447 - INFO - Driver [C:\Users\navid\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-18 18:13:34,449 - INFO - Driver [C:\Users\navid\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-18 18:13:34,922 - INFO - Driver [C:\Users\navid\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-18 18:13:34,923 - INFO - Driver [C:\Users\navid\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-18 18:13:34,924 - INFO - Driver [C:\Users\navid\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-18 18:13:35,041 - INFO - Driver [C:\Users\navid\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-18 18:13:35,182 - INFO - Driver [C:\Users\navid\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-18 18:34:51,569 - INFO - ====== WebDriver manager ======
+2025-09-18 18:34:51,569 - INFO - ====== WebDriver manager ======
+2025-09-18 18:34:51,570 - INFO - ====== WebDriver manager ======
+2025-09-18 18:34:51,570 - INFO - ====== WebDriver manager ======
+2025-09-18 18:34:51,571 - INFO - ====== WebDriver manager ======
+2025-09-18 18:34:51,571 - INFO - ====== WebDriver manager ======
+2025-09-18 18:34:51,572 - INFO - ====== WebDriver manager ======
+2025-09-18 18:34:51,573 - INFO - ====== WebDriver manager ======
+2025-09-18 18:34:52,466 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:34:52,508 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:34:52,509 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:34:52,512 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:34:52,513 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:34:52,518 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:34:52,531 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:34:52,552 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:34:53,623 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:34:53,629 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:34:53,659 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:34:53,659 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:34:53,674 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:34:53,691 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:34:53,727 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:34:54,733 - INFO - Driver [C:\Users\navid\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-18 18:34:54,768 - INFO - Driver [C:\Users\navid\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-18 18:34:54,773 - INFO - Driver [C:\Users\navid\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-18 18:34:54,786 - INFO - Driver [C:\Users\navid\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-18 18:34:54,788 - INFO - Driver [C:\Users\navid\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-18 18:34:54,805 - INFO - Driver [C:\Users\navid\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-18 18:34:54,922 - INFO - Driver [C:\Users\navid\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-18 18:34:57,631 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:34:58,694 - INFO - Driver [C:\Users\navid\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-18 18:34:59,397 - INFO - Found 2 product containers. Scraping...
+2025-09-18 18:34:59,397 - INFO - Processing container 1/2
+2025-09-18 18:34:59,407 - INFO - [OK] Found product box in container 1
+2025-09-18 18:34:59,512 - INFO - [SCREENSHOT] Screenshot saved: MPG Infinite X2 13NUE_Softmenu_14040627.png
+2025-09-18 18:34:59,513 - INFO - [OK] Valid product added: MPG Infinite X2 13NUE
+2025-09-18 18:34:59,513 - INFO - Processing container 2/2
+2025-09-18 18:34:59,517 - INFO - [OK] Found product box in container 2
+2025-09-18 18:34:59,595 - INFO - [SCREENSHOT] Screenshot saved: MPG TRIDENT AS 14NUB_Softmenu_14040627.png
+2025-09-18 18:34:59,595 - INFO - [OK] Valid product added: MPG TRIDENT AS 14NUB
+2025-09-18 18:34:59,824 - INFO - Found 2 product containers. Scraping...
+2025-09-18 18:34:59,824 - INFO - Processing container 1/2
+2025-09-18 18:34:59,830 - INFO - [OK] Found product box in container 1
+2025-09-18 18:34:59,929 - INFO - [SCREENSHOT] Screenshot saved: MINI PC NUC 13 PRO KIT NUC13ANKI3_Softmenu_14040627.png
+2025-09-18 18:34:59,929 - INFO - [OK] Valid product added: MINI PC NUC 13 PRO KIT NUC13ANKI3
+2025-09-18 18:34:59,929 - INFO - Processing container 2/2
+2025-09-18 18:34:59,934 - INFO - [OK] Found product box in container 2
+2025-09-18 18:35:00,013 - INFO - [SCREENSHOT] Screenshot saved: MINI PC NUC 13 PRO KIT NUC13ANKI5_Softmenu_14040627.png
+2025-09-18 18:35:00,014 - INFO - [OK] Valid product added: MINI PC NUC 13 PRO KIT NUC13ANKI5
+2025-09-18 18:35:00,185 - INFO - ====== WebDriver manager ======
+2025-09-18 18:35:00,247 - INFO - Found 1 product containers. Scraping...
+2025-09-18 18:35:00,247 - INFO - Processing container 1/1
+2025-09-18 18:35:00,254 - INFO - [OK] Found product box in container 1
+2025-09-18 18:35:00,346 - INFO - [SCREENSHOT] Screenshot saved: STEALTH 14 STUDIO A13VF_Softmenu_14040627.png
+2025-09-18 18:35:00,346 - INFO - [OK] Valid product added: STEALTH 14 STUDIO A13VF
+2025-09-18 18:35:00,557 - INFO - Found 2 product containers. Scraping...
+2025-09-18 18:35:00,557 - INFO - Processing container 1/2
+2025-09-18 18:35:00,564 - INFO - [OK] Found product box in container 1
+2025-09-18 18:35:00,584 - INFO - Found 3 product containers. Scraping...
+2025-09-18 18:35:00,586 - INFO - Processing container 1/3
+2025-09-18 18:35:00,594 - INFO - [OK] Found product box in container 1
+2025-09-18 18:35:00,633 - INFO - ====== WebDriver manager ======
+2025-09-18 18:35:00,657 - INFO - Found 2 product containers. Scraping...
+2025-09-18 18:35:00,657 - INFO - Processing container 1/2
+2025-09-18 18:35:00,664 - INFO - [OK] Found product box in container 1
+2025-09-18 18:35:00,679 - INFO - [SCREENSHOT] Screenshot saved: MAG Infinite S3 13TC_Softmenu_14040627.png
+2025-09-18 18:35:00,679 - INFO - [OK] Valid product added: MAG Infinite S3 13TC
+2025-09-18 18:35:00,679 - INFO - Processing container 2/2
+2025-09-18 18:35:00,685 - INFO - [OK] Found product box in container 2
+2025-09-18 18:35:00,698 - INFO - [SCREENSHOT] Screenshot saved: PRO DP130 11TH_Softmenu_14040627.png
+2025-09-18 18:35:00,698 - INFO - [OK] Valid product added: PRO DP130 11TH
+2025-09-18 18:35:00,698 - INFO - Processing container 2/3
+2025-09-18 18:35:00,704 - INFO - [OK] Found product box in container 2
+2025-09-18 18:35:00,743 - INFO - Found 3 product containers. Scraping...
+2025-09-18 18:35:00,744 - INFO - Processing container 1/3
+2025-09-18 18:35:00,752 - INFO - [OK] Found product box in container 1
+2025-09-18 18:35:00,785 - INFO - [SCREENSHOT] Screenshot saved: MAG INFINITE E1 14TH_Softmenu_14040627.png
+2025-09-18 18:35:00,785 - INFO - [OK] Valid product added: MAG INFINITE E1 14TH
+2025-09-18 18:35:00,796 - INFO - [SCREENSHOT] Screenshot saved: PRO DP10 13M i5_Softmenu_14040627.png
+2025-09-18 18:35:00,796 - INFO - [OK] Valid product added: PRO DP10 13M i5
+2025-09-18 18:35:00,796 - INFO - Processing container 3/3
+2025-09-18 18:35:00,803 - INFO - [OK] Found product box in container 3
+2025-09-18 18:35:00,812 - INFO - [SCREENSHOT] Screenshot saved: THIN 15 B13UC_i7_Softmenu_14040627.png
+2025-09-18 18:35:00,812 - INFO - [OK] Valid product added: THIN 15 B13UC/i7
+2025-09-18 18:35:00,812 - INFO - Processing container 2/2
+2025-09-18 18:35:00,818 - INFO - [OK] Found product box in container 2
+2025-09-18 18:35:00,863 - INFO - [SCREENSHOT] Screenshot saved: Cubi 5 12 N200_Softmenu_14040627.png
+2025-09-18 18:35:00,863 - INFO - [OK] Valid product added: Cubi 5 12 N200
+2025-09-18 18:35:00,863 - INFO - Processing container 2/3
+2025-09-18 18:35:00,870 - INFO - [OK] Found product box in container 2
+2025-09-18 18:35:00,910 - INFO - [SCREENSHOT] Screenshot saved: PRO DP21 12M i5_Softmenu_14040627.png
+2025-09-18 18:35:00,911 - INFO - [OK] Valid product added: PRO DP21 12M i5
+2025-09-18 18:35:00,927 - INFO - [SCREENSHOT] Screenshot saved: THIN 15 B13UCX_Softmenu_14040627.png
+2025-09-18 18:35:00,927 - INFO - [OK] Valid product added: THIN 15 B13UCX
+2025-09-18 18:35:00,950 - INFO - [SCREENSHOT] Screenshot saved: Cubi 5 12 I3_Softmenu_14040627.png
+2025-09-18 18:35:00,950 - INFO - [OK] Valid product added: Cubi 5 12 I3
+2025-09-18 18:35:00,951 - INFO - Processing container 3/3
+2025-09-18 18:35:00,956 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:35:00,959 - INFO - [OK] Found product box in container 3
+2025-09-18 18:35:00,963 - INFO - ====== WebDriver manager ======
+2025-09-18 18:35:01,060 - INFO - [SCREENSHOT] Screenshot saved: Cubi 5 12 I5_Softmenu_14040627.png
+2025-09-18 18:35:01,060 - INFO - [OK] Valid product added: Cubi 5 12 I5
+2025-09-18 18:35:01,369 - INFO - ====== WebDriver manager ======
+2025-09-18 18:35:01,374 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:35:01,515 - INFO - ====== WebDriver manager ======
+2025-09-18 18:35:01,526 - INFO - ====== WebDriver manager ======
+2025-09-18 18:35:01,623 - INFO - ====== WebDriver manager ======
+2025-09-18 18:35:01,673 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:35:01,996 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:35:02,166 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:35:02,282 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:35:02,310 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:35:02,383 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:35:02,432 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:35:02,792 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:35:03,064 - INFO - Driver [C:\Users\navid\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-18 18:35:03,278 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:35:03,362 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:35:03,441 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:35:03,474 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:35:03,521 - INFO - Driver [C:\Users\navid\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-18 18:35:03,649 - INFO - Found 2 product containers. Scraping...
+2025-09-18 18:35:03,649 - INFO - Processing container 1/2
+2025-09-18 18:35:03,657 - INFO - [OK] Found product box in container 1
+2025-09-18 18:35:03,797 - INFO - Driver [C:\Users\navid\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-18 18:35:03,797 - INFO - [SCREENSHOT] Screenshot saved: Maya MD A12 I3_Softmenu_14040627.png
+2025-09-18 18:35:03,797 - INFO - [OK] Valid product added: Maya MD A12 I3
+2025-09-18 18:35:03,798 - INFO - Processing container 2/2
+2025-09-18 18:35:03,804 - INFO - [OK] Found product box in container 2
+2025-09-18 18:35:03,877 - INFO - [SCREENSHOT] Screenshot saved: MAYA MD A12 (H13)_Softmenu_14040627.png
+2025-09-18 18:35:03,877 - INFO - [OK] Valid product added: MAYA MD A12 (H13)
+2025-09-18 18:35:04,314 - INFO - Driver [C:\Users\navid\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-18 18:35:04,454 - INFO - ====== WebDriver manager ======
+2025-09-18 18:35:04,462 - INFO - Driver [C:\Users\navid\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-18 18:35:04,534 - INFO - Driver [C:\Users\navid\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-18 18:35:05,296 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:35:06,346 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:35:07,342 - INFO - Driver [C:\Users\navid\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-18 18:35:07,876 - INFO - Found 1 product containers. Scraping...
+2025-09-18 18:35:07,876 - INFO - Processing container 1/1
+2025-09-18 18:35:07,883 - INFO - [OK] Found product box in container 1
+2025-09-18 18:35:08,015 - INFO - [SCREENSHOT] Screenshot saved: BRAVO 15 C7VFKP_Softmenu_14040627.png
+2025-09-18 18:35:08,015 - INFO - [OK] Valid product added: BRAVO 15 C7VFKP
+2025-09-18 18:35:08,618 - INFO - Driver [C:\Users\navid\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-18 18:35:08,625 - INFO - ====== WebDriver manager ======
+2025-09-18 18:35:08,819 - INFO - Found 1 product containers. Scraping...
+2025-09-18 18:35:08,820 - INFO - Processing container 1/1
+2025-09-18 18:35:08,828 - INFO - [OK] Found product box in container 1
+2025-09-18 18:35:08,856 - INFO - Found 1 product containers. Scraping...
+2025-09-18 18:35:08,857 - INFO - Processing container 1/1
+2025-09-18 18:35:08,867 - INFO - [OK] Found product box in container 1
+2025-09-18 18:35:08,947 - INFO - [SCREENSHOT] Screenshot saved: KATANA 15 B13VFK_Softmenu_14040627.png
+2025-09-18 18:35:08,948 - INFO - [OK] Valid product added: KATANA 15 B13VFK
+2025-09-18 18:35:08,965 - INFO - [SCREENSHOT] Screenshot saved: RAIDER GE78 HX 13VH_Softmenu_14040627.png
+2025-09-18 18:35:08,965 - INFO - [OK] Valid product added: RAIDER GE78 HX 13VH
+2025-09-18 18:35:09,382 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:35:09,518 - INFO - ====== WebDriver manager ======
+2025-09-18 18:35:09,586 - INFO - Found 6 product containers. Scraping...
+2025-09-18 18:35:09,586 - INFO - Processing container 1/6
+2025-09-18 18:35:09,599 - INFO - [OK] Found product box in container 1
+2025-09-18 18:35:09,611 - INFO - ====== WebDriver manager ======
+2025-09-18 18:35:09,735 - INFO - [SCREENSHOT] Screenshot saved: CYBORG 15 A12UDX_Softmenu_14040627.png
+2025-09-18 18:35:09,735 - INFO - [OK] Valid product added: CYBORG 15 A12UDX
+2025-09-18 18:35:09,735 - INFO - Processing container 2/6
+2025-09-18 18:35:09,748 - INFO - [OK] Found product box in container 2
+2025-09-18 18:35:09,883 - INFO - [SCREENSHOT] Screenshot saved: CYBORG 15 A12UCX_Softmenu_14040627.png
+2025-09-18 18:35:09,883 - INFO - [OK] Valid product added: CYBORG 15 A12UCX
+2025-09-18 18:35:09,884 - INFO - Processing container 3/6
+2025-09-18 18:35:09,899 - INFO - [OK] Found product box in container 3
+2025-09-18 18:35:10,013 - INFO - [SCREENSHOT] Screenshot saved: CYBORG 15 A13VF_Softmenu_14040627.png
+2025-09-18 18:35:10,013 - INFO - [OK] Valid product added: CYBORG 15 A13VF
+2025-09-18 18:35:10,013 - INFO - Processing container 4/6
+2025-09-18 18:35:10,024 - INFO - [OK] Found product box in container 4
+2025-09-18 18:35:10,131 - INFO - [SCREENSHOT] Screenshot saved: CYBORG 15 A13VEK_Softmenu_14040627.png
+2025-09-18 18:35:10,131 - INFO - [OK] Valid product added: CYBORG 15 A13VEK
+2025-09-18 18:35:10,131 - INFO - Processing container 5/6
+2025-09-18 18:35:10,138 - INFO - [OK] Found product box in container 5
+2025-09-18 18:35:10,230 - INFO - [SCREENSHOT] Screenshot saved: CYBORG 15 AI A1VEK_Softmenu_14040627.png
+2025-09-18 18:35:10,230 - INFO - [OK] Valid product added: CYBORG 15 AI A1VEK
+2025-09-18 18:35:10,231 - INFO - Processing container 6/6
+2025-09-18 18:35:10,240 - INFO - [OK] Found product box in container 6
+2025-09-18 18:35:10,346 - INFO - [SCREENSHOT] Screenshot saved: CYBORG 15 A13UDX_Softmenu_14040627.png
+2025-09-18 18:35:10,346 - INFO - [OK] Valid product added: CYBORG 15 A13UDX
+2025-09-18 18:35:10,352 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:35:10,450 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:35:10,467 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:35:10,945 - INFO - ====== WebDriver manager ======
+2025-09-18 18:35:11,425 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:35:11,563 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:35:11,580 - INFO - Driver [C:\Users\navid\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-18 18:35:11,681 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:35:12,022 - INFO - Found 2 product containers. Scraping...
+2025-09-18 18:35:12,022 - INFO - Processing container 1/2
+2025-09-18 18:35:12,031 - INFO - [OK] Found product box in container 1
+2025-09-18 18:35:12,128 - INFO - [SCREENSHOT] Screenshot saved: Prestige 13 AI EVO A1MG_Softmenu_14040627.png
+2025-09-18 18:35:12,128 - INFO - [OK] Valid product added: Prestige 13 AI EVO A1MG
+2025-09-18 18:35:12,128 - INFO - Processing container 2/2
+2025-09-18 18:35:12,137 - INFO - [OK] Found product box in container 2
+2025-09-18 18:35:12,212 - INFO - [SCREENSHOT] Screenshot saved: Prestige 16 AI EVO B1MG_Softmenu_14040627.png
+2025-09-18 18:35:12,213 - INFO - [OK] Valid product added: Prestige 16 AI EVO B1MG
+2025-09-18 18:35:12,476 - INFO - Driver [C:\Users\navid\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-18 18:35:12,637 - INFO - Driver [C:\Users\navid\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-18 18:35:12,796 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:35:12,836 - INFO - ====== WebDriver manager ======
+2025-09-18 18:35:13,037 - INFO - Found 1 product containers. Scraping...
+2025-09-18 18:35:13,037 - INFO - Processing container 1/1
+2025-09-18 18:35:13,050 - INFO - [OK] Found product box in container 1
+2025-09-18 18:35:13,178 - INFO - [SCREENSHOT] Screenshot saved: Summit E13AI EVO A1MTG_Softmenu_14040627.png
+2025-09-18 18:35:13,179 - INFO - [OK] Valid product added: Summit E13AI EVO A1MTG
+2025-09-18 18:35:13,682 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:35:13,837 - INFO - Driver [C:\Users\navid\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-18 18:35:13,906 - INFO - ====== WebDriver manager ======
+2025-09-18 18:35:14,738 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:35:14,815 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:35:15,337 - WARNING - No products found on Gaming Notebooks/Sword (Timeout waiting for div.itemsMenu). Error: Message: timeout: Timed out receiving message from renderer: -0.002
+  (Session info: chrome=140.0.7339.128)
+Stacktrace:
+	GetHandleVerifier [0x0xda0c13+66051]
+	GetHandleVerifier [0x0xda0c54+66116]
+	(No symbol) [0x0xb7db33]
+	(No symbol) [0x0xb6e364]
+	(No symbol) [0x0xb6e09a]
+	(No symbol) [0x0xb6bfa0]
+	(No symbol) [0x0xb6ca87]
+	(No symbol) [0x0xb796ae]
+	(No symbol) [0x0xb8b055]
+	(No symbol) [0x0xb90c06]
+	(No symbol) [0x0xb6d106]
+	(No symbol) [0x0xb8adbe]
+	(No symbol) [0x0xc0b700]
+	(No symbol) [0x0xbe9d86]
+	(No symbol) [0x0xbbb53e]
+	(No symbol) [0x0xbbc414]
+	GetHandleVerifier [0x0xfe8a13+2457603]
+	GetHandleVerifier [0x0xfe39d2+2437058]
+	GetHandleVerifier [0x0xdc97f2+232930]
+	GetHandleVerifier [0x0xdb9a18+167944]
+	GetHandleVerifier [0x0xdc092d+196381]
+	GetHandleVerifier [0x0xda8ee8+99544]
+	GetHandleVerifier [0x0xda9082+99954]
+	GetHandleVerifier [0x0xd9322a+10266]
+	BaseThreadInitThunk [0x0x75be5d49+25]
+	RtlInitializeExceptionChain [0x0x77d2d6db+107]
+	RtlGetAppContainerNamedObjectPath [0x0x77d2d661+561]
+
+2025-09-18 18:35:15,648 - WARNING - No products found on Work-Productivity Notebooks/Creator (Timeout waiting for div.itemsMenu). Error: Message: timeout: Timed out receiving message from renderer: -0.005
+  (Session info: chrome=140.0.7339.128)
+Stacktrace:
+	GetHandleVerifier [0x0xda0c13+66051]
+	GetHandleVerifier [0x0xda0c54+66116]
+	(No symbol) [0x0xb7db33]
+	(No symbol) [0x0xb6e364]
+	(No symbol) [0x0xb6e09a]
+	(No symbol) [0x0xb6bfa0]
+	(No symbol) [0x0xb6ca87]
+	(No symbol) [0x0xb796ae]
+	(No symbol) [0x0xb8b055]
+	(No symbol) [0x0xb90c06]
+	(No symbol) [0x0xb6d106]
+	(No symbol) [0x0xb8adbe]
+	(No symbol) [0x0xc0b700]
+	(No symbol) [0x0xbe9d86]
+	(No symbol) [0x0xbbb53e]
+	(No symbol) [0x0xbbc414]
+	GetHandleVerifier [0x0xfe8a13+2457603]
+	GetHandleVerifier [0x0xfe39d2+2437058]
+	GetHandleVerifier [0x0xdc97f2+232930]
+	GetHandleVerifier [0x0xdb9a18+167944]
+	GetHandleVerifier [0x0xdc092d+196381]
+	GetHandleVerifier [0x0xda8ee8+99544]
+	GetHandleVerifier [0x0xda9082+99954]
+	GetHandleVerifier [0x0xd9322a+10266]
+	BaseThreadInitThunk [0x0x75be5d49+25]
+	RtlInitializeExceptionChain [0x0x77d2d6db+107]
+	RtlGetAppContainerNamedObjectPath [0x0x77d2d661+561]
+
+2025-09-18 18:35:15,854 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:35:15,925 - INFO - ====== WebDriver manager ======
+2025-09-18 18:35:15,959 - INFO - Driver [C:\Users\navid\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-18 18:35:16,272 - INFO - ====== WebDriver manager ======
+2025-09-18 18:35:16,600 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:35:16,885 - INFO - Driver [C:\Users\navid\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-18 18:35:16,955 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:35:17,664 - INFO - Found 10 product containers. Scraping...
+2025-09-18 18:35:17,664 - INFO - Processing container 1/10
+2025-09-18 18:35:17,671 - INFO - [OK] Found product box in container 1
+2025-09-18 18:35:17,719 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:35:17,762 - INFO - [SCREENSHOT] Screenshot saved: MAG401QR_Softmenu_14040627.png
+2025-09-18 18:35:17,762 - INFO - [OK] Valid product added: MAG401QR
+2025-09-18 18:35:17,762 - INFO - Processing container 2/10
+2025-09-18 18:35:17,766 - INFO - [OK] Found product box in container 2
+2025-09-18 18:35:17,846 - INFO - [SCREENSHOT] Screenshot saved: MAG342CQR_Softmenu_14040627.png
+2025-09-18 18:35:17,847 - INFO - [OK] Valid product added: MAG342CQR
+2025-09-18 18:35:17,847 - INFO - Processing container 3/10
+2025-09-18 18:35:17,852 - INFO - [OK] Found product box in container 3
+2025-09-18 18:35:17,928 - INFO - [SCREENSHOT] Screenshot saved: MAG342CQPV_Softmenu_14040627.png
+2025-09-18 18:35:17,929 - INFO - [OK] Valid product added: MAG342CQPV
+2025-09-18 18:35:17,929 - INFO - Processing container 4/10
+2025-09-18 18:35:17,934 - INFO - [OK] Found product box in container 4
+2025-09-18 18:35:18,002 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:35:18,012 - INFO - [SCREENSHOT] Screenshot saved: MAG 274QRFW_Softmenu_14040627.png
+2025-09-18 18:35:18,012 - INFO - [OK] Valid product added: MAG 274QRFW
+2025-09-18 18:35:18,012 - INFO - Processing container 5/10
+2025-09-18 18:35:18,024 - INFO - [OK] Found product box in container 5
+2025-09-18 18:35:18,095 - INFO - [SCREENSHOT] Screenshot saved: MAG 274PFW_Softmenu_14040627.png
+2025-09-18 18:35:18,096 - INFO - [OK] Valid product added: MAG 274PFW
+2025-09-18 18:35:18,096 - INFO - Processing container 6/10
+2025-09-18 18:35:18,100 - INFO - [OK] Found product box in container 6
+2025-09-18 18:35:18,177 - INFO - [SCREENSHOT] Screenshot saved: MAG 275 QF_Softmenu_14040627.png
+2025-09-18 18:35:18,177 - INFO - [OK] Valid product added: MAG 275 QF
+2025-09-18 18:35:18,177 - INFO - Processing container 7/10
+2025-09-18 18:35:18,182 - INFO - [OK] Found product box in container 7
+2025-09-18 18:35:18,263 - INFO - [SCREENSHOT] Screenshot saved: MAG 325CQRXF E2_Softmenu_14040627.png
+2025-09-18 18:35:18,263 - INFO - [OK] Valid product added: MAG 325CQRXF E2
+2025-09-18 18:35:18,263 - INFO - Processing container 8/10
+2025-09-18 18:35:18,270 - INFO - [OK] Found product box in container 8
+2025-09-18 18:35:18,274 - INFO - Found 1 product containers. Scraping...
+2025-09-18 18:35:18,275 - INFO - Processing container 1/1
+2025-09-18 18:35:18,286 - INFO - [OK] Found product box in container 1
+2025-09-18 18:35:18,346 - INFO - [SCREENSHOT] Screenshot saved: MAG 325CQF_Softmenu_14040627.png
+2025-09-18 18:35:18,347 - INFO - [OK] Valid product added: MAG 325CQF
+2025-09-18 18:35:18,347 - INFO - Processing container 9/10
+2025-09-18 18:35:18,353 - INFO - [OK] Found product box in container 9
+2025-09-18 18:35:18,378 - INFO - [SCREENSHOT] Screenshot saved: MPG341QR_Softmenu_14040627.png
+2025-09-18 18:35:18,378 - INFO - [OK] Valid product added: MPG341QR
+2025-09-18 18:35:18,443 - INFO - [SCREENSHOT] Screenshot saved: MAG275 F_Softmenu_14040627.png
+2025-09-18 18:35:18,443 - INFO - [OK] Valid product added: MAG275 F
+2025-09-18 18:35:18,443 - INFO - Processing container 10/10
+2025-09-18 18:35:18,449 - INFO - [OK] Found product box in container 10
+2025-09-18 18:35:18,528 - INFO - [SCREENSHOT] Screenshot saved: MAG 276CXF_Softmenu_14040627.png
+2025-09-18 18:35:18,529 - INFO - [OK] Valid product added: MAG 276CXF
+2025-09-18 18:35:18,852 - INFO - Driver [C:\Users\navid\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-18 18:35:18,951 - INFO - ====== WebDriver manager ======
+2025-09-18 18:35:19,096 - INFO - Driver [C:\Users\navid\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-18 18:35:19,104 - INFO - ====== WebDriver manager ======
+2025-09-18 18:35:19,766 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:35:19,955 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:35:20,864 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:35:21,060 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:35:21,439 - INFO - Found 9 product containers. Scraping...
+2025-09-18 18:35:21,439 - INFO - Processing container 1/9
+2025-09-18 18:35:21,448 - INFO - [OK] Found product box in container 1
+2025-09-18 18:35:21,577 - INFO - [SCREENSHOT] Screenshot saved: MP242A_Softmenu_14040627.png
+2025-09-18 18:35:21,577 - INFO - [OK] Valid product added: MP242A
+2025-09-18 18:35:21,578 - INFO - Processing container 2/9
+2025-09-18 18:35:21,583 - INFO - [OK] Found product box in container 2
+2025-09-18 18:35:21,694 - INFO - [SCREENSHOT] Screenshot saved: MP241X_Softmenu_14040627.png
+2025-09-18 18:35:21,694 - INFO - [OK] Valid product added: MP241X
+2025-09-18 18:35:21,694 - INFO - Processing container 3/9
+2025-09-18 18:35:21,700 - INFO - [OK] Found product box in container 3
+2025-09-18 18:35:21,778 - INFO - [SCREENSHOT] Screenshot saved: MP223_Softmenu_14040627.png
+2025-09-18 18:35:21,779 - INFO - [OK] Valid product added: MP223
+2025-09-18 18:35:21,779 - INFO - Processing container 4/9
+2025-09-18 18:35:21,786 - INFO - [OK] Found product box in container 4
+2025-09-18 18:35:21,864 - INFO - [SCREENSHOT] Screenshot saved: MP271 AP_Softmenu_14040627.png
+2025-09-18 18:35:21,864 - INFO - [OK] Valid product added: MP271 AP
+2025-09-18 18:35:21,865 - INFO - Processing container 5/9
+2025-09-18 18:35:21,874 - INFO - [OK] Found product box in container 5
+2025-09-18 18:35:21,890 - INFO - Driver [C:\Users\navid\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-18 18:35:21,944 - INFO - [SCREENSHOT] Screenshot saved: MP252_Softmenu_14040627.png
+2025-09-18 18:35:21,944 - INFO - [OK] Valid product added: MP252
+2025-09-18 18:35:21,944 - INFO - Processing container 6/9
+2025-09-18 18:35:21,950 - INFO - [OK] Found product box in container 6
+2025-09-18 18:35:22,026 - INFO - Found 4 product containers. Scraping...
+2025-09-18 18:35:22,026 - INFO - Processing container 1/4
+2025-09-18 18:35:22,027 - INFO - [SCREENSHOT] Screenshot saved: PRO MP275_Softmenu_14040627.png
+2025-09-18 18:35:22,028 - INFO - [OK] Valid product added: PRO MP275
+2025-09-18 18:35:22,028 - INFO - Processing container 7/9
+2025-09-18 18:35:22,033 - INFO - [OK] Found product box in container 1
+2025-09-18 18:35:22,034 - INFO - [OK] Found product box in container 7
+2025-09-18 18:35:22,101 - INFO - Driver [C:\Users\navid\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-18 18:35:22,112 - INFO - [SCREENSHOT] Screenshot saved: MP341CQW_Softmenu_14040627.png
+2025-09-18 18:35:22,112 - INFO - [OK] Valid product added: MP341CQW
+2025-09-18 18:35:22,113 - INFO - Processing container 8/9
+2025-09-18 18:35:22,113 - INFO - [SCREENSHOT] Screenshot saved: MD2412 White_Softmenu_14040627.png
+2025-09-18 18:35:22,113 - INFO - [OK] Valid product added: MD2412 White
+2025-09-18 18:35:22,114 - INFO - Processing container 2/4
+2025-09-18 18:35:22,119 - INFO - [OK] Found product box in container 2
+2025-09-18 18:35:22,119 - INFO - [OK] Found product box in container 8
+2025-09-18 18:35:22,196 - INFO - [SCREENSHOT] Screenshot saved: MP273U_Softmenu_14040627.png
+2025-09-18 18:35:22,196 - INFO - [OK] Valid product added: MP273U
+2025-09-18 18:35:22,196 - INFO - Processing container 9/9
+2025-09-18 18:35:22,198 - INFO - [SCREENSHOT] Screenshot saved: MD2412 Black_Softmenu_14040627.png
+2025-09-18 18:35:22,198 - INFO - [OK] Valid product added: MD2412 Black
+2025-09-18 18:35:22,198 - INFO - Processing container 3/4
+2025-09-18 18:35:22,203 - INFO - [OK] Found product box in container 3
+2025-09-18 18:35:22,204 - INFO - [OK] Found product box in container 9
+2025-09-18 18:35:22,278 - INFO - [SCREENSHOT] Screenshot saved: MD2712PW_Softmenu_14040627.png
+2025-09-18 18:35:22,279 - INFO - [OK] Valid product added: MD2712PW
+2025-09-18 18:35:22,279 - INFO - Processing container 4/4
+2025-09-18 18:35:22,284 - INFO - [OK] Found product box in container 4
+2025-09-18 18:35:22,294 - INFO - [SCREENSHOT] Screenshot saved: MP275 W E2_Softmenu_14040627.png
+2025-09-18 18:35:22,294 - INFO - [OK] Valid product added: MP275 W E2
+2025-09-18 18:35:22,362 - INFO - [SCREENSHOT] Screenshot saved: MD271UL_Softmenu_14040627.png
+2025-09-18 18:35:22,362 - INFO - [OK] Valid product added: MD271UL
+2025-09-18 18:35:22,641 - WARNING - No products found on Work-Productivity Notebooks/Modern (Timeout waiting for div.itemsMenu). Error: Message: timeout: Timed out receiving message from renderer: 7.857
+  (Session info: chrome=140.0.7339.128)
+Stacktrace:
+	GetHandleVerifier [0x0xda0c13+66051]
+	GetHandleVerifier [0x0xda0c54+66116]
+	(No symbol) [0x0xb7db33]
+	(No symbol) [0x0xb6e364]
+	(No symbol) [0x0xb6e09a]
+	(No symbol) [0x0xb6bfa0]
+	(No symbol) [0x0xb6ca87]
+	(No symbol) [0x0xb796ae]
+	(No symbol) [0x0xb8b055]
+	(No symbol) [0x0xb90c06]
+	(No symbol) [0x0xb6d106]
+	(No symbol) [0x0xb8adbe]
+	(No symbol) [0x0xc0bb30]
+	(No symbol) [0x0xbe9d86]
+	(No symbol) [0x0xbbb53e]
+	(No symbol) [0x0xbbc414]
+	GetHandleVerifier [0x0xfe8a13+2457603]
+	GetHandleVerifier [0x0xfe39d2+2437058]
+	GetHandleVerifier [0x0xdc97f2+232930]
+	GetHandleVerifier [0x0xdb9a18+167944]
+	GetHandleVerifier [0x0xdc092d+196381]
+	GetHandleVerifier [0x0xda8ee8+99544]
+	GetHandleVerifier [0x0xda9082+99954]
+	GetHandleVerifier [0x0xd9322a+10266]
+	BaseThreadInitThunk [0x0x75be5d49+25]
+	RtlInitializeExceptionChain [0x0x77d2d6db+107]
+	RtlGetAppContainerNamedObjectPath [0x0x77d2d661+561]
+
+2025-09-18 18:35:22,918 - INFO - ====== WebDriver manager ======
+2025-09-18 18:35:22,965 - INFO - ====== WebDriver manager ======
+2025-09-18 18:35:23,201 - INFO - ====== WebDriver manager ======
+2025-09-18 18:35:23,542 - WARNING - No products found on Monitors/G (Timeout waiting for div.itemsMenu). Error: Message: timeout: Timed out receiving message from renderer: -0.010
+  (Session info: chrome=140.0.7339.128)
+Stacktrace:
+	GetHandleVerifier [0x0xda0c13+66051]
+	GetHandleVerifier [0x0xda0c54+66116]
+	(No symbol) [0x0xb7db33]
+	(No symbol) [0x0xb6e364]
+	(No symbol) [0x0xb6e09a]
+	(No symbol) [0x0xb6bfa0]
+	(No symbol) [0x0xb6ca87]
+	(No symbol) [0x0xb796ae]
+	(No symbol) [0x0xb8b055]
+	(No symbol) [0x0xb90c06]
+	(No symbol) [0x0xb6d106]
+	(No symbol) [0x0xb8adbe]
+	(No symbol) [0x0xc0b700]
+	(No symbol) [0x0xbe9d86]
+	(No symbol) [0x0xbbb53e]
+	(No symbol) [0x0xbbc414]
+	GetHandleVerifier [0x0xfe8a13+2457603]
+	GetHandleVerifier [0x0xfe39d2+2437058]
+	GetHandleVerifier [0x0xdc97f2+232930]
+	GetHandleVerifier [0x0xdb9a18+167944]
+	GetHandleVerifier [0x0xdc092d+196381]
+	GetHandleVerifier [0x0xda8ee8+99544]
+	GetHandleVerifier [0x0xda9082+99954]
+	GetHandleVerifier [0x0xd9322a+10266]
+	BaseThreadInitThunk [0x0x75be5d49+25]
+	RtlInitializeExceptionChain [0x0x77d2d6db+107]
+	RtlGetAppContainerNamedObjectPath [0x0x77d2d661+561]
+
+2025-09-18 18:35:23,613 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:35:23,673 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:35:23,902 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:35:24,139 - INFO - ====== WebDriver manager ======
+2025-09-18 18:35:24,506 - INFO - Found 13 product containers. Scraping...
+2025-09-18 18:35:24,506 - INFO - Processing container 1/13
+2025-09-18 18:35:24,514 - INFO - [OK] Found product box in container 1
+2025-09-18 18:35:24,618 - INFO - [SCREENSHOT] Screenshot saved: AIO MSI MODERN AM273QP AI 1UM_Softmenu_14040627.png
+2025-09-18 18:35:24,618 - INFO - [OK] Valid product added: AIO MSI MODERN AM273QP AI 1UM
+2025-09-18 18:35:24,619 - INFO - Processing container 2/13
+2025-09-18 18:35:24,624 - INFO - [OK] Found product box in container 2
+2025-09-18 18:35:24,697 - INFO - [SCREENSHOT] Screenshot saved: AIO MSI MODERN AM272P 1M_Softmenu_14040627.png
+2025-09-18 18:35:24,697 - INFO - [OK] Valid product added: AIO MSI MODERN AM272P 1M
+2025-09-18 18:35:24,697 - INFO - Processing container 3/13
+2025-09-18 18:35:24,705 - INFO - [OK] Found product box in container 3
+2025-09-18 18:35:24,751 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:35:24,768 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:35:24,778 - INFO - [SCREENSHOT] Screenshot saved: AIO MSI MODERN AM272P 1M_Softmenu_14040627.png
+2025-09-18 18:35:24,778 - INFO - [OK] Valid product added: AIO MSI MODERN AM272P 1M
+2025-09-18 18:35:24,778 - INFO - Processing container 4/13
+2025-09-18 18:35:24,783 - INFO - [OK] Found product box in container 4
+2025-09-18 18:35:24,826 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:35:24,898 - INFO - [SCREENSHOT] Screenshot saved: AIO MSI MODERN AM242P 1M_Softmenu_14040627.png
+2025-09-18 18:35:24,898 - INFO - [OK] Valid product added: AIO MSI MODERN AM242P 1M
+2025-09-18 18:35:24,898 - INFO - Processing container 5/13
+2025-09-18 18:35:24,905 - INFO - [OK] Found product box in container 5
+2025-09-18 18:35:24,993 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:35:25,012 - INFO - [SCREENSHOT] Screenshot saved: AIO MSI MODERN AM242P 1M_Softmenu_14040627.png
+2025-09-18 18:35:25,012 - INFO - [OK] Valid product added: AIO MSI MODERN AM242P 1M
+2025-09-18 18:35:25,012 - INFO - Processing container 6/13
+2025-09-18 18:35:25,021 - INFO - [OK] Found product box in container 6
+2025-09-18 18:35:25,115 - INFO - [SCREENSHOT] Screenshot saved: AIO MSI PRO AP272P 14M_Softmenu_14040627.png
+2025-09-18 18:35:25,116 - INFO - [OK] Valid product added: AIO MSI PRO AP272P 14M
+2025-09-18 18:35:25,116 - INFO - Processing container 7/13
+2025-09-18 18:35:25,124 - INFO - [OK] Found product box in container 7
+2025-09-18 18:35:25,172 - INFO - Found 2 product containers. Scraping...
+2025-09-18 18:35:25,172 - INFO - Processing container 1/2
+2025-09-18 18:35:25,179 - INFO - [OK] Found product box in container 1
+2025-09-18 18:35:25,214 - INFO - [SCREENSHOT] Screenshot saved: AIO MSI MODERN AM272P 13M_Softmenu_14040627.png
+2025-09-18 18:35:25,214 - INFO - [OK] Valid product added: AIO MSI MODERN AM272P 13M
+2025-09-18 18:35:25,214 - INFO - Processing container 8/13
+2025-09-18 18:35:25,220 - INFO - [OK] Found product box in container 8
+2025-09-18 18:35:25,281 - INFO - [SCREENSHOT] Screenshot saved: Maya MO24BP_Softmenu_14040627.png
+2025-09-18 18:35:25,281 - INFO - [OK] Valid product added: Maya MO24BP
+2025-09-18 18:35:25,281 - INFO - Processing container 2/2
+2025-09-18 18:35:25,287 - INFO - [OK] Found product box in container 2
+2025-09-18 18:35:25,311 - INFO - [SCREENSHOT] Screenshot saved: AIO MSI MODERN AM272P 13M_Softmenu_14040627.png
+2025-09-18 18:35:25,311 - INFO - [OK] Valid product added: AIO MSI MODERN AM272P 13M
+2025-09-18 18:35:25,311 - INFO - Processing container 9/13
+2025-09-18 18:35:25,317 - INFO - [OK] Found product box in container 9
+2025-09-18 18:35:25,380 - INFO - [SCREENSHOT] Screenshot saved: Maya MO22A_Softmenu_14040627.png
+2025-09-18 18:35:25,380 - INFO - [OK] Valid product added: Maya MO22A
+2025-09-18 18:35:25,417 - INFO - [SCREENSHOT] Screenshot saved: AIO MSI MODERN AM272P 13M_Softmenu_14040627.png
+2025-09-18 18:35:25,418 - INFO - [OK] Valid product added: AIO MSI MODERN AM272P 13M
+2025-09-18 18:35:25,418 - INFO - Processing container 10/13
+2025-09-18 18:35:25,427 - INFO - [OK] Found product box in container 10
+2025-09-18 18:35:25,509 - INFO - [SCREENSHOT] Screenshot saved: AIO MSI MODERN AM242P 13M_Softmenu_14040627.png
+2025-09-18 18:35:25,509 - INFO - [OK] Valid product added: AIO MSI MODERN AM242P 13M
+2025-09-18 18:35:25,509 - INFO - Processing container 11/13
+2025-09-18 18:35:25,515 - INFO - [OK] Found product box in container 11
+2025-09-18 18:35:25,819 - INFO - Driver [C:\Users\navid\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-18 18:35:25,883 - INFO - Driver [C:\Users\navid\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-18 18:35:25,945 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:35:25,967 - INFO - ====== WebDriver manager ======
+2025-09-18 18:35:26,295 - INFO - Driver [C:\Users\navid\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-18 18:35:26,705 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:35:27,134 - INFO - Driver [C:\Users\navid\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-18 18:35:27,192 - INFO - Found 9 product containers. Scraping...
+2025-09-18 18:35:27,192 - INFO - Processing container 1/9
+2025-09-18 18:35:27,201 - INFO - [OK] Found product box in container 1
+2025-09-18 18:35:27,302 - INFO - [SCREENSHOT] Screenshot saved: AIO MAYA MA24 D12_Softmenu_14040627.png
+2025-09-18 18:35:27,302 - INFO - [OK] Valid product added: AIO MAYA MA24 D12
+2025-09-18 18:35:27,302 - INFO - Processing container 2/9
+2025-09-18 18:35:27,310 - INFO - [OK] Found product box in container 2
+2025-09-18 18:35:27,311 - INFO - Found 1 product containers. Scraping...
+2025-09-18 18:35:27,311 - INFO - Processing container 1/1
+2025-09-18 18:35:27,320 - INFO - [OK] Found product box in container 1
+2025-09-18 18:35:27,397 - INFO - [SCREENSHOT] Screenshot saved: AIO MAYA MA24 D12_Softmenu_14040627.png
+2025-09-18 18:35:27,397 - INFO - [OK] Valid product added: AIO MAYA MA24 D12
+2025-09-18 18:35:27,398 - INFO - Processing container 3/9
+2025-09-18 18:35:27,406 - INFO - [OK] Found product box in container 3
+2025-09-18 18:35:27,426 - INFO - [SCREENSHOT] Screenshot saved: MSI Claw_Softmenu_14040627.png
+2025-09-18 18:35:27,426 - INFO - [OK] Valid product added: MSI Claw
+2025-09-18 18:35:27,494 - INFO - [SCREENSHOT] Screenshot saved: AIO MAYA MA24 D12_Softmenu_14040627.png
+2025-09-18 18:35:27,494 - INFO - [OK] Valid product added: AIO MAYA MA24 D12
+2025-09-18 18:35:27,494 - INFO - Processing container 4/9
+2025-09-18 18:35:27,501 - INFO - [OK] Found product box in container 4
+2025-09-18 18:35:27,599 - INFO - [SCREENSHOT] Screenshot saved: AIO MAYA MA24P B12_Softmenu_14040627.png
+2025-09-18 18:35:27,599 - INFO - [OK] Valid product added: AIO MAYA MA24P B12
+2025-09-18 18:35:27,600 - INFO - Processing container 5/9
+2025-09-18 18:35:27,606 - INFO - [OK] Found product box in container 5
+2025-09-18 18:35:27,696 - INFO - [SCREENSHOT] Screenshot saved: AIO MAYA MA24P B12_Softmenu_14040627.png
+2025-09-18 18:35:27,696 - INFO - [OK] Valid product added: AIO MAYA MA24P B12
+2025-09-18 18:35:27,696 - INFO - Processing container 6/9
+2025-09-18 18:35:27,701 - INFO - [OK] Found product box in container 6
+2025-09-18 18:35:27,797 - INFO - [SCREENSHOT] Screenshot saved: AIO MAYA MA24P E12_Softmenu_14040627.png
+2025-09-18 18:35:27,797 - INFO - [OK] Valid product added: AIO MAYA MA24P E12
+2025-09-18 18:35:27,797 - INFO - Processing container 7/9
+2025-09-18 18:35:27,805 - INFO - [OK] Found product box in container 7
+2025-09-18 18:35:27,845 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:35:27,930 - INFO - [SCREENSHOT] Screenshot saved: AIO MAYA MA24P E12_Softmenu_14040627.png
+2025-09-18 18:35:27,931 - INFO - [OK] Valid product added: AIO MAYA MA24P E12
+2025-09-18 18:35:27,931 - INFO - Processing container 8/9
+2025-09-18 18:35:27,941 - INFO - [OK] Found product box in container 8
+2025-09-18 18:35:28,000 - INFO - ====== WebDriver manager ======
+2025-09-18 18:35:28,028 - INFO - [SCREENSHOT] Screenshot saved: AIO MAYA MA24P E12_Softmenu_14040627.png
+2025-09-18 18:35:28,028 - INFO - [OK] Valid product added: AIO MAYA MA24P E12
+2025-09-18 18:35:28,028 - INFO - Processing container 9/9
+2025-09-18 18:35:28,035 - INFO - [OK] Found product box in container 9
+2025-09-18 18:35:28,113 - INFO - [SCREENSHOT] Screenshot saved: AIO MAYA MA27P A12_Softmenu_14040627.png
+2025-09-18 18:35:28,113 - INFO - [OK] Valid product added: AIO MAYA MA27P A12
+2025-09-18 18:35:28,698 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:35:28,723 - INFO - ====== WebDriver manager ======
+2025-09-18 18:35:28,973 - INFO - Driver [C:\Users\navid\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-18 18:35:29,461 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:35:29,767 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:35:30,616 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:35:30,724 - INFO - Found 9 product containers. Scraping...
+2025-09-18 18:35:30,725 - INFO - Processing container 1/9
+2025-09-18 18:35:30,732 - INFO - [OK] Found product box in container 1
+2025-09-18 18:35:30,807 - INFO - Driver [C:\Users\navid\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-18 18:35:30,829 - INFO - [SCREENSHOT] Screenshot saved: MicroSD CARD EXCERIA 256GB_Softmenu_14040627.png
+2025-09-18 18:35:30,829 - WARNING - Missing or invalid data for field: Specifications
+2025-09-18 18:35:30,829 - WARNING - [ERROR] Invalid product data, skipping: MicroSD CARD EXCERIA 256GB
+2025-09-18 18:35:30,829 - INFO - Processing container 2/9
+2025-09-18 18:35:30,838 - INFO - [OK] Found product box in container 2
+2025-09-18 18:35:30,929 - INFO - [SCREENSHOT] Screenshot saved: MicroSD CARD EXCERIA PLUS 32GB_Softmenu_14040627.png
+2025-09-18 18:35:30,929 - WARNING - Missing or invalid data for field: Specifications
+2025-09-18 18:35:30,929 - WARNING - [ERROR] Invalid product data, skipping: MicroSD CARD EXCERIA PLUS 32GB
+2025-09-18 18:35:30,929 - INFO - Processing container 3/9
+2025-09-18 18:35:30,934 - INFO - [OK] Found product box in container 3
+2025-09-18 18:35:30,984 - INFO - Found 4 product containers. Scraping...
+2025-09-18 18:35:30,984 - INFO - Processing container 1/4
+2025-09-18 18:35:30,992 - INFO - [OK] Found product box in container 1
+2025-09-18 18:35:31,027 - INFO - [SCREENSHOT] Screenshot saved: MicroSD CARD EXCERIA PLUS 64GB_Softmenu_14040627.png
+2025-09-18 18:35:31,027 - WARNING - Missing or invalid data for field: Specifications
+2025-09-18 18:35:31,027 - WARNING - [ERROR] Invalid product data, skipping: MicroSD CARD EXCERIA PLUS 64GB
+2025-09-18 18:35:31,028 - INFO - Processing container 4/9
+2025-09-18 18:35:31,032 - INFO - [OK] Found product box in container 4
+2025-09-18 18:35:31,078 - INFO - [SCREENSHOT] Screenshot saved: SD CARD EXCERIA 64GB_Softmenu_14040627.png
+2025-09-18 18:35:31,078 - WARNING - Missing or invalid data for field: Specifications
+2025-09-18 18:35:31,078 - WARNING - [ERROR] Invalid product data, skipping: SD CARD EXCERIA 64GB
+2025-09-18 18:35:31,078 - INFO - Processing container 2/4
+2025-09-18 18:35:31,083 - INFO - [OK] Found product box in container 2
+2025-09-18 18:35:31,115 - INFO - [SCREENSHOT] Screenshot saved: MicroSD CARD EXCERIA PLUS 128GB_Softmenu_14040627.png
+2025-09-18 18:35:31,115 - WARNING - Missing or invalid data for field: Specifications
+2025-09-18 18:35:31,115 - WARNING - [ERROR] Invalid product data, skipping: MicroSD CARD EXCERIA PLUS 128GB
+2025-09-18 18:35:31,115 - INFO - Processing container 5/9
+2025-09-18 18:35:31,123 - INFO - [OK] Found product box in container 5
+2025-09-18 18:35:31,160 - INFO - [SCREENSHOT] Screenshot saved: SD CARD EXCERIA 128GB_Softmenu_14040627.png
+2025-09-18 18:35:31,160 - WARNING - Missing or invalid data for field: Specifications
+2025-09-18 18:35:31,161 - WARNING - [ERROR] Invalid product data, skipping: SD CARD EXCERIA 128GB
+2025-09-18 18:35:31,161 - INFO - Processing container 3/4
+2025-09-18 18:35:31,165 - INFO - [OK] Found product box in container 3
+2025-09-18 18:35:31,229 - INFO - [SCREENSHOT] Screenshot saved: MicroSD CARD EXCERIA PLUS 1TB_Softmenu_14040627.png
+2025-09-18 18:35:31,229 - WARNING - Missing or invalid data for field: Specifications
+2025-09-18 18:35:31,229 - WARNING - [ERROR] Invalid product data, skipping: MicroSD CARD EXCERIA PLUS 1TB
+2025-09-18 18:35:31,230 - INFO - Processing container 6/9
+2025-09-18 18:35:31,234 - INFO - [OK] Found product box in container 6
+2025-09-18 18:35:31,245 - INFO - [SCREENSHOT] Screenshot saved: SD CARD EXCERIA 256GB_Softmenu_14040627.png
+2025-09-18 18:35:31,245 - WARNING - Missing or invalid data for field: Specifications
+2025-09-18 18:35:31,245 - WARNING - [ERROR] Invalid product data, skipping: SD CARD EXCERIA 256GB
+2025-09-18 18:35:31,246 - INFO - Processing container 4/4
+2025-09-18 18:35:31,251 - INFO - [OK] Found product box in container 4
+2025-09-18 18:35:31,308 - INFO - [SCREENSHOT] Screenshot saved: Ram Maya Micro SD Flash 64_Softmenu_14040627.png
+2025-09-18 18:35:31,309 - INFO - [OK] Valid product added: Ram Maya Micro SD Flash 64
+2025-09-18 18:35:31,309 - INFO - Processing container 7/9
+2025-09-18 18:35:31,314 - INFO - [OK] Found product box in container 7
+2025-09-18 18:35:31,344 - INFO - [SCREENSHOT] Screenshot saved: SD CARD EXCERIA PLUS 128GB_Softmenu_14040627.png
+2025-09-18 18:35:31,345 - WARNING - Missing or invalid data for field: Specifications
+2025-09-18 18:35:31,345 - WARNING - [ERROR] Invalid product data, skipping: SD CARD EXCERIA PLUS 128GB
+2025-09-18 18:35:31,410 - INFO - [SCREENSHOT] Screenshot saved: Ram Maya Micro SD Flash 128_Softmenu_14040627.png
+2025-09-18 18:35:31,410 - INFO - [OK] Valid product added: Ram Maya Micro SD Flash 128
+2025-09-18 18:35:31,411 - INFO - Processing container 8/9
+2025-09-18 18:35:31,416 - INFO - [OK] Found product box in container 8
+2025-09-18 18:35:31,530 - INFO - [SCREENSHOT] Screenshot saved: Ram Maya Micro SD Flash MSD 256_Softmenu_14040627.png
+2025-09-18 18:35:31,530 - INFO - [OK] Valid product added: Ram Maya Micro SD Flash MSD 256
+2025-09-18 18:35:31,531 - INFO - Processing container 9/9
+2025-09-18 18:35:31,538 - INFO - [OK] Found product box in container 9
+2025-09-18 18:35:31,629 - INFO - Driver [C:\Users\navid\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-18 18:35:31,643 - INFO - [SCREENSHOT] Screenshot saved: Ram Maya Micro SD Flash 512_Softmenu_14040627.png
+2025-09-18 18:35:31,643 - INFO - [OK] Valid product added: Ram Maya Micro SD Flash 512
+2025-09-18 18:35:31,874 - INFO - Found 13 product containers. Scraping...
+2025-09-18 18:35:31,875 - INFO - Processing container 1/13
+2025-09-18 18:35:31,882 - INFO - [OK] Found product box in container 1
+2025-09-18 18:35:31,943 - INFO - ====== WebDriver manager ======
+2025-09-18 18:35:31,981 - INFO - [SCREENSHOT] Screenshot saved: Flash USB 3.2 GEN1 U366 32 GB_Softmenu_14040627.png
+2025-09-18 18:35:31,982 - WARNING - Missing or invalid data for field: Specifications
+2025-09-18 18:35:31,982 - WARNING - [ERROR] Invalid product data, skipping: Flash USB 3.2 GEN1 U366 32 GB
+2025-09-18 18:35:31,982 - INFO - Processing container 2/13
+2025-09-18 18:35:31,994 - INFO - [OK] Found product box in container 2
+2025-09-18 18:35:32,110 - INFO - [SCREENSHOT] Screenshot saved: Flash USB 3.2 GEN1 U366 16GB_Softmenu_14040627.png
+2025-09-18 18:35:32,110 - WARNING - Missing or invalid data for field: Specifications
+2025-09-18 18:35:32,110 - WARNING - [ERROR] Invalid product data, skipping: Flash USB 3.2 GEN1 U366 16GB
+2025-09-18 18:35:32,111 - INFO - Processing container 3/13
+2025-09-18 18:35:32,119 - INFO - [OK] Found product box in container 3
+2025-09-18 18:35:32,229 - INFO - [SCREENSHOT] Screenshot saved: Flash USB 3.2 GEN1 U365 32GB_Softmenu_14040627.png
+2025-09-18 18:35:32,229 - WARNING - Missing or invalid data for field: Specifications
+2025-09-18 18:35:32,229 - WARNING - [ERROR] Invalid product data, skipping: Flash USB 3.2 GEN1 U365 32GB
+2025-09-18 18:35:32,230 - INFO - Processing container 4/13
+2025-09-18 18:35:32,243 - INFO - [OK] Found product box in container 4
+2025-09-18 18:35:32,362 - INFO - [SCREENSHOT] Screenshot saved: Flash USB 3.2 GEN1 U365 64GB_Softmenu_14040627.png
+2025-09-18 18:35:32,362 - WARNING - Missing or invalid data for field: Specifications
+2025-09-18 18:35:32,362 - WARNING - [ERROR] Invalid product data, skipping: Flash USB 3.2 GEN1 U365 64GB
+2025-09-18 18:35:32,363 - INFO - Processing container 5/13
+2025-09-18 18:35:32,368 - INFO - [OK] Found product box in container 5
+2025-09-18 18:35:32,405 - INFO - ====== WebDriver manager ======
+2025-09-18 18:35:32,461 - INFO - [SCREENSHOT] Screenshot saved: Flash USB 3.2 GEN1 U365 128GB_Softmenu_14040627.png
+2025-09-18 18:35:32,461 - WARNING - Missing or invalid data for field: Specifications
+2025-09-18 18:35:32,461 - WARNING - [ERROR] Invalid product data, skipping: Flash USB 3.2 GEN1 U365 128GB
+2025-09-18 18:35:32,462 - INFO - Processing container 6/13
+2025-09-18 18:35:32,468 - INFO - [OK] Found product box in container 6
+2025-09-18 18:35:32,560 - INFO - [SCREENSHOT] Screenshot saved: Flash USB 3.2 GEN1 U301 16GB_Softmenu_14040627.png
+2025-09-18 18:35:32,561 - WARNING - Missing or invalid data for field: Specifications
+2025-09-18 18:35:32,561 - WARNING - [ERROR] Invalid product data, skipping: Flash USB 3.2 GEN1 U301 16GB
+2025-09-18 18:35:32,561 - INFO - Processing container 7/13
+2025-09-18 18:35:32,566 - INFO - [OK] Found product box in container 7
+2025-09-18 18:35:32,662 - INFO - [SCREENSHOT] Screenshot saved: Flash USB 3.2 GEN1 U301 32GB_Softmenu_14040627.png
+2025-09-18 18:35:32,662 - WARNING - Missing or invalid data for field: Specifications
+2025-09-18 18:35:32,663 - WARNING - [ERROR] Invalid product data, skipping: Flash USB 3.2 GEN1 U301 32GB
+2025-09-18 18:35:32,663 - INFO - Processing container 8/13
+2025-09-18 18:35:32,669 - INFO - [OK] Found product box in container 8
+2025-09-18 18:35:32,738 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:35:32,764 - INFO - [SCREENSHOT] Screenshot saved: Flash USB 2.0 U202 64GB_Softmenu_14040627.png
+2025-09-18 18:35:32,764 - INFO - [OK] Valid product added: Flash USB 2.0 U202 64GB
+2025-09-18 18:35:32,764 - INFO - Processing container 9/13
+2025-09-18 18:35:32,773 - INFO - [OK] Found product box in container 9
+2025-09-18 18:35:32,878 - INFO - [SCREENSHOT] Screenshot saved: Maya USB flash memory MF B64_Softmenu_14040627.png
+2025-09-18 18:35:32,878 - INFO - [OK] Valid product added: Maya USB flash memory MF B64
+2025-09-18 18:35:32,879 - INFO - Processing container 10/13
+2025-09-18 18:35:32,886 - INFO - [OK] Found product box in container 10
+2025-09-18 18:35:32,966 - INFO - Found 15 product containers. Scraping...
+2025-09-18 18:35:32,967 - INFO - Processing container 1/15
+2025-09-18 18:35:32,975 - INFO - [OK] Found product box in container 1
+2025-09-18 18:35:32,995 - INFO - [SCREENSHOT] Screenshot saved: Maya flash MF B 128_Softmenu_14040627.png
+2025-09-18 18:35:32,995 - INFO - [OK] Valid product added: Maya flash MF B 128
+2025-09-18 18:35:32,995 - INFO - Processing container 11/13
+2025-09-18 18:35:33,002 - INFO - [OK] Found product box in container 11
+2025-09-18 18:35:33,094 - INFO - [SCREENSHOT] Screenshot saved: CANVIO Flex 1TB_Softmenu_14040627.png
+2025-09-18 18:35:33,094 - INFO - [OK] Valid product added: CANVIO Flex 1TB
+2025-09-18 18:35:33,095 - INFO - Processing container 2/15
+2025-09-18 18:35:33,101 - INFO - [OK] Found product box in container 2
+2025-09-18 18:35:33,160 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:35:33,179 - INFO - [SCREENSHOT] Screenshot saved: CANVIO ADVANCE 1TB_Softmenu_14040627.png
+2025-09-18 18:35:33,179 - INFO - [OK] Valid product added: CANVIO ADVANCE 1TB
+2025-09-18 18:35:33,179 - INFO - Processing container 3/15
+2025-09-18 18:35:33,186 - INFO - [OK] Found product box in container 3
+2025-09-18 18:35:33,311 - INFO - [SCREENSHOT] Screenshot saved: CANVIO Basic 1TB_Softmenu_14040627.png
+2025-09-18 18:35:33,311 - INFO - [OK] Valid product added: CANVIO Basic 1TB
+2025-09-18 18:35:33,311 - INFO - Processing container 4/15
+2025-09-18 18:35:33,318 - INFO - [OK] Found product box in container 4
+2025-09-18 18:35:33,427 - INFO - [SCREENSHOT] Screenshot saved: CANVIO Basic 2TB_Softmenu_14040627.png
+2025-09-18 18:35:33,428 - INFO - [OK] Valid product added: CANVIO Basic 2TB
+2025-09-18 18:35:33,428 - INFO - Processing container 5/15
+2025-09-18 18:35:33,434 - INFO - [OK] Found product box in container 5
+2025-09-18 18:35:33,514 - INFO - [SCREENSHOT] Screenshot saved: CANVIO Basic 4TB_Softmenu_14040627.png
+2025-09-18 18:35:33,514 - INFO - [OK] Valid product added: CANVIO Basic 4TB
+2025-09-18 18:35:33,514 - INFO - Processing container 6/15
+2025-09-18 18:35:33,521 - INFO - [OK] Found product box in container 6
+2025-09-18 18:35:33,592 - INFO - [SCREENSHOT] Screenshot saved: CANVIO READY 4TB_Softmenu_14040627.png
+2025-09-18 18:35:33,592 - INFO - [OK] Valid product added: CANVIO READY 4TB
+2025-09-18 18:35:33,592 - INFO - Processing container 7/15
+2025-09-18 18:35:33,597 - INFO - [OK] Found product box in container 7
+2025-09-18 18:35:33,696 - INFO - [SCREENSHOT] Screenshot saved: CANVIO GAMING 1TB_Softmenu_14040627.png
+2025-09-18 18:35:33,696 - INFO - [OK] Valid product added: CANVIO GAMING 1TB
+2025-09-18 18:35:33,696 - INFO - Processing container 8/15
+2025-09-18 18:35:33,702 - INFO - [OK] Found product box in container 8
+2025-09-18 18:35:33,794 - INFO - [SCREENSHOT] Screenshot saved: CANVIO Flex 4TB_Softmenu_14040627.png
+2025-09-18 18:35:33,794 - INFO - [OK] Valid product added: CANVIO Flex 4TB
+2025-09-18 18:35:33,794 - INFO - Processing container 9/15
+2025-09-18 18:35:33,800 - INFO - [OK] Found product box in container 9
+2025-09-18 18:35:33,875 - INFO - [SCREENSHOT] Screenshot saved: CANVIO Flex 2TB_Softmenu_14040627.png
+2025-09-18 18:35:33,875 - INFO - [OK] Valid product added: CANVIO Flex 2TB
+2025-09-18 18:35:33,876 - INFO - Processing container 10/15
+2025-09-18 18:35:33,881 - INFO - [OK] Found product box in container 10
+2025-09-18 18:35:33,976 - INFO - [SCREENSHOT] Screenshot saved: CANVIO GAMING 2TB_Softmenu_14040627.png
+2025-09-18 18:35:33,977 - INFO - [OK] Valid product added: CANVIO GAMING 2TB
+2025-09-18 18:35:33,977 - INFO - Processing container 11/15
+2025-09-18 18:35:33,984 - INFO - [OK] Found product box in container 11
+2025-09-18 18:35:34,226 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:35:34,395 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:35:35,051 - INFO - Found 9 product containers. Scraping...
+2025-09-18 18:35:35,051 - INFO - Processing container 1/9
+2025-09-18 18:35:35,057 - INFO - [OK] Found product box in container 1
+2025-09-18 18:35:35,142 - INFO - [SCREENSHOT] Screenshot saved: Maya Portable SSD 250GB_Softmenu_14040627.png
+2025-09-18 18:35:35,142 - INFO - [OK] Valid product added: Maya Portable SSD 250GB
+2025-09-18 18:35:35,143 - INFO - Processing container 2/9
+2025-09-18 18:35:35,147 - INFO - [OK] Found product box in container 2
+2025-09-18 18:35:35,227 - INFO - [SCREENSHOT] Screenshot saved: Maya Portable SSD 500GB_Softmenu_14040627.png
+2025-09-18 18:35:35,227 - INFO - [OK] Valid product added: Maya Portable SSD 500GB
+2025-09-18 18:35:35,227 - INFO - Processing container 3/9
+2025-09-18 18:35:35,232 - INFO - [OK] Found product box in container 3
+2025-09-18 18:35:35,343 - INFO - [SCREENSHOT] Screenshot saved: Maya Portable SSD 1TB_Softmenu_14040627.png
+2025-09-18 18:35:35,343 - INFO - [OK] Valid product added: Maya Portable SSD 1TB
+2025-09-18 18:35:35,343 - INFO - Processing container 4/9
+2025-09-18 18:35:35,350 - INFO - [OK] Found product box in container 4
+2025-09-18 18:35:35,427 - INFO - [SCREENSHOT] Screenshot saved: Maya Portable SSD 2TB_Softmenu_14040627.png
+2025-09-18 18:35:35,428 - INFO - [OK] Valid product added: Maya Portable SSD 2TB
+2025-09-18 18:35:35,428 - INFO - Processing container 5/9
+2025-09-18 18:35:35,439 - INFO - [OK] Found product box in container 5
+2025-09-18 18:35:35,509 - INFO - [SCREENSHOT] Screenshot saved: Kioxia Portable SSD 500GB_Softmenu_14040627.png
+2025-09-18 18:35:35,509 - INFO - [OK] Valid product added: Kioxia Portable SSD 500GB
+2025-09-18 18:35:35,509 - INFO - Processing container 6/9
+2025-09-18 18:35:35,515 - INFO - [OK] Found product box in container 6
+2025-09-18 18:35:35,592 - INFO - [SCREENSHOT] Screenshot saved: Kioxia Portable SSD 1TB_Softmenu_14040627.png
+2025-09-18 18:35:35,593 - INFO - [OK] Valid product added: Kioxia Portable SSD 1TB
+2025-09-18 18:35:35,593 - INFO - Processing container 7/9
+2025-09-18 18:35:35,602 - INFO - [OK] Found product box in container 7
+2025-09-18 18:35:35,709 - INFO - [SCREENSHOT] Screenshot saved: Kioxia Portable SSD 2TB_Softmenu_14040627.png
+2025-09-18 18:35:35,709 - INFO - [OK] Valid product added: Kioxia Portable SSD 2TB
+2025-09-18 18:35:35,709 - INFO - Processing container 8/9
+2025-09-18 18:35:35,715 - INFO - [OK] Found product box in container 8
+2025-09-18 18:35:35,792 - INFO - [SCREENSHOT] Screenshot saved: MSI Data MAG 1TB 20GBps_Softmenu_14040627.png
+2025-09-18 18:35:35,792 - WARNING - Missing or invalid data for field: Specifications
+2025-09-18 18:35:35,793 - WARNING - [ERROR] Invalid product data, skipping: MSI Data MAG 1TB 20GBps
+2025-09-18 18:35:35,793 - INFO - Processing container 9/9
+2025-09-18 18:35:35,798 - INFO - [OK] Found product box in container 9
+2025-09-18 18:35:35,877 - INFO - [SCREENSHOT] Screenshot saved: MSI Data MAG 2TB 20GBps_Softmenu_14040627.png
+2025-09-18 18:35:35,878 - WARNING - Missing or invalid data for field: Specifications
+2025-09-18 18:35:35,878 - WARNING - [ERROR] Invalid product data, skipping: MSI Data MAG 2TB 20GBps
+2025-09-18 18:35:35,971 - INFO - Driver [C:\Users\navid\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-18 18:35:37,520 - INFO - Found 10 product containers. Scraping...
+2025-09-18 18:35:37,521 - INFO - Processing container 1/10
+2025-09-18 18:35:37,532 - INFO - [OK] Found product box in container 1
+2025-09-18 18:35:37,642 - INFO - [SCREENSHOT] Screenshot saved: HDD Toshiba 3_5 6TB_Softmenu_14040627.png
+2025-09-18 18:35:37,642 - INFO - [OK] Valid product added: HDD Toshiba 3/5 6TB
+2025-09-18 18:35:37,642 - INFO - Processing container 2/10
+2025-09-18 18:35:37,648 - INFO - [OK] Found product box in container 2
+2025-09-18 18:35:37,746 - INFO - [SCREENSHOT] Screenshot saved: HDD Toshiba 3.5 1TB_Softmenu_14040627.png
+2025-09-18 18:35:37,746 - INFO - [OK] Valid product added: HDD Toshiba 3.5 1TB
+2025-09-18 18:35:37,746 - INFO - Processing container 3/10
+2025-09-18 18:35:37,757 - INFO - [OK] Found product box in container 3
+2025-09-18 18:35:37,830 - INFO - [SCREENSHOT] Screenshot saved: HDD TOSHIBA 3.5 MG SATA 12.0 TB_Softmenu_14040627.png
+2025-09-18 18:35:37,830 - INFO - [OK] Valid product added: HDD TOSHIBA 3.5 MG SATA 12.0 TB
+2025-09-18 18:35:37,830 - INFO - Processing container 4/10
+2025-09-18 18:35:37,838 - INFO - [OK] Found product box in container 4
+2025-09-18 18:35:37,909 - INFO - [SCREENSHOT] Screenshot saved: HDD Toshiba MG SATA 3.5 18.0 TB_Softmenu_14040627.png
+2025-09-18 18:35:37,909 - INFO - [OK] Valid product added: HDD Toshiba MG SATA 3.5 18.0 TB
+2025-09-18 18:35:37,910 - INFO - Processing container 5/10
+2025-09-18 18:35:37,916 - INFO - [OK] Found product box in container 5
+2025-09-18 18:35:38,012 - INFO - [SCREENSHOT] Screenshot saved: HDD TOSHIBA MG SATA 3.5 14.0 TB_Softmenu_14040627.png
+2025-09-18 18:35:38,012 - INFO - [OK] Valid product added: HDD TOSHIBA MG SATA 3.5 14.0 TB
+2025-09-18 18:35:38,013 - INFO - Processing container 6/10
+2025-09-18 18:35:38,020 - INFO - [OK] Found product box in container 6
+2025-09-18 18:35:38,116 - INFO - [SCREENSHOT] Screenshot saved: HDD TOSHIBA MG SAS 3.5 10.0TB_Softmenu_14040627.png
+2025-09-18 18:35:38,117 - INFO - [OK] Valid product added: HDD TOSHIBA MG SAS 3.5 10.0TB
+2025-09-18 18:35:38,117 - INFO - Processing container 7/10
+2025-09-18 18:35:38,127 - INFO - [OK] Found product box in container 7
+2025-09-18 18:35:38,230 - INFO - [SCREENSHOT] Screenshot saved: HDD TOSHIBA MG SAS 3.5 12.0_Softmenu_14040627.png
+2025-09-18 18:35:38,230 - INFO - [OK] Valid product added: HDD TOSHIBA MG SAS 3.5 12.0
+2025-09-18 18:35:38,230 - INFO - Processing container 8/10
+2025-09-18 18:35:38,242 - INFO - [OK] Found product box in container 8
+2025-09-18 18:35:38,344 - INFO - [SCREENSHOT] Screenshot saved: HDD TOSHIBA S300 3.5 10.0 TB_Softmenu_14040627.png
+2025-09-18 18:35:38,344 - INFO - [OK] Valid product added: HDD TOSHIBA S300 3.5 10.0 TB
+2025-09-18 18:35:38,345 - INFO - Processing container 9/10
+2025-09-18 18:35:38,351 - INFO - [OK] Found product box in container 9
+2025-09-18 18:35:38,426 - INFO - [SCREENSHOT] Screenshot saved: HDD TOSHIBA S300 3.5 8.00TB_Softmenu_14040627.png
+2025-09-18 18:35:38,427 - INFO - [OK] Valid product added: HDD TOSHIBA S300 3.5 8.00TB
+2025-09-18 18:35:38,427 - INFO - Processing container 10/10
+2025-09-18 18:35:38,434 - INFO - [OK] Found product box in container 10
+2025-09-18 18:35:38,510 - INFO - [SCREENSHOT] Screenshot saved: HDD TOSHIBA MG SATA 3.5 20.0 TB_Softmenu_14040627.png
+2025-09-18 18:35:38,510 - INFO - [OK] Valid product added: HDD TOSHIBA MG SATA 3.5 20.0 TB
+2025-09-18 18:35:39,692 - INFO - Driver [C:\Users\navid\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-18 18:35:40,377 - INFO - Found 17 product containers. Scraping...
+2025-09-18 18:35:40,377 - INFO - Processing container 1/17
+2025-09-18 18:35:40,388 - INFO - [OK] Found product box in container 1
+2025-09-18 18:35:40,516 - INFO - [SCREENSHOT] Screenshot saved: SSD TOSHIBA KIOXIA M2 500 GB EXCERIA PCIE_Softmenu_14040627.png
+2025-09-18 18:35:40,516 - WARNING - Missing or invalid data for field: Specifications
+2025-09-18 18:35:40,516 - WARNING - [ERROR] Invalid product data, skipping: SSD TOSHIBA KIOXIA M2 500 GB EXCERIA PCIE
+2025-09-18 18:35:40,516 - INFO - Processing container 2/17
+2025-09-18 18:35:40,524 - INFO - [OK] Found product box in container 2
+2025-09-18 18:35:40,632 - INFO - [SCREENSHOT] Screenshot saved: SSD TOSHIBA KIOXIA M2 1TB EXCERIA G2 PCIE_Softmenu_14040627.png
+2025-09-18 18:35:40,632 - WARNING - Missing or invalid data for field: Specifications
+2025-09-18 18:35:40,632 - WARNING - [ERROR] Invalid product data, skipping: SSD TOSHIBA KIOXIA M2 1TB EXCERIA G2 PCIE
+2025-09-18 18:35:40,632 - INFO - Processing container 3/17
+2025-09-18 18:35:40,638 - INFO - [OK] Found product box in container 3
+2025-09-18 18:35:40,726 - INFO - [SCREENSHOT] Screenshot saved: SSD Maya M2 1TB_Softmenu_14040627.png
+2025-09-18 18:35:40,728 - INFO - [OK] Valid product added: SSD Maya M2 1TB
+2025-09-18 18:35:40,728 - INFO - Processing container 4/17
+2025-09-18 18:35:40,735 - INFO - [OK] Found product box in container 4
+2025-09-18 18:35:40,811 - INFO - [SCREENSHOT] Screenshot saved: SSD Maya M2 512GB_Softmenu_14040627.png
+2025-09-18 18:35:40,811 - INFO - [OK] Valid product added: SSD Maya M2 512GB
+2025-09-18 18:35:40,811 - INFO - Processing container 5/17
+2025-09-18 18:35:40,819 - INFO - [OK] Found product box in container 5
+2025-09-18 18:35:40,912 - INFO - [SCREENSHOT] Screenshot saved: Spatium M450 500GB_Softmenu_14040627.png
+2025-09-18 18:35:40,913 - INFO - [OK] Valid product added: Spatium M450 500GB
+2025-09-18 18:35:40,913 - INFO - Processing container 6/17
+2025-09-18 18:35:40,919 - INFO - [OK] Found product box in container 6
+2025-09-18 18:35:40,993 - INFO - [SCREENSHOT] Screenshot saved: Spatium M570 2TB_Softmenu_14040627.png
+2025-09-18 18:35:40,993 - INFO - [OK] Valid product added: Spatium M570 2TB
+2025-09-18 18:35:40,993 - INFO - Processing container 7/17
+2025-09-18 18:35:40,999 - INFO - [OK] Found product box in container 7
+2025-09-18 18:35:41,078 - INFO - [SCREENSHOT] Screenshot saved: SPATIUM M2 M482 2TB_Softmenu_14040627.png
+2025-09-18 18:35:41,078 - INFO - [OK] Valid product added: SPATIUM M2 M482 2TB
+2025-09-18 18:35:41,078 - INFO - Processing container 8/17
+2025-09-18 18:35:41,084 - INFO - [OK] Found product box in container 8
+2025-09-18 18:35:41,179 - INFO - [SCREENSHOT] Screenshot saved: SPATIUM M480 Pro 1TB_Softmenu_14040627.png
+2025-09-18 18:35:41,179 - INFO - [OK] Valid product added: SPATIUM M480 Pro 1TB
+2025-09-18 18:35:41,180 - INFO - Processing container 9/17
+2025-09-18 18:35:41,185 - INFO - [OK] Found product box in container 9
+2025-09-18 18:35:41,259 - INFO - [SCREENSHOT] Screenshot saved: SPATIUM M480 Pro 2TB_Softmenu_14040627.png
+2025-09-18 18:35:41,259 - INFO - [OK] Valid product added: SPATIUM M480 Pro 2TB
+2025-09-18 18:35:41,260 - INFO - Processing container 10/17
+2025-09-18 18:35:41,268 - INFO - [OK] Found product box in container 10
+2025-09-18 18:35:41,359 - INFO - [SCREENSHOT] Screenshot saved: SPATIUM M480 pro 4TB_Softmenu_14040627.png
+2025-09-18 18:35:41,359 - INFO - [OK] Valid product added: SPATIUM M480 pro 4TB
+2025-09-18 18:35:41,360 - INFO - Processing container 11/17
+2025-09-18 18:35:41,368 - INFO - [OK] Found product box in container 11
+2025-09-18 18:35:54,792 - INFO - ====== WebDriver manager ======
+2025-09-18 18:35:54,793 - INFO - ====== WebDriver manager ======
+2025-09-18 18:35:54,793 - INFO - ====== WebDriver manager ======
+2025-09-18 18:35:54,793 - INFO - ====== WebDriver manager ======
+2025-09-18 18:35:54,793 - INFO - ====== WebDriver manager ======
+2025-09-18 18:35:54,794 - INFO - ====== WebDriver manager ======
+2025-09-18 18:35:54,794 - INFO - ====== WebDriver manager ======
+2025-09-18 18:35:54,794 - INFO - ====== WebDriver manager ======
+2025-09-18 18:35:55,695 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:35:55,701 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:35:55,701 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:35:55,702 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:35:55,721 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:35:55,733 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:35:55,767 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:35:55,809 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:35:56,821 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:35:56,843 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:35:56,846 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:35:56,848 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:35:56,878 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:35:56,887 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:35:56,902 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:35:56,924 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:35:57,932 - INFO - Driver [C:\Users\navid\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-18 18:35:57,949 - INFO - Driver [C:\Users\navid\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-18 18:35:57,998 - INFO - Driver [C:\Users\navid\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-18 18:35:57,998 - INFO - Driver [C:\Users\navid\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-18 18:35:58,024 - INFO - Driver [C:\Users\navid\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-18 18:35:58,027 - INFO - Driver [C:\Users\navid\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-18 18:35:58,028 - INFO - Driver [C:\Users\navid\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-18 18:35:58,105 - INFO - Driver [C:\Users\navid\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-18 18:36:02,216 - INFO - Found 3 product containers. Scraping...
+2025-09-18 18:36:02,216 - INFO - Processing container 1/3
+2025-09-18 18:36:02,224 - INFO - [OK] Found product box in container 1
+2025-09-18 18:36:02,246 - INFO - Found 2 product containers. Scraping...
+2025-09-18 18:36:02,246 - INFO - Processing container 1/2
+2025-09-18 18:36:02,261 - INFO - [OK] Found product box in container 1
+2025-09-18 18:36:02,280 - INFO - Found 2 product containers. Scraping...
+2025-09-18 18:36:02,280 - INFO - Processing container 1/2
+2025-09-18 18:36:02,291 - INFO - [OK] Found product box in container 1
+2025-09-18 18:36:02,297 - INFO - Found 1 product containers. Scraping...
+2025-09-18 18:36:02,297 - INFO - Processing container 1/1
+2025-09-18 18:36:02,313 - INFO - [OK] Found product box in container 1
+2025-09-18 18:36:02,328 - INFO - [SCREENSHOT] Screenshot saved: Cubi 5 12 N200_Softmenu_14040627.png
+2025-09-18 18:36:02,328 - INFO - [OK] Valid product added: Cubi 5 12 N200
+2025-09-18 18:36:02,328 - INFO - Processing container 2/3
+2025-09-18 18:36:02,335 - INFO - [OK] Found product box in container 2
+2025-09-18 18:36:02,377 - INFO - [SCREENSHOT] Screenshot saved: Maya MD A12 I3_Softmenu_14040627.png
+2025-09-18 18:36:02,377 - INFO - [OK] Valid product added: Maya MD A12 I3
+2025-09-18 18:36:02,377 - INFO - Processing container 2/2
+2025-09-18 18:36:02,394 - INFO - [SCREENSHOT] Screenshot saved: MINI PC NUC 13 PRO KIT NUC13ANKI3_Softmenu_14040627.png
+2025-09-18 18:36:02,394 - INFO - [OK] Valid product added: MINI PC NUC 13 PRO KIT NUC13ANKI3
+2025-09-18 18:36:02,394 - INFO - Processing container 2/2
+2025-09-18 18:36:02,401 - INFO - [OK] Found product box in container 2
+2025-09-18 18:36:02,401 - INFO - [OK] Found product box in container 2
+2025-09-18 18:36:02,426 - INFO - [SCREENSHOT] Screenshot saved: Cubi 5 12 I3_Softmenu_14040627.png
+2025-09-18 18:36:02,426 - INFO - [OK] Valid product added: Cubi 5 12 I3
+2025-09-18 18:36:02,426 - INFO - Processing container 3/3
+2025-09-18 18:36:02,440 - INFO - [OK] Found product box in container 3
+2025-09-18 18:36:02,447 - INFO - [SCREENSHOT] Screenshot saved: STEALTH 14 STUDIO A13VF_Softmenu_14040627.png
+2025-09-18 18:36:02,448 - INFO - [OK] Valid product added: STEALTH 14 STUDIO A13VF
+2025-09-18 18:36:02,516 - INFO - [SCREENSHOT] Screenshot saved: MAYA MD A12 (H13)_Softmenu_14040627.png
+2025-09-18 18:36:02,516 - INFO - [SCREENSHOT] Screenshot saved: MINI PC NUC 13 PRO KIT NUC13ANKI5_Softmenu_14040627.png
+2025-09-18 18:36:02,517 - INFO - [OK] Valid product added: MAYA MD A12 (H13)
+2025-09-18 18:36:02,519 - INFO - [OK] Valid product added: MINI PC NUC 13 PRO KIT NUC13ANKI5
+2025-09-18 18:36:02,543 - INFO - [SCREENSHOT] Screenshot saved: Cubi 5 12 I5_Softmenu_14040627.png
+2025-09-18 18:36:02,543 - INFO - [OK] Valid product added: Cubi 5 12 I5
+2025-09-18 18:36:02,558 - INFO - Found 2 product containers. Scraping...
+2025-09-18 18:36:02,558 - INFO - Processing container 1/2
+2025-09-18 18:36:02,568 - INFO - [OK] Found product box in container 1
+2025-09-18 18:36:02,645 - INFO - Found 3 product containers. Scraping...
+2025-09-18 18:36:02,645 - INFO - Processing container 1/3
+2025-09-18 18:36:02,655 - INFO - [OK] Found product box in container 1
+2025-09-18 18:36:02,693 - INFO - [SCREENSHOT] Screenshot saved: MPG Infinite X2 13NUE_Softmenu_14040627.png
+2025-09-18 18:36:02,693 - INFO - [OK] Valid product added: MPG Infinite X2 13NUE
+2025-09-18 18:36:02,694 - INFO - Processing container 2/2
+2025-09-18 18:36:02,699 - INFO - [OK] Found product box in container 2
+2025-09-18 18:36:02,776 - INFO - [SCREENSHOT] Screenshot saved: PRO DP130 11TH_Softmenu_14040627.png
+2025-09-18 18:36:02,777 - INFO - [SCREENSHOT] Screenshot saved: MPG TRIDENT AS 14NUB_Softmenu_14040627.png
+2025-09-18 18:36:02,777 - INFO - [OK] Valid product added: PRO DP130 11TH
+2025-09-18 18:36:02,777 - INFO - [OK] Valid product added: MPG TRIDENT AS 14NUB
+2025-09-18 18:36:02,777 - INFO - Processing container 2/3
+2025-09-18 18:36:02,788 - INFO - [OK] Found product box in container 2
+2025-09-18 18:36:02,830 - INFO - Found 2 product containers. Scraping...
+2025-09-18 18:36:02,830 - INFO - Processing container 1/2
+2025-09-18 18:36:02,838 - INFO - [OK] Found product box in container 1
+2025-09-18 18:36:02,878 - INFO - [SCREENSHOT] Screenshot saved: PRO DP10 13M i5_Softmenu_14040627.png
+2025-09-18 18:36:02,878 - INFO - [OK] Valid product added: PRO DP10 13M i5
+2025-09-18 18:36:02,879 - INFO - Processing container 3/3
+2025-09-18 18:36:02,885 - INFO - [OK] Found product box in container 3
+2025-09-18 18:36:02,895 - INFO - Found 2 product containers. Scraping...
+2025-09-18 18:36:02,896 - INFO - Processing container 1/2
+2025-09-18 18:36:02,904 - INFO - [OK] Found product box in container 1
+2025-09-18 18:36:02,945 - INFO - [SCREENSHOT] Screenshot saved: THIN 15 B13UC_i7_Softmenu_14040627.png
+2025-09-18 18:36:02,945 - INFO - [OK] Valid product added: THIN 15 B13UC/i7
+2025-09-18 18:36:02,946 - INFO - Processing container 2/2
+2025-09-18 18:36:02,954 - INFO - [OK] Found product box in container 2
+2025-09-18 18:36:02,959 - INFO - [SCREENSHOT] Screenshot saved: PRO DP21 12M i5_Softmenu_14040627.png
+2025-09-18 18:36:02,959 - INFO - [OK] Valid product added: PRO DP21 12M i5
+2025-09-18 18:36:03,011 - INFO - [SCREENSHOT] Screenshot saved: MAG Infinite S3 13TC_Softmenu_14040627.png
+2025-09-18 18:36:03,011 - INFO - [OK] Valid product added: MAG Infinite S3 13TC
+2025-09-18 18:36:03,012 - INFO - Processing container 2/2
+2025-09-18 18:36:03,012 - INFO - ====== WebDriver manager ======
+2025-09-18 18:36:03,018 - INFO - [OK] Found product box in container 2
+2025-09-18 18:36:03,042 - INFO - [SCREENSHOT] Screenshot saved: THIN 15 B13UCX_Softmenu_14040627.png
+2025-09-18 18:36:03,043 - INFO - [OK] Valid product added: THIN 15 B13UCX
+2025-09-18 18:36:03,098 - INFO - ====== WebDriver manager ======
+2025-09-18 18:36:03,110 - INFO - ====== WebDriver manager ======
+2025-09-18 18:36:03,129 - INFO - ====== WebDriver manager ======
+2025-09-18 18:36:03,130 - INFO - [SCREENSHOT] Screenshot saved: MAG INFINITE E1 14TH_Softmenu_14040627.png
+2025-09-18 18:36:03,133 - INFO - [OK] Valid product added: MAG INFINITE E1 14TH
+2025-09-18 18:36:03,303 - INFO - ====== WebDriver manager ======
+2025-09-18 18:36:03,505 - INFO - ====== WebDriver manager ======
+2025-09-18 18:36:03,805 - INFO - ====== WebDriver manager ======
+2025-09-18 18:36:03,880 - INFO - ====== WebDriver manager ======
+2025-09-18 18:36:03,923 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:36:03,987 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:36:03,994 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:36:04,017 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:36:04,220 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:36:04,389 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:36:04,633 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:36:04,713 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:36:05,049 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:36:05,063 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:36:05,066 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:36:05,104 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:36:05,280 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:36:05,474 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:36:05,691 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:36:05,802 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:36:06,125 - INFO - Driver [C:\Users\navid\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-18 18:36:06,136 - INFO - Driver [C:\Users\navid\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-18 18:36:06,170 - INFO - Driver [C:\Users\navid\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-18 18:36:06,195 - INFO - Driver [C:\Users\navid\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-18 18:36:06,362 - INFO - Driver [C:\Users\navid\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-18 18:36:06,496 - INFO - Driver [C:\Users\navid\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-18 18:36:06,746 - INFO - Driver [C:\Users\navid\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-18 18:36:06,856 - INFO - Driver [C:\Users\navid\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-18 18:36:10,455 - INFO - Found 1 product containers. Scraping...
+2025-09-18 18:36:10,455 - INFO - Processing container 1/1
+2025-09-18 18:36:10,466 - INFO - [OK] Found product box in container 1
+2025-09-18 18:36:10,576 - INFO - [SCREENSHOT] Screenshot saved: RAIDER GE78 HX 13VH_Softmenu_14040627.png
+2025-09-18 18:36:10,576 - INFO - [OK] Valid product added: RAIDER GE78 HX 13VH
+2025-09-18 18:36:10,655 - INFO - Found 1 product containers. Scraping...
+2025-09-18 18:36:10,655 - INFO - Processing container 1/1
+2025-09-18 18:36:10,665 - INFO - [OK] Found product box in container 1
+2025-09-18 18:36:10,779 - INFO - [SCREENSHOT] Screenshot saved: BRAVO 15 C7VFKP_Softmenu_14040627.png
+2025-09-18 18:36:10,780 - INFO - [OK] Valid product added: BRAVO 15 C7VFKP
+2025-09-18 18:36:10,876 - INFO - Found 1 product containers. Scraping...
+2025-09-18 18:36:10,876 - INFO - Processing container 1/1
+2025-09-18 18:36:10,884 - INFO - [OK] Found product box in container 1
+2025-09-18 18:36:10,913 - INFO - Found 1 product containers. Scraping...
+2025-09-18 18:36:10,914 - INFO - Processing container 1/1
+2025-09-18 18:36:10,922 - INFO - [OK] Found product box in container 1
+2025-09-18 18:36:10,982 - INFO - [SCREENSHOT] Screenshot saved: KATANA 15 B13VFK_Softmenu_14040627.png
+2025-09-18 18:36:10,982 - INFO - [OK] Valid product added: KATANA 15 B13VFK
+2025-09-18 18:36:11,026 - INFO - [SCREENSHOT] Screenshot saved: SWORD 16 HX B13VGKG_Softmenu_14040627.png
+2025-09-18 18:36:11,026 - INFO - [OK] Valid product added: SWORD 16 HX B13VGKG
+2025-09-18 18:36:11,042 - INFO - Found 1 product containers. Scraping...
+2025-09-18 18:36:11,042 - INFO - Processing container 1/1
+2025-09-18 18:36:11,050 - INFO - [OK] Found product box in container 1
+2025-09-18 18:36:11,134 - INFO - Found 1 product containers. Scraping...
+2025-09-18 18:36:11,134 - INFO - Processing container 1/1
+2025-09-18 18:36:11,144 - INFO - [SCREENSHOT] Screenshot saved: CREATOR M16 B13VE_Softmenu_14040627.png
+2025-09-18 18:36:11,144 - INFO - [OK] Valid product added: CREATOR M16 B13VE
+2025-09-18 18:36:11,145 - INFO - [OK] Found product box in container 1
+2025-09-18 18:36:11,241 - INFO - [SCREENSHOT] Screenshot saved: Summit E13AI EVO A1MTG_Softmenu_14040627.png
+2025-09-18 18:36:11,241 - INFO - [OK] Valid product added: Summit E13AI EVO A1MTG
+2025-09-18 18:36:11,437 - INFO - Found 2 product containers. Scraping...
+2025-09-18 18:36:11,437 - INFO - Processing container 1/2
+2025-09-18 18:36:11,438 - INFO - Found 6 product containers. Scraping...
+2025-09-18 18:36:11,439 - INFO - Processing container 1/6
+2025-09-18 18:36:11,441 - INFO - ====== WebDriver manager ======
+2025-09-18 18:36:11,444 - INFO - [OK] Found product box in container 1
+2025-09-18 18:36:11,446 - INFO - [OK] Found product box in container 1
+2025-09-18 18:36:11,543 - INFO - [SCREENSHOT] Screenshot saved: Prestige 13 AI EVO A1MG_Softmenu_14040627.png
+2025-09-18 18:36:11,543 - INFO - [OK] Valid product added: Prestige 13 AI EVO A1MG
+2025-09-18 18:36:11,543 - INFO - Processing container 2/2
+2025-09-18 18:36:11,545 - INFO - [SCREENSHOT] Screenshot saved: CYBORG 15 A12UDX_Softmenu_14040627.png
+2025-09-18 18:36:11,545 - INFO - [OK] Valid product added: CYBORG 15 A12UDX
+2025-09-18 18:36:11,545 - INFO - Processing container 2/6
+2025-09-18 18:36:11,550 - INFO - [OK] Found product box in container 2
+2025-09-18 18:36:11,550 - INFO - [OK] Found product box in container 2
+2025-09-18 18:36:11,563 - INFO - ====== WebDriver manager ======
+2025-09-18 18:36:11,632 - INFO - [SCREENSHOT] Screenshot saved: CYBORG 15 A12UCX_Softmenu_14040627.png
+2025-09-18 18:36:11,632 - INFO - [OK] Valid product added: CYBORG 15 A12UCX
+2025-09-18 18:36:11,633 - INFO - Processing container 3/6
+2025-09-18 18:36:11,650 - INFO - [OK] Found product box in container 3
+2025-09-18 18:36:11,668 - INFO - [SCREENSHOT] Screenshot saved: Prestige 16 AI EVO B1MG_Softmenu_14040627.png
+2025-09-18 18:36:11,669 - INFO - [OK] Valid product added: Prestige 16 AI EVO B1MG
+2025-09-18 18:36:11,720 - INFO - ====== WebDriver manager ======
+2025-09-18 18:36:11,781 - INFO - [SCREENSHOT] Screenshot saved: CYBORG 15 A13VF_Softmenu_14040627.png
+2025-09-18 18:36:11,781 - INFO - [OK] Valid product added: CYBORG 15 A13VF
+2025-09-18 18:36:11,782 - INFO - Processing container 4/6
+2025-09-18 18:36:11,791 - INFO - [OK] Found product box in container 4
+2025-09-18 18:36:11,835 - INFO - ====== WebDriver manager ======
+2025-09-18 18:36:11,862 - INFO - ====== WebDriver manager ======
+2025-09-18 18:36:11,862 - INFO - ====== WebDriver manager ======
+2025-09-18 18:36:11,911 - INFO - [SCREENSHOT] Screenshot saved: CYBORG 15 A13VEK_Softmenu_14040627.png
+2025-09-18 18:36:11,912 - INFO - [OK] Valid product added: CYBORG 15 A13VEK
+2025-09-18 18:36:11,912 - INFO - Processing container 5/6
+2025-09-18 18:36:11,934 - INFO - [OK] Found product box in container 5
+2025-09-18 18:36:12,083 - INFO - [SCREENSHOT] Screenshot saved: CYBORG 15 AI A1VEK_Softmenu_14040627.png
+2025-09-18 18:36:12,083 - INFO - [OK] Valid product added: CYBORG 15 AI A1VEK
+2025-09-18 18:36:12,083 - INFO - Processing container 6/6
+2025-09-18 18:36:12,113 - INFO - [OK] Found product box in container 6
+2025-09-18 18:36:12,260 - INFO - [SCREENSHOT] Screenshot saved: CYBORG 15 A13UDX_Softmenu_14040627.png
+2025-09-18 18:36:12,263 - INFO - [OK] Valid product added: CYBORG 15 A13UDX
+2025-09-18 18:36:12,299 - INFO - ====== WebDriver manager ======
+2025-09-18 18:36:12,349 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:36:12,597 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:36:12,684 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:36:12,768 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:36:12,780 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:36:12,814 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:36:12,815 - INFO - ====== WebDriver manager ======
+2025-09-18 18:36:13,204 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:36:13,437 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:36:13,527 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:36:13,686 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:36:13,775 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:36:13,842 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:36:13,855 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:36:14,194 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:36:14,441 - INFO - Driver [C:\Users\navid\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-18 18:36:14,619 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:36:14,776 - INFO - Driver [C:\Users\navid\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-18 18:36:14,854 - INFO - Driver [C:\Users\navid\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-18 18:36:14,913 - INFO - Driver [C:\Users\navid\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-18 18:36:14,937 - INFO - Driver [C:\Users\navid\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-18 18:36:15,178 - INFO - Driver [C:\Users\navid\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-18 18:36:15,639 - INFO - Driver [C:\Users\navid\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-18 18:36:17,909 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:36:18,889 - INFO - Driver [C:\Users\navid\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-18 18:36:19,135 - INFO - Found 1 product containers. Scraping...
+2025-09-18 18:36:19,135 - INFO - Processing container 1/1
+2025-09-18 18:36:19,142 - INFO - [OK] Found product box in container 1
+2025-09-18 18:36:19,224 - INFO - [SCREENSHOT] Screenshot saved: MPG341QR_Softmenu_14040627.png
+2025-09-18 18:36:19,226 - INFO - [OK] Valid product added: MPG341QR
+2025-09-18 18:36:19,521 - INFO - Found 2 product containers. Scraping...
+2025-09-18 18:36:19,521 - INFO - Processing container 1/2
+2025-09-18 18:36:19,527 - INFO - Found 7 product containers. Scraping...
+2025-09-18 18:36:19,527 - INFO - Processing container 1/7
+2025-09-18 18:36:19,541 - INFO - [OK] Found product box in container 1
+2025-09-18 18:36:19,542 - INFO - [OK] Found product box in container 1
+2025-09-18 18:36:19,573 - INFO - Found 4 product containers. Scraping...
+2025-09-18 18:36:19,573 - INFO - Processing container 1/4
+2025-09-18 18:36:19,585 - INFO - [OK] Found product box in container 1
+2025-09-18 18:36:19,677 - INFO - [SCREENSHOT] Screenshot saved: Modern 15 B12MO_i3_Softmenu_14040627.png
+2025-09-18 18:36:19,677 - INFO - [OK] Valid product added: Modern 15 B12MO/i3
+2025-09-18 18:36:19,677 - INFO - [SCREENSHOT] Screenshot saved: Maya MO24BP_Softmenu_14040627.png
+2025-09-18 18:36:19,677 - INFO - Processing container 2/7
+2025-09-18 18:36:19,678 - INFO - [OK] Valid product added: Maya MO24BP
+2025-09-18 18:36:19,678 - INFO - Processing container 2/2
+2025-09-18 18:36:19,684 - INFO - [OK] Found product box in container 2
+2025-09-18 18:36:19,685 - INFO - [OK] Found product box in container 2
+2025-09-18 18:36:19,710 - INFO - [SCREENSHOT] Screenshot saved: MD2412 White_Softmenu_14040627.png
+2025-09-18 18:36:19,710 - INFO - [OK] Valid product added: MD2412 White
+2025-09-18 18:36:19,711 - INFO - Processing container 2/4
+2025-09-18 18:36:19,715 - INFO - [OK] Found product box in container 2
+2025-09-18 18:36:19,758 - INFO - [SCREENSHOT] Screenshot saved: Modern 15 B12MO_i5_Softmenu_14040627.png
+2025-09-18 18:36:19,759 - INFO - [OK] Valid product added: Modern 15 B12MO/i5
+2025-09-18 18:36:19,759 - INFO - Processing container 3/7
+2025-09-18 18:36:19,760 - INFO - [SCREENSHOT] Screenshot saved: Maya MO22A_Softmenu_14040627.png
+2025-09-18 18:36:19,761 - INFO - [OK] Valid product added: Maya MO22A
+2025-09-18 18:36:19,766 - INFO - [OK] Found product box in container 3
+2025-09-18 18:36:19,812 - INFO - [SCREENSHOT] Screenshot saved: MD2412 Black_Softmenu_14040627.png
+2025-09-18 18:36:19,812 - INFO - [OK] Valid product added: MD2412 Black
+2025-09-18 18:36:19,812 - INFO - Processing container 3/4
+2025-09-18 18:36:19,819 - INFO - [OK] Found product box in container 3
+2025-09-18 18:36:19,843 - INFO - [SCREENSHOT] Screenshot saved: Modern 15 B12MO_i7_Softmenu_14040627.png
+2025-09-18 18:36:19,843 - INFO - [OK] Valid product added: Modern 15 B12MO/i7
+2025-09-18 18:36:19,843 - INFO - Processing container 4/7
+2025-09-18 18:36:19,850 - INFO - [OK] Found product box in container 4
+2025-09-18 18:36:19,870 - INFO - Found 10 product containers. Scraping...
+2025-09-18 18:36:19,870 - INFO - Processing container 1/10
+2025-09-18 18:36:19,877 - INFO - [OK] Found product box in container 1
+2025-09-18 18:36:19,894 - INFO - [SCREENSHOT] Screenshot saved: MD2712PW_Softmenu_14040627.png
+2025-09-18 18:36:19,894 - INFO - [OK] Valid product added: MD2712PW
+2025-09-18 18:36:19,894 - INFO - Processing container 4/4
+2025-09-18 18:36:19,899 - INFO - [OK] Found product box in container 4
+2025-09-18 18:36:19,931 - INFO - [SCREENSHOT] Screenshot saved: Modern 14 C13M_Softmenu_14040627.png
+2025-09-18 18:36:19,932 - INFO - [OK] Valid product added: Modern 14 C13M
+2025-09-18 18:36:19,932 - INFO - Processing container 5/7
+2025-09-18 18:36:19,939 - INFO - [OK] Found product box in container 5
+2025-09-18 18:36:19,975 - INFO - [SCREENSHOT] Screenshot saved: MD271UL_Softmenu_14040627.png
+2025-09-18 18:36:19,975 - INFO - [OK] Valid product added: MD271UL
+2025-09-18 18:36:19,977 - INFO - ====== WebDriver manager ======
+2025-09-18 18:36:20,010 - INFO - [SCREENSHOT] Screenshot saved: MAG401QR_Softmenu_14040627.png
+2025-09-18 18:36:20,010 - INFO - [OK] Valid product added: MAG401QR
+2025-09-18 18:36:20,010 - INFO - Processing container 2/10
+2025-09-18 18:36:20,020 - INFO - [OK] Found product box in container 2
+2025-09-18 18:36:20,025 - INFO - [SCREENSHOT] Screenshot saved: Modern 15 H B13M_i7_Softmenu_14040627.png
+2025-09-18 18:36:20,026 - INFO - [OK] Valid product added: Modern 15 H B13M/i7
+2025-09-18 18:36:20,026 - INFO - Processing container 6/7
+2025-09-18 18:36:20,032 - INFO - [OK] Found product box in container 6
+2025-09-18 18:36:20,140 - INFO - [SCREENSHOT] Screenshot saved: MAG342CQR_Softmenu_14040627.png
+2025-09-18 18:36:20,140 - INFO - [SCREENSHOT] Screenshot saved: Modern 15 H B13M_i9_Softmenu_14040627.png
+2025-09-18 18:36:20,140 - INFO - [OK] Valid product added: MAG342CQR
+2025-09-18 18:36:20,140 - INFO - [OK] Valid product added: Modern 15 H B13M/i9
+2025-09-18 18:36:20,140 - INFO - Processing container 3/10
+2025-09-18 18:36:20,141 - INFO - Processing container 7/7
+2025-09-18 18:36:20,147 - INFO - [OK] Found product box in container 3
+2025-09-18 18:36:20,148 - INFO - [OK] Found product box in container 7
+2025-09-18 18:36:20,241 - INFO - [SCREENSHOT] Screenshot saved: Modern 15 B12MO_Softmenu_14040627.png
+2025-09-18 18:36:20,241 - INFO - [OK] Valid product added: Modern 15 B12MO
+2025-09-18 18:36:20,242 - INFO - [SCREENSHOT] Screenshot saved: MAG342CQPV_Softmenu_14040627.png
+2025-09-18 18:36:20,242 - INFO - [OK] Valid product added: MAG342CQPV
+2025-09-18 18:36:20,243 - INFO - Processing container 4/10
+2025-09-18 18:36:20,254 - INFO - [OK] Found product box in container 4
+2025-09-18 18:36:20,364 - INFO - [SCREENSHOT] Screenshot saved: MAG 274QRFW_Softmenu_14040627.png
+2025-09-18 18:36:20,365 - INFO - [OK] Valid product added: MAG 274QRFW
+2025-09-18 18:36:20,365 - INFO - Processing container 5/10
+2025-09-18 18:36:20,374 - INFO - [OK] Found product box in container 5
+2025-09-18 18:36:20,460 - INFO - [SCREENSHOT] Screenshot saved: MAG 274PFW_Softmenu_14040627.png
+2025-09-18 18:36:20,460 - INFO - [OK] Valid product added: MAG 274PFW
+2025-09-18 18:36:20,460 - INFO - Processing container 6/10
+2025-09-18 18:36:20,468 - INFO - [OK] Found product box in container 6
+2025-09-18 18:36:20,542 - INFO - ====== WebDriver manager ======
+2025-09-18 18:36:20,561 - INFO - [SCREENSHOT] Screenshot saved: MAG 275 QF_Softmenu_14040627.png
+2025-09-18 18:36:20,561 - INFO - [OK] Valid product added: MAG 275 QF
+2025-09-18 18:36:20,561 - INFO - Processing container 7/10
+2025-09-18 18:36:20,570 - INFO - [OK] Found product box in container 7
+2025-09-18 18:36:20,575 - INFO - Found 11 product containers. Scraping...
+2025-09-18 18:36:20,575 - INFO - Processing container 1/11
+2025-09-18 18:36:20,588 - INFO - [OK] Found product box in container 1
+2025-09-18 18:36:20,678 - INFO - [SCREENSHOT] Screenshot saved: MAG 325CQRXF E2_Softmenu_14040627.png
+2025-09-18 18:36:20,678 - INFO - [OK] Valid product added: MAG 325CQRXF E2
+2025-09-18 18:36:20,679 - INFO - Processing container 8/10
+2025-09-18 18:36:20,684 - INFO - [OK] Found product box in container 8
+2025-09-18 18:36:20,696 - INFO - [SCREENSHOT] Screenshot saved: G244PF E2_Softmenu_14040627.png
+2025-09-18 18:36:20,696 - INFO - [OK] Valid product added: G244PF E2
+2025-09-18 18:36:20,697 - INFO - Processing container 2/11
+2025-09-18 18:36:20,708 - INFO - [OK] Found product box in container 2
+2025-09-18 18:36:20,788 - INFO - ====== WebDriver manager ======
+2025-09-18 18:36:20,789 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:36:20,793 - INFO - [SCREENSHOT] Screenshot saved: MAG 325CQF_Softmenu_14040627.png
+2025-09-18 18:36:20,794 - INFO - [OK] Valid product added: MAG 325CQF
+2025-09-18 18:36:20,794 - INFO - Processing container 9/10
+2025-09-18 18:36:20,802 - INFO - [OK] Found product box in container 9
+2025-09-18 18:36:20,812 - INFO - [SCREENSHOT] Screenshot saved: G27C4X_Softmenu_14040627.png
+2025-09-18 18:36:20,812 - INFO - [OK] Valid product added: G27C4X
+2025-09-18 18:36:20,813 - INFO - Processing container 3/11
+2025-09-18 18:36:20,825 - INFO - [OK] Found product box in container 3
+2025-09-18 18:36:20,909 - INFO - [SCREENSHOT] Screenshot saved: MAG275 F_Softmenu_14040627.png
+2025-09-18 18:36:20,909 - INFO - [OK] Valid product added: MAG275 F
+2025-09-18 18:36:20,910 - INFO - Processing container 10/10
+2025-09-18 18:36:20,910 - INFO - [SCREENSHOT] Screenshot saved: G32C4X_Softmenu_14040627.png
+2025-09-18 18:36:20,910 - INFO - [OK] Valid product added: G32C4X
+2025-09-18 18:36:20,911 - INFO - Processing container 4/11
+2025-09-18 18:36:20,918 - INFO - [OK] Found product box in container 4
+2025-09-18 18:36:20,919 - INFO - [OK] Found product box in container 10
+2025-09-18 18:36:21,007 - INFO - ====== WebDriver manager ======
+2025-09-18 18:36:21,012 - INFO - [SCREENSHOT] Screenshot saved: G321Q_Softmenu_14040627.png
+2025-09-18 18:36:21,012 - INFO - [OK] Valid product added: G321Q
+2025-09-18 18:36:21,013 - INFO - Processing container 5/11
+2025-09-18 18:36:21,020 - INFO - [OK] Found product box in container 5
+2025-09-18 18:36:21,027 - INFO - [SCREENSHOT] Screenshot saved: MAG 276CXF_Softmenu_14040627.png
+2025-09-18 18:36:21,028 - INFO - [OK] Valid product added: MAG 276CXF
+2025-09-18 18:36:21,076 - INFO - Found 13 product containers. Scraping...
+2025-09-18 18:36:21,076 - INFO - Processing container 1/13
+2025-09-18 18:36:21,083 - INFO - [OK] Found product box in container 1
+2025-09-18 18:36:21,142 - INFO - [SCREENSHOT] Screenshot saved: G274F_Softmenu_14040627.png
+2025-09-18 18:36:21,143 - INFO - [OK] Valid product added: G274F
+2025-09-18 18:36:21,143 - INFO - Processing container 6/11
+2025-09-18 18:36:21,151 - INFO - [OK] Found product box in container 6
+2025-09-18 18:36:21,211 - INFO - [SCREENSHOT] Screenshot saved: AIO MSI MODERN AM273QP AI 1UM_Softmenu_14040627.png
+2025-09-18 18:36:21,212 - INFO - [OK] Valid product added: AIO MSI MODERN AM273QP AI 1UM
+2025-09-18 18:36:21,212 - INFO - Processing container 2/13
+2025-09-18 18:36:21,223 - INFO - [OK] Found product box in container 2
+2025-09-18 18:36:21,262 - INFO - [SCREENSHOT] Screenshot saved: G274QPF_Softmenu_14040627.png
+2025-09-18 18:36:21,262 - INFO - [OK] Valid product added: G274QPF
+2025-09-18 18:36:21,263 - INFO - Processing container 7/11
+2025-09-18 18:36:21,274 - INFO - [OK] Found product box in container 7
+2025-09-18 18:36:21,333 - INFO - [SCREENSHOT] Screenshot saved: AIO MSI MODERN AM272P 1M_Softmenu_14040627.png
+2025-09-18 18:36:21,333 - INFO - [OK] Valid product added: AIO MSI MODERN AM272P 1M
+2025-09-18 18:36:21,334 - INFO - Processing container 3/13
+2025-09-18 18:36:21,341 - INFO - [OK] Found product box in container 3
+2025-09-18 18:36:21,378 - INFO - [SCREENSHOT] Screenshot saved: G32CQ4 E2_Softmenu_14040627.png
+2025-09-18 18:36:21,378 - INFO - [OK] Valid product added: G32CQ4 E2
+2025-09-18 18:36:21,378 - INFO - Processing container 8/11
+2025-09-18 18:36:21,386 - INFO - [OK] Found product box in container 8
+2025-09-18 18:36:21,408 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:36:21,449 - INFO - [SCREENSHOT] Screenshot saved: AIO MSI MODERN AM272P 1M_Softmenu_14040627.png
+2025-09-18 18:36:21,450 - INFO - [OK] Valid product added: AIO MSI MODERN AM272P 1M
+2025-09-18 18:36:21,450 - INFO - Processing container 4/13
+2025-09-18 18:36:21,459 - INFO - [OK] Found product box in container 4
+2025-09-18 18:36:21,491 - INFO - [SCREENSHOT] Screenshot saved: G32C4 E2_Softmenu_14040627.png
+2025-09-18 18:36:21,492 - INFO - [OK] Valid product added: G32C4 E2
+2025-09-18 18:36:21,492 - INFO - Processing container 9/11
+2025-09-18 18:36:21,497 - INFO - [OK] Found product box in container 9
+2025-09-18 18:36:21,544 - INFO - [SCREENSHOT] Screenshot saved: AIO MSI MODERN AM242P 1M_Softmenu_14040627.png
+2025-09-18 18:36:21,544 - INFO - [OK] Valid product added: AIO MSI MODERN AM242P 1M
+2025-09-18 18:36:21,544 - INFO - Processing container 5/13
+2025-09-18 18:36:21,551 - INFO - [OK] Found product box in container 5
+2025-09-18 18:36:21,591 - INFO - [SCREENSHOT] Screenshot saved: G273CQ_Softmenu_14040627.png
+2025-09-18 18:36:21,591 - INFO - [OK] Valid product added: G273CQ
+2025-09-18 18:36:21,591 - INFO - Processing container 10/11
+2025-09-18 18:36:21,598 - INFO - [OK] Found product box in container 10
+2025-09-18 18:36:21,617 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:36:21,643 - INFO - [SCREENSHOT] Screenshot saved: AIO MSI MODERN AM242P 1M_Softmenu_14040627.png
+2025-09-18 18:36:21,644 - INFO - [OK] Valid product added: AIO MSI MODERN AM242P 1M
+2025-09-18 18:36:21,644 - INFO - Processing container 6/13
+2025-09-18 18:36:21,651 - INFO - [OK] Found product box in container 6
+2025-09-18 18:36:21,708 - INFO - [SCREENSHOT] Screenshot saved: G281UV_Softmenu_14040627.png
+2025-09-18 18:36:21,709 - INFO - [OK] Valid product added: G281UV
+2025-09-18 18:36:21,709 - INFO - Processing container 11/11
+2025-09-18 18:36:21,714 - INFO - [OK] Found product box in container 11
+2025-09-18 18:36:21,759 - INFO - ====== WebDriver manager ======
+2025-09-18 18:36:21,778 - INFO - [SCREENSHOT] Screenshot saved: AIO MSI PRO AP272P 14M_Softmenu_14040627.png
+2025-09-18 18:36:21,778 - INFO - [OK] Valid product added: AIO MSI PRO AP272P 14M
+2025-09-18 18:36:21,781 - INFO - Processing container 7/13
+2025-09-18 18:36:21,792 - INFO - [OK] Found product box in container 7
+2025-09-18 18:36:21,864 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:36:21,909 - INFO - [SCREENSHOT] Screenshot saved: AIO MSI MODERN AM272P 13M_Softmenu_14040627.png
+2025-09-18 18:36:21,909 - INFO - [OK] Valid product added: AIO MSI MODERN AM272P 13M
+2025-09-18 18:36:21,910 - INFO - Processing container 8/13
+2025-09-18 18:36:21,916 - INFO - [OK] Found product box in container 8
+2025-09-18 18:36:22,008 - INFO - [SCREENSHOT] Screenshot saved: AIO MSI MODERN AM272P 13M_Softmenu_14040627.png
+2025-09-18 18:36:22,008 - INFO - [OK] Valid product added: AIO MSI MODERN AM272P 13M
+2025-09-18 18:36:22,008 - INFO - Processing container 9/13
+2025-09-18 18:36:22,014 - INFO - [OK] Found product box in container 9
+2025-09-18 18:36:22,045 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:36:22,127 - INFO - [SCREENSHOT] Screenshot saved: AIO MSI MODERN AM272P 13M_Softmenu_14040627.png
+2025-09-18 18:36:22,127 - INFO - [OK] Valid product added: AIO MSI MODERN AM272P 13M
+2025-09-18 18:36:22,128 - INFO - Processing container 10/13
+2025-09-18 18:36:22,135 - INFO - [OK] Found product box in container 10
+2025-09-18 18:36:22,256 - INFO - [SCREENSHOT] Screenshot saved: AIO MSI MODERN AM242P 13M_Softmenu_14040627.png
+2025-09-18 18:36:22,256 - INFO - [OK] Valid product added: AIO MSI MODERN AM242P 13M
+2025-09-18 18:36:22,256 - INFO - Processing container 11/13
+2025-09-18 18:36:22,262 - INFO - [OK] Found product box in container 11
+2025-09-18 18:36:22,474 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:36:22,563 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:36:22,703 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:36:22,939 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:36:23,121 - INFO - Driver [C:\Users\navid\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-18 18:36:23,536 - INFO - Driver [C:\Users\navid\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-18 18:36:23,686 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:36:23,782 - INFO - Driver [C:\Users\navid\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-18 18:36:23,918 - INFO - Found 9 product containers. Scraping...
+2025-09-18 18:36:23,918 - INFO - Processing container 1/9
+2025-09-18 18:36:23,928 - INFO - [OK] Found product box in container 1
+2025-09-18 18:36:23,998 - INFO - Driver [C:\Users\navid\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-18 18:36:24,026 - INFO - [SCREENSHOT] Screenshot saved: MP242A_Softmenu_14040627.png
+2025-09-18 18:36:24,027 - INFO - [OK] Valid product added: MP242A
+2025-09-18 18:36:24,027 - INFO - Processing container 2/9
+2025-09-18 18:36:24,037 - INFO - [OK] Found product box in container 2
+2025-09-18 18:36:24,125 - INFO - [SCREENSHOT] Screenshot saved: MP241X_Softmenu_14040627.png
+2025-09-18 18:36:24,125 - INFO - [OK] Valid product added: MP241X
+2025-09-18 18:36:24,125 - INFO - Processing container 3/9
+2025-09-18 18:36:24,132 - INFO - [OK] Found product box in container 3
+2025-09-18 18:36:24,253 - INFO - [SCREENSHOT] Screenshot saved: MP223_Softmenu_14040627.png
+2025-09-18 18:36:24,253 - INFO - [OK] Valid product added: MP223
+2025-09-18 18:36:24,254 - INFO - Processing container 4/9
+2025-09-18 18:36:24,264 - INFO - [OK] Found product box in container 4
+2025-09-18 18:36:24,359 - INFO - [SCREENSHOT] Screenshot saved: MP271 AP_Softmenu_14040627.png
+2025-09-18 18:36:24,359 - INFO - [OK] Valid product added: MP271 AP
+2025-09-18 18:36:24,360 - INFO - Processing container 5/9
+2025-09-18 18:36:24,366 - INFO - [OK] Found product box in container 5
+2025-09-18 18:36:24,445 - INFO - [SCREENSHOT] Screenshot saved: MP252_Softmenu_14040627.png
+2025-09-18 18:36:24,445 - INFO - [OK] Valid product added: MP252
+2025-09-18 18:36:24,446 - INFO - Processing container 6/9
+2025-09-18 18:36:24,455 - INFO - [OK] Found product box in container 6
+2025-09-18 18:36:24,566 - INFO - [SCREENSHOT] Screenshot saved: PRO MP275_Softmenu_14040627.png
+2025-09-18 18:36:24,567 - INFO - [OK] Valid product added: PRO MP275
+2025-09-18 18:36:24,567 - INFO - Processing container 7/9
+2025-09-18 18:36:24,578 - INFO - [OK] Found product box in container 7
+2025-09-18 18:36:24,678 - INFO - [SCREENSHOT] Screenshot saved: MP341CQW_Softmenu_14040627.png
+2025-09-18 18:36:24,678 - INFO - [OK] Valid product added: MP341CQW
+2025-09-18 18:36:24,678 - INFO - Processing container 8/9
+2025-09-18 18:36:24,686 - INFO - [OK] Found product box in container 8
+2025-09-18 18:36:24,815 - INFO - [SCREENSHOT] Screenshot saved: MP273U_Softmenu_14040627.png
+2025-09-18 18:36:24,816 - INFO - [OK] Valid product added: MP273U
+2025-09-18 18:36:24,817 - INFO - Processing container 9/9
+2025-09-18 18:36:24,824 - INFO - [OK] Found product box in container 9
+2025-09-18 18:36:24,945 - INFO - [SCREENSHOT] Screenshot saved: MP275 W E2_Softmenu_14040627.png
+2025-09-18 18:36:24,945 - INFO - [OK] Valid product added: MP275 W E2
+2025-09-18 18:36:25,064 - INFO - Driver [C:\Users\navid\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-18 18:36:26,619 - INFO - ====== WebDriver manager ======
+2025-09-18 18:36:27,337 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:36:30,202 - INFO - Found 9 product containers. Scraping...
+2025-09-18 18:36:30,202 - INFO - Processing container 1/9
+2025-09-18 18:36:30,209 - INFO - [OK] Found product box in container 1
+2025-09-18 18:36:30,260 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:36:30,310 - INFO - [SCREENSHOT] Screenshot saved: AIO MAYA MA24 D12_Softmenu_14040627.png
+2025-09-18 18:36:30,310 - INFO - [OK] Valid product added: AIO MAYA MA24 D12
+2025-09-18 18:36:30,311 - INFO - Processing container 2/9
+2025-09-18 18:36:30,316 - INFO - [OK] Found product box in container 2
+2025-09-18 18:36:30,392 - INFO - [SCREENSHOT] Screenshot saved: AIO MAYA MA24 D12_Softmenu_14040627.png
+2025-09-18 18:36:30,392 - INFO - [OK] Valid product added: AIO MAYA MA24 D12
+2025-09-18 18:36:30,392 - INFO - Processing container 3/9
+2025-09-18 18:36:30,398 - INFO - [OK] Found product box in container 3
+2025-09-18 18:36:30,476 - INFO - [SCREENSHOT] Screenshot saved: AIO MAYA MA24 D12_Softmenu_14040627.png
+2025-09-18 18:36:30,477 - INFO - [OK] Valid product added: AIO MAYA MA24 D12
+2025-09-18 18:36:30,477 - INFO - Processing container 4/9
+2025-09-18 18:36:30,481 - INFO - [OK] Found product box in container 4
+2025-09-18 18:36:30,510 - INFO - Found 1 product containers. Scraping...
+2025-09-18 18:36:30,511 - INFO - Processing container 1/1
+2025-09-18 18:36:30,519 - INFO - [OK] Found product box in container 1
+2025-09-18 18:36:30,561 - INFO - [SCREENSHOT] Screenshot saved: AIO MAYA MA24P B12_Softmenu_14040627.png
+2025-09-18 18:36:30,561 - INFO - [OK] Valid product added: AIO MAYA MA24P B12
+2025-09-18 18:36:30,562 - INFO - Processing container 5/9
+2025-09-18 18:36:30,566 - INFO - [OK] Found product box in container 5
+2025-09-18 18:36:30,609 - INFO - [SCREENSHOT] Screenshot saved: MSI Claw_Softmenu_14040627.png
+2025-09-18 18:36:30,610 - INFO - [OK] Valid product added: MSI Claw
+2025-09-18 18:36:30,659 - INFO - [SCREENSHOT] Screenshot saved: AIO MAYA MA24P B12_Softmenu_14040627.png
+2025-09-18 18:36:30,659 - INFO - [OK] Valid product added: AIO MAYA MA24P B12
+2025-09-18 18:36:30,659 - INFO - Processing container 6/9
+2025-09-18 18:36:30,665 - INFO - [OK] Found product box in container 6
+2025-09-18 18:36:30,746 - INFO - [SCREENSHOT] Screenshot saved: AIO MAYA MA24P E12_Softmenu_14040627.png
+2025-09-18 18:36:30,747 - INFO - [OK] Valid product added: AIO MAYA MA24P E12
+2025-09-18 18:36:30,747 - INFO - Processing container 7/9
+2025-09-18 18:36:30,755 - INFO - [OK] Found product box in container 7
+2025-09-18 18:36:30,825 - INFO - [SCREENSHOT] Screenshot saved: AIO MAYA MA24P E12_Softmenu_14040627.png
+2025-09-18 18:36:30,825 - INFO - [OK] Valid product added: AIO MAYA MA24P E12
+2025-09-18 18:36:30,825 - INFO - Processing container 8/9
+2025-09-18 18:36:30,830 - INFO - [OK] Found product box in container 8
+2025-09-18 18:36:30,910 - INFO - [SCREENSHOT] Screenshot saved: AIO MAYA MA24P E12_Softmenu_14040627.png
+2025-09-18 18:36:30,910 - INFO - [OK] Valid product added: AIO MAYA MA24P E12
+2025-09-18 18:36:30,911 - INFO - Processing container 9/9
+2025-09-18 18:36:30,915 - INFO - [OK] Found product box in container 9
+2025-09-18 18:36:30,989 - INFO - [SCREENSHOT] Screenshot saved: AIO MAYA MA27P A12_Softmenu_14040627.png
+2025-09-18 18:36:30,989 - INFO - [OK] Valid product added: AIO MAYA MA27P A12
+2025-09-18 18:36:31,453 - INFO - Found 4 product containers. Scraping...
+2025-09-18 18:36:31,453 - INFO - Processing container 1/4
+2025-09-18 18:36:31,461 - INFO - [OK] Found product box in container 1
+2025-09-18 18:36:31,561 - INFO - [SCREENSHOT] Screenshot saved: SD CARD EXCERIA 64GB_Softmenu_14040627.png
+2025-09-18 18:36:31,562 - WARNING - Missing or invalid data for field: Specifications
+2025-09-18 18:36:31,562 - WARNING - [ERROR] Invalid product data, skipping: SD CARD EXCERIA 64GB
+2025-09-18 18:36:31,562 - INFO - Processing container 2/4
+2025-09-18 18:36:31,569 - INFO - [OK] Found product box in container 2
+2025-09-18 18:36:31,641 - INFO - [SCREENSHOT] Screenshot saved: SD CARD EXCERIA 128GB_Softmenu_14040627.png
+2025-09-18 18:36:31,641 - WARNING - Missing or invalid data for field: Specifications
+2025-09-18 18:36:31,641 - WARNING - [ERROR] Invalid product data, skipping: SD CARD EXCERIA 128GB
+2025-09-18 18:36:31,642 - INFO - Processing container 3/4
+2025-09-18 18:36:31,648 - INFO - [OK] Found product box in container 3
+2025-09-18 18:36:31,741 - INFO - [SCREENSHOT] Screenshot saved: SD CARD EXCERIA 256GB_Softmenu_14040627.png
+2025-09-18 18:36:31,742 - WARNING - Missing or invalid data for field: Specifications
+2025-09-18 18:36:31,742 - WARNING - [ERROR] Invalid product data, skipping: SD CARD EXCERIA 256GB
+2025-09-18 18:36:31,742 - INFO - Processing container 4/4
+2025-09-18 18:36:31,747 - INFO - [OK] Found product box in container 4
+2025-09-18 18:36:31,825 - INFO - [SCREENSHOT] Screenshot saved: SD CARD EXCERIA PLUS 128GB_Softmenu_14040627.png
+2025-09-18 18:36:31,826 - WARNING - Missing or invalid data for field: Specifications
+2025-09-18 18:36:31,826 - WARNING - [ERROR] Invalid product data, skipping: SD CARD EXCERIA PLUS 128GB
+2025-09-18 18:36:31,856 - INFO - [SCREENSHOT] Screenshot saved: G321CQP E2_Softmenu_14040627.png
+2025-09-18 18:36:31,857 - INFO - [OK] Valid product added: G321CQP E2
+2025-09-18 18:36:32,255 - INFO - ====== WebDriver manager ======
+2025-09-18 18:36:32,895 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:36:32,931 - INFO - ====== WebDriver manager ======
+2025-09-18 18:36:33,005 - INFO - Found 9 product containers. Scraping...
+2025-09-18 18:36:33,006 - INFO - Processing container 1/9
+2025-09-18 18:36:33,016 - INFO - [OK] Found product box in container 1
+2025-09-18 18:36:33,127 - INFO - [SCREENSHOT] Screenshot saved: MicroSD CARD EXCERIA 256GB_Softmenu_14040627.png
+2025-09-18 18:36:33,127 - WARNING - Missing or invalid data for field: Specifications
+2025-09-18 18:36:33,127 - WARNING - [ERROR] Invalid product data, skipping: MicroSD CARD EXCERIA 256GB
+2025-09-18 18:36:33,128 - INFO - Processing container 2/9
+2025-09-18 18:36:33,137 - INFO - [OK] Found product box in container 2
+2025-09-18 18:36:33,154 - INFO - Driver [C:\Users\navid\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-18 18:36:33,249 - INFO - [SCREENSHOT] Screenshot saved: MicroSD CARD EXCERIA PLUS 32GB_Softmenu_14040627.png
+2025-09-18 18:36:33,250 - WARNING - Missing or invalid data for field: Specifications
+2025-09-18 18:36:33,251 - WARNING - [ERROR] Invalid product data, skipping: MicroSD CARD EXCERIA PLUS 32GB
+2025-09-18 18:36:33,251 - INFO - Processing container 3/9
+2025-09-18 18:36:33,268 - INFO - [OK] Found product box in container 3
+2025-09-18 18:36:33,276 - INFO - ====== WebDriver manager ======
+2025-09-18 18:36:33,317 - INFO - ====== WebDriver manager ======
+2025-09-18 18:36:33,395 - INFO - Found 13 product containers. Scraping...
+2025-09-18 18:36:33,396 - INFO - Processing container 1/13
+2025-09-18 18:36:33,404 - INFO - [OK] Found product box in container 1
+2025-09-18 18:36:33,410 - INFO - [SCREENSHOT] Screenshot saved: MicroSD CARD EXCERIA PLUS 64GB_Softmenu_14040627.png
+2025-09-18 18:36:33,410 - WARNING - Missing or invalid data for field: Specifications
+2025-09-18 18:36:33,410 - WARNING - [ERROR] Invalid product data, skipping: MicroSD CARD EXCERIA PLUS 64GB
+2025-09-18 18:36:33,410 - INFO - Processing container 4/9
+2025-09-18 18:36:33,417 - INFO - [OK] Found product box in container 4
+2025-09-18 18:36:33,507 - INFO - [SCREENSHOT] Screenshot saved: Flash USB 3.2 GEN1 U366 32 GB_Softmenu_14040627.png
+2025-09-18 18:36:33,508 - WARNING - Missing or invalid data for field: Specifications
+2025-09-18 18:36:33,508 - WARNING - [ERROR] Invalid product data, skipping: Flash USB 3.2 GEN1 U366 32 GB
+2025-09-18 18:36:33,508 - INFO - Processing container 2/13
+2025-09-18 18:36:33,515 - INFO - [OK] Found product box in container 2
+2025-09-18 18:36:33,530 - INFO - [SCREENSHOT] Screenshot saved: MicroSD CARD EXCERIA PLUS 128GB_Softmenu_14040627.png
+2025-09-18 18:36:33,530 - WARNING - Missing or invalid data for field: Specifications
+2025-09-18 18:36:33,530 - WARNING - [ERROR] Invalid product data, skipping: MicroSD CARD EXCERIA PLUS 128GB
+2025-09-18 18:36:33,531 - INFO - Processing container 5/9
+2025-09-18 18:36:33,540 - INFO - [OK] Found product box in container 5
+2025-09-18 18:36:33,627 - INFO - [SCREENSHOT] Screenshot saved: Flash USB 3.2 GEN1 U366 16GB_Softmenu_14040627.png
+2025-09-18 18:36:33,627 - WARNING - Missing or invalid data for field: Specifications
+2025-09-18 18:36:33,628 - WARNING - [ERROR] Invalid product data, skipping: Flash USB 3.2 GEN1 U366 16GB
+2025-09-18 18:36:33,628 - INFO - Processing container 3/13
+2025-09-18 18:36:33,636 - INFO - [OK] Found product box in container 3
+2025-09-18 18:36:33,662 - INFO - [SCREENSHOT] Screenshot saved: MicroSD CARD EXCERIA PLUS 1TB_Softmenu_14040627.png
+2025-09-18 18:36:33,663 - WARNING - Missing or invalid data for field: Specifications
+2025-09-18 18:36:33,663 - WARNING - [ERROR] Invalid product data, skipping: MicroSD CARD EXCERIA PLUS 1TB
+2025-09-18 18:36:33,663 - INFO - Processing container 6/9
+2025-09-18 18:36:33,672 - INFO - [OK] Found product box in container 6
+2025-09-18 18:36:33,687 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:36:33,747 - INFO - [SCREENSHOT] Screenshot saved: Flash USB 3.2 GEN1 U365 32GB_Softmenu_14040627.png
+2025-09-18 18:36:33,747 - WARNING - Missing or invalid data for field: Specifications
+2025-09-18 18:36:33,747 - WARNING - [ERROR] Invalid product data, skipping: Flash USB 3.2 GEN1 U365 32GB
+2025-09-18 18:36:33,747 - INFO - Processing container 4/13
+2025-09-18 18:36:33,756 - INFO - [OK] Found product box in container 4
+2025-09-18 18:36:33,777 - INFO - [SCREENSHOT] Screenshot saved: Ram Maya Micro SD Flash 64_Softmenu_14040627.png
+2025-09-18 18:36:33,778 - INFO - [OK] Valid product added: Ram Maya Micro SD Flash 64
+2025-09-18 18:36:33,780 - INFO - Processing container 7/9
+2025-09-18 18:36:33,790 - INFO - [OK] Found product box in container 7
+2025-09-18 18:36:33,897 - INFO - [SCREENSHOT] Screenshot saved: Flash USB 3.2 GEN1 U365 64GB_Softmenu_14040627.png
+2025-09-18 18:36:33,898 - WARNING - Missing or invalid data for field: Specifications
+2025-09-18 18:36:33,898 - WARNING - [ERROR] Invalid product data, skipping: Flash USB 3.2 GEN1 U365 64GB
+2025-09-18 18:36:33,898 - INFO - Processing container 5/13
+2025-09-18 18:36:33,909 - INFO - [OK] Found product box in container 5
+2025-09-18 18:36:33,910 - INFO - [SCREENSHOT] Screenshot saved: Ram Maya Micro SD Flash 128_Softmenu_14040627.png
+2025-09-18 18:36:33,911 - INFO - [OK] Valid product added: Ram Maya Micro SD Flash 128
+2025-09-18 18:36:33,911 - INFO - Processing container 8/9
+2025-09-18 18:36:33,923 - INFO - [OK] Found product box in container 8
+2025-09-18 18:36:34,027 - INFO - [SCREENSHOT] Screenshot saved: Ram Maya Micro SD Flash MSD 256_Softmenu_14040627.png
+2025-09-18 18:36:34,027 - INFO - [OK] Valid product added: Ram Maya Micro SD Flash MSD 256
+2025-09-18 18:36:34,028 - INFO - Processing container 9/9
+2025-09-18 18:36:34,029 - INFO - [SCREENSHOT] Screenshot saved: Flash USB 3.2 GEN1 U365 128GB_Softmenu_14040627.png
+2025-09-18 18:36:34,029 - WARNING - Missing or invalid data for field: Specifications
+2025-09-18 18:36:34,030 - WARNING - [ERROR] Invalid product data, skipping: Flash USB 3.2 GEN1 U365 128GB
+2025-09-18 18:36:34,030 - INFO - Processing container 6/13
+2025-09-18 18:36:34,036 - INFO - [OK] Found product box in container 9
+2025-09-18 18:36:34,040 - INFO - [OK] Found product box in container 6
+2025-09-18 18:36:34,141 - INFO - [SCREENSHOT] Screenshot saved: Ram Maya Micro SD Flash 512_Softmenu_14040627.png
+2025-09-18 18:36:34,142 - INFO - [OK] Valid product added: Ram Maya Micro SD Flash 512
+2025-09-18 18:36:34,143 - INFO - [SCREENSHOT] Screenshot saved: Flash USB 3.2 GEN1 U301 16GB_Softmenu_14040627.png
+2025-09-18 18:36:34,143 - WARNING - Missing or invalid data for field: Specifications
+2025-09-18 18:36:34,143 - WARNING - [ERROR] Invalid product data, skipping: Flash USB 3.2 GEN1 U301 16GB
+2025-09-18 18:36:34,144 - INFO - Processing container 7/13
+2025-09-18 18:36:34,152 - INFO - [OK] Found product box in container 7
+2025-09-18 18:36:34,165 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:36:34,209 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:36:34,262 - INFO - [SCREENSHOT] Screenshot saved: Flash USB 3.2 GEN1 U301 32GB_Softmenu_14040627.png
+2025-09-18 18:36:34,263 - WARNING - Missing or invalid data for field: Specifications
+2025-09-18 18:36:34,263 - WARNING - [ERROR] Invalid product data, skipping: Flash USB 3.2 GEN1 U301 32GB
+2025-09-18 18:36:34,263 - INFO - Processing container 8/13
+2025-09-18 18:36:34,269 - INFO - [OK] Found product box in container 8
+2025-09-18 18:36:34,376 - INFO - [SCREENSHOT] Screenshot saved: Flash USB 2.0 U202 64GB_Softmenu_14040627.png
+2025-09-18 18:36:34,376 - INFO - [OK] Valid product added: Flash USB 2.0 U202 64GB
+2025-09-18 18:36:34,376 - INFO - Processing container 9/13
+2025-09-18 18:36:34,384 - INFO - [OK] Found product box in container 9
+2025-09-18 18:36:34,490 - INFO - [SCREENSHOT] Screenshot saved: Maya USB flash memory MF B64_Softmenu_14040627.png
+2025-09-18 18:36:34,490 - INFO - [OK] Valid product added: Maya USB flash memory MF B64
+2025-09-18 18:36:34,490 - INFO - Processing container 10/13
+2025-09-18 18:36:34,498 - INFO - [OK] Found product box in container 10
+2025-09-18 18:36:34,624 - INFO - [SCREENSHOT] Screenshot saved: Maya flash MF B 128_Softmenu_14040627.png
+2025-09-18 18:36:34,624 - INFO - [OK] Valid product added: Maya flash MF B 128
+2025-09-18 18:36:34,624 - INFO - Processing container 11/13
+2025-09-18 18:36:34,632 - INFO - [OK] Found product box in container 11
+2025-09-18 18:36:34,793 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:36:36,329 - INFO - ====== WebDriver manager ======
+2025-09-18 18:36:37,103 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:36:37,146 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:36:37,901 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:36:38,658 - INFO - Driver [C:\Users\navid\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-18 18:36:39,298 - INFO - Driver [C:\Users\navid\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-18 18:36:39,424 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:36:39,706 - INFO - Driver [C:\Users\navid\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-18 18:36:41,271 - INFO - Get LATEST chromedriver version for google-chrome
+2025-09-18 18:36:42,672 - INFO - Driver [C:\Users\navid\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-18 18:36:43,460 - INFO - Driver [C:\Users\navid\.wdm\drivers\chromedriver\win64\140.0.7339.185\chromedriver.exe] found in cache
+2025-09-18 18:36:44,180 - WARNING - No products found on Storage Devices/External HDDS (Timeout waiting for div.itemsMenu). Error: Message: timeout: Timed out receiving message from renderer: 4.233
+  (Session info: chrome=140.0.7339.128)
+Stacktrace:
+	GetHandleVerifier [0x0xda0c13+66051]
+	GetHandleVerifier [0x0xda0c54+66116]
+	(No symbol) [0x0xb7db33]
+	(No symbol) [0x0xb6e364]
+	(No symbol) [0x0xb6e09a]
+	(No symbol) [0x0xb6bfa0]
+	(No symbol) [0x0xb6ca87]
+	(No symbol) [0x0xb796ae]
+	(No symbol) [0x0xb8b055]
+	(No symbol) [0x0xb90c06]
+	(No symbol) [0x0xb6d106]
+	(No symbol) [0x0xb8adbe]
+	(No symbol) [0x0xc0bb30]
+	(No symbol) [0x0xbe9d86]
+	(No symbol) [0x0xbbb53e]
+	(No symbol) [0x0xbbc414]
+	GetHandleVerifier [0x0xfe8a13+2457603]
+	GetHandleVerifier [0x0xfe39d2+2437058]
+	GetHandleVerifier [0x0xdc97f2+232930]
+	GetHandleVerifier [0x0xdb9a18+167944]
+	GetHandleVerifier [0x0xdc092d+196381]
+	GetHandleVerifier [0x0xda8ee8+99544]
+	GetHandleVerifier [0x0xda9082+99954]
+	GetHandleVerifier [0x0xd9322a+10266]
+	BaseThreadInitThunk [0x0x75be5d49+25]
+	RtlInitializeExceptionChain [0x0x77d2d6db+107]
+	RtlGetAppContainerNamedObjectPath [0x0x77d2d661+561]
+
+2025-09-18 18:36:44,812 - INFO - [SCREENSHOT] Screenshot saved: U366 128GB_Softmenu_14040627.png
+2025-09-18 18:36:44,813 - WARNING - Missing or invalid data for field: Specifications
+2025-09-18 18:36:44,813 - WARNING - [ERROR] Invalid product data, skipping: U366 128GB
+2025-09-18 18:36:44,813 - INFO - Processing container 12/13
+2025-09-18 18:36:44,819 - INFO - [OK] Found product box in container 12
+2025-09-18 18:36:44,889 - INFO - [SCREENSHOT] Screenshot saved: U202 128GB_Softmenu_14040627.png
+2025-09-18 18:36:44,889 - WARNING - Missing or invalid data for field: Specifications
+2025-09-18 18:36:44,889 - WARNING - [ERROR] Invalid product data, skipping: U202 128GB
+2025-09-18 18:36:44,889 - INFO - Processing container 13/13
+2025-09-18 18:36:44,896 - INFO - [OK] Found product box in container 13
+2025-09-18 18:36:47,978 - INFO - Found 10 product containers. Scraping...
+2025-09-18 18:36:47,978 - INFO - Processing container 1/10
+2025-09-18 18:36:47,986 - INFO - [OK] Found product box in container 1
+2025-09-18 18:36:48,094 - INFO - [SCREENSHOT] Screenshot saved: HDD Toshiba 3_5 6TB_Softmenu_14040627.png
+2025-09-18 18:36:48,095 - INFO - [OK] Valid product added: HDD Toshiba 3/5 6TB
+2025-09-18 18:36:48,095 - INFO - Processing container 2/10
+2025-09-18 18:36:48,105 - INFO - [OK] Found product box in container 2
+2025-09-18 18:36:48,192 - INFO - [SCREENSHOT] Screenshot saved: HDD Toshiba 3.5 1TB_Softmenu_14040627.png
+2025-09-18 18:36:48,192 - INFO - [OK] Valid product added: HDD Toshiba 3.5 1TB
+2025-09-18 18:36:48,192 - INFO - Processing container 3/10
+2025-09-18 18:36:48,198 - INFO - [OK] Found product box in container 3
+2025-09-18 18:36:48,296 - INFO - [SCREENSHOT] Screenshot saved: HDD TOSHIBA 3.5 MG SATA 12.0 TB_Softmenu_14040627.png
+2025-09-18 18:36:48,296 - INFO - [OK] Valid product added: HDD TOSHIBA 3.5 MG SATA 12.0 TB
+2025-09-18 18:36:48,296 - INFO - Processing container 4/10
+2025-09-18 18:36:48,305 - INFO - [OK] Found product box in container 4
+2025-09-18 18:36:48,346 - INFO - Found 9 product containers. Scraping...
+2025-09-18 18:36:48,346 - INFO - Processing container 1/9
+2025-09-18 18:36:48,354 - INFO - [OK] Found product box in container 1
+2025-09-18 18:36:48,409 - INFO - [SCREENSHOT] Screenshot saved: HDD Toshiba MG SATA 3.5 18.0 TB_Softmenu_14040627.png
+2025-09-18 18:36:48,409 - INFO - [OK] Valid product added: HDD Toshiba MG SATA 3.5 18.0 TB
+2025-09-18 18:36:48,409 - INFO - Processing container 5/10
+2025-09-18 18:36:48,415 - INFO - [OK] Found product box in container 5
+2025-09-18 18:36:48,461 - INFO - [SCREENSHOT] Screenshot saved: Maya Portable SSD 250GB_Softmenu_14040627.png
+2025-09-18 18:36:48,461 - INFO - [OK] Valid product added: Maya Portable SSD 250GB
+2025-09-18 18:36:48,461 - INFO - Processing container 2/9
+2025-09-18 18:36:48,468 - INFO - [OK] Found product box in container 2
+2025-09-18 18:36:48,492 - INFO - [SCREENSHOT] Screenshot saved: HDD TOSHIBA MG SATA 3.5 14.0 TB_Softmenu_14040627.png
+2025-09-18 18:36:48,492 - INFO - [OK] Valid product added: HDD TOSHIBA MG SATA 3.5 14.0 TB
+2025-09-18 18:36:48,492 - INFO - Processing container 6/10
+2025-09-18 18:36:48,499 - INFO - [OK] Found product box in container 6
+2025-09-18 18:36:48,558 - INFO - [SCREENSHOT] Screenshot saved: Maya Portable SSD 500GB_Softmenu_14040627.png
+2025-09-18 18:36:48,558 - INFO - [OK] Valid product added: Maya Portable SSD 500GB
+2025-09-18 18:36:48,558 - INFO - Processing container 3/9
+2025-09-18 18:36:48,565 - INFO - [OK] Found product box in container 3
+2025-09-18 18:36:48,590 - INFO - [SCREENSHOT] Screenshot saved: HDD TOSHIBA MG SAS 3.5 10.0TB_Softmenu_14040627.png
+2025-09-18 18:36:48,590 - INFO - [OK] Valid product added: HDD TOSHIBA MG SAS 3.5 10.0TB
+2025-09-18 18:36:48,590 - INFO - Processing container 7/10
+2025-09-18 18:36:48,596 - INFO - [OK] Found product box in container 7
+2025-09-18 18:36:48,662 - INFO - [SCREENSHOT] Screenshot saved: Maya Portable SSD 1TB_Softmenu_14040627.png
+2025-09-18 18:36:48,662 - INFO - [OK] Valid product added: Maya Portable SSD 1TB
+2025-09-18 18:36:48,662 - INFO - Processing container 4/9
+2025-09-18 18:36:48,681 - INFO - [OK] Found product box in container 4
+2025-09-18 18:36:48,694 - INFO - [SCREENSHOT] Screenshot saved: HDD TOSHIBA MG SAS 3.5 12.0_Softmenu_14040627.png
+2025-09-18 18:36:48,694 - INFO - [OK] Valid product added: HDD TOSHIBA MG SAS 3.5 12.0
+2025-09-18 18:36:48,694 - INFO - Processing container 8/10
+2025-09-18 18:36:48,703 - INFO - [OK] Found product box in container 8
+2025-09-18 18:36:48,795 - INFO - [SCREENSHOT] Screenshot saved: HDD TOSHIBA S300 3.5 10.0 TB_Softmenu_14040627.png
+2025-09-18 18:36:48,796 - INFO - [OK] Valid product added: HDD TOSHIBA S300 3.5 10.0 TB
+2025-09-18 18:36:48,796 - INFO - Processing container 9/10
+2025-09-18 18:36:48,805 - INFO - [OK] Found product box in container 9
+2025-09-18 18:36:48,808 - INFO - [SCREENSHOT] Screenshot saved: Maya Portable SSD 2TB_Softmenu_14040627.png
+2025-09-18 18:36:48,808 - INFO - [OK] Valid product added: Maya Portable SSD 2TB
+2025-09-18 18:36:48,809 - INFO - Processing container 5/9
+2025-09-18 18:36:48,815 - INFO - [OK] Found product box in container 5
+2025-09-18 18:36:48,908 - INFO - [SCREENSHOT] Screenshot saved: HDD TOSHIBA S300 3.5 8.00TB_Softmenu_14040627.png
+2025-09-18 18:36:48,909 - INFO - [OK] Valid product added: HDD TOSHIBA S300 3.5 8.00TB
+2025-09-18 18:36:48,909 - INFO - Processing container 10/10
+2025-09-18 18:36:48,916 - INFO - [OK] Found product box in container 10
+2025-09-18 18:36:48,928 - INFO - [SCREENSHOT] Screenshot saved: Kioxia Portable SSD 500GB_Softmenu_14040627.png
+2025-09-18 18:36:48,928 - INFO - [OK] Valid product added: Kioxia Portable SSD 500GB
+2025-09-18 18:36:48,928 - INFO - Processing container 6/9
+2025-09-18 18:36:48,937 - INFO - [OK] Found product box in container 6
+2025-09-18 18:36:48,956 - INFO - Found 17 product containers. Scraping...
+2025-09-18 18:36:48,956 - INFO - Processing container 1/17
+2025-09-18 18:36:48,966 - INFO - [OK] Found product box in container 1
+2025-09-18 18:36:49,009 - INFO - [SCREENSHOT] Screenshot saved: HDD TOSHIBA MG SATA 3.5 20.0 TB_Softmenu_14040627.png
+2025-09-18 18:36:49,010 - INFO - [OK] Valid product added: HDD TOSHIBA MG SATA 3.5 20.0 TB
+2025-09-18 18:36:49,039 - INFO - [SCREENSHOT] Screenshot saved: Kioxia Portable SSD 1TB_Softmenu_14040627.png
+2025-09-18 18:36:49,040 - INFO - [OK] Valid product added: Kioxia Portable SSD 1TB
+2025-09-18 18:36:49,040 - INFO - Processing container 7/9
+2025-09-18 18:36:49,046 - INFO - [OK] Found product box in container 7
+2025-09-18 18:36:49,092 - INFO - [SCREENSHOT] Screenshot saved: SSD TOSHIBA KIOXIA M2 500 GB EXCERIA PCIE_Softmenu_14040627.png
+2025-09-18 18:36:49,092 - WARNING - Missing or invalid data for field: Specifications
+2025-09-18 18:36:49,092 - WARNING - [ERROR] Invalid product data, skipping: SSD TOSHIBA KIOXIA M2 500 GB EXCERIA PCIE
+2025-09-18 18:36:49,092 - INFO - Processing container 2/17
+2025-09-18 18:36:49,099 - INFO - [OK] Found product box in container 2
+2025-09-18 18:36:49,140 - INFO - [SCREENSHOT] Screenshot saved: Kioxia Portable SSD 2TB_Softmenu_14040627.png
+2025-09-18 18:36:49,141 - INFO - [OK] Valid product added: Kioxia Portable SSD 2TB
+2025-09-18 18:36:49,141 - INFO - Processing container 8/9
+2025-09-18 18:36:49,148 - INFO - [OK] Found product box in container 8
+2025-09-18 18:36:49,196 - INFO - [SCREENSHOT] Screenshot saved: SSD TOSHIBA KIOXIA M2 1TB EXCERIA G2 PCIE_Softmenu_14040627.png
+2025-09-18 18:36:49,196 - WARNING - Missing or invalid data for field: Specifications
+2025-09-18 18:36:49,196 - WARNING - [ERROR] Invalid product data, skipping: SSD TOSHIBA KIOXIA M2 1TB EXCERIA G2 PCIE
+2025-09-18 18:36:49,197 - INFO - Processing container 3/17
+2025-09-18 18:36:49,207 - INFO - [OK] Found product box in container 3
+2025-09-18 18:36:49,257 - INFO - [SCREENSHOT] Screenshot saved: MSI Data MAG 1TB 20GBps_Softmenu_14040627.png
+2025-09-18 18:36:49,257 - WARNING - Missing or invalid data for field: Specifications
+2025-09-18 18:36:49,258 - WARNING - [ERROR] Invalid product data, skipping: MSI Data MAG 1TB 20GBps
+2025-09-18 18:36:49,258 - INFO - Processing container 9/9
+2025-09-18 18:36:49,265 - INFO - [OK] Found product box in container 9
+2025-09-18 18:36:49,326 - INFO - [SCREENSHOT] Screenshot saved: SSD Maya M2 1TB_Softmenu_14040627.png
+2025-09-18 18:36:49,328 - INFO - [OK] Valid product added: SSD Maya M2 1TB
+2025-09-18 18:36:49,330 - INFO - Processing container 4/17
+2025-09-18 18:36:49,339 - INFO - [OK] Found product box in container 4
+2025-09-18 18:36:49,374 - INFO - [SCREENSHOT] Screenshot saved: MSI Data MAG 2TB 20GBps_Softmenu_14040627.png
+2025-09-18 18:36:49,374 - WARNING - Missing or invalid data for field: Specifications
+2025-09-18 18:36:49,375 - WARNING - [ERROR] Invalid product data, skipping: MSI Data MAG 2TB 20GBps
+2025-09-18 18:36:49,423 - INFO - [SCREENSHOT] Screenshot saved: SSD Maya M2 512GB_Softmenu_14040627.png
+2025-09-18 18:36:49,423 - INFO - [OK] Valid product added: SSD Maya M2 512GB
+2025-09-18 18:36:49,424 - INFO - Processing container 5/17
+2025-09-18 18:36:49,430 - INFO - [OK] Found product box in container 5
+2025-09-18 18:36:49,524 - INFO - [SCREENSHOT] Screenshot saved: Spatium M450 500GB_Softmenu_14040627.png
+2025-09-18 18:36:49,524 - INFO - [OK] Valid product added: Spatium M450 500GB
+2025-09-18 18:36:49,524 - INFO - Processing container 6/17
+2025-09-18 18:36:49,531 - INFO - [OK] Found product box in container 6
+2025-09-18 18:36:49,624 - INFO - [SCREENSHOT] Screenshot saved: Spatium M570 2TB_Softmenu_14040627.png
+2025-09-18 18:36:49,624 - INFO - [OK] Valid product added: Spatium M570 2TB
+2025-09-18 18:36:49,625 - INFO - Processing container 7/17
+2025-09-18 18:36:49,630 - INFO - [OK] Found product box in container 7
+2025-09-18 18:36:49,740 - INFO - [SCREENSHOT] Screenshot saved: SPATIUM M2 M482 2TB_Softmenu_14040627.png
+2025-09-18 18:36:49,740 - INFO - [OK] Valid product added: SPATIUM M2 M482 2TB
+2025-09-18 18:36:49,741 - INFO - Processing container 8/17
+2025-09-18 18:36:49,745 - INFO - [OK] Found product box in container 8
+2025-09-18 18:36:49,874 - INFO - [SCREENSHOT] Screenshot saved: SPATIUM M480 Pro 1TB_Softmenu_14040627.png
+2025-09-18 18:36:49,874 - INFO - [OK] Valid product added: SPATIUM M480 Pro 1TB
+2025-09-18 18:36:49,874 - INFO - Processing container 9/17
+2025-09-18 18:36:49,880 - INFO - [OK] Found product box in container 9
+2025-09-18 18:36:49,959 - INFO - [SCREENSHOT] Screenshot saved: SPATIUM M480 Pro 2TB_Softmenu_14040627.png
+2025-09-18 18:36:49,959 - INFO - [OK] Valid product added: SPATIUM M480 Pro 2TB
+2025-09-18 18:36:49,959 - INFO - Processing container 10/17
+2025-09-18 18:36:49,966 - INFO - [OK] Found product box in container 10
+2025-09-18 18:36:50,006 - INFO - Found 4 product containers. Scraping...
+2025-09-18 18:36:50,006 - INFO - Processing container 1/4
+2025-09-18 18:36:50,014 - INFO - [OK] Found product box in container 1
+2025-09-18 18:36:50,059 - INFO - [SCREENSHOT] Screenshot saved: SPATIUM M480 pro 4TB_Softmenu_14040627.png
+2025-09-18 18:36:50,059 - INFO - [OK] Valid product added: SPATIUM M480 pro 4TB
+2025-09-18 18:36:50,059 - INFO - Processing container 11/17
+2025-09-18 18:36:50,068 - INFO - [OK] Found product box in container 11
+2025-09-18 18:36:50,127 - INFO - [SCREENSHOT] Screenshot saved: Asus ROG Strix X870-A Gaming-Wifi_Softmenu_14040627.png
+2025-09-18 18:36:50,128 - WARNING - Missing or invalid data for field: Specifications
+2025-09-18 18:36:50,128 - WARNING - [ERROR] Invalid product data, skipping: Asus ROG Strix X870-A Gaming-Wifi
+2025-09-18 18:36:50,128 - INFO - Processing container 2/4
+2025-09-18 18:36:50,136 - INFO - [OK] Found product box in container 2
+2025-09-18 18:36:50,227 - INFO - [SCREENSHOT] Screenshot saved: Asus Prime B840 Plus-Wifi + Ryzen 5 8600G_Softmenu_14040627.png
+2025-09-18 18:36:50,228 - WARNING - Missing or invalid data for field: Specifications
+2025-09-18 18:36:50,228 - WARNING - [ERROR] Invalid product data, skipping: Asus Prime B840 Plus-Wifi + Ryzen 5 8600G
+2025-09-18 18:36:50,228 - INFO - Processing container 3/4
+2025-09-18 18:36:50,235 - INFO - [OK] Found product box in container 3
+2025-09-18 18:36:50,327 - INFO - [SCREENSHOT] Screenshot saved: Asus TUF X670E-Plus - Wifi + Ryzen 5 9600X_Softmenu_14040627.png
+2025-09-18 18:36:50,327 - WARNING - Missing or invalid data for field: Specifications
+2025-09-18 18:36:50,327 - WARNING - [ERROR] Invalid product data, skipping: Asus TUF X670E-Plus - Wifi + Ryzen 5 9600X
+2025-09-18 18:36:50,328 - INFO - Processing container 4/4
+2025-09-18 18:36:50,336 - INFO - [OK] Found product box in container 4
+2025-09-18 18:36:50,430 - INFO - [SCREENSHOT] Screenshot saved: ROG Strix Crosshair X670E Hero + Ryzen 9 9950X_Softmenu_14040627.png
+2025-09-18 18:36:50,430 - WARNING - Missing or invalid data for field: Specifications
+2025-09-18 18:36:50,430 - WARNING - [ERROR] Invalid product data, skipping: ROG Strix Crosshair X670E Hero + Ryzen 9 9950X
+2025-09-18 18:36:51,875 - INFO - Found 7 product containers. Scraping...
+2025-09-18 18:36:51,876 - INFO - Processing container 1/7
+2025-09-18 18:36:51,885 - INFO - [OK] Found product box in container 1
+2025-09-18 18:36:51,993 - INFO - [SCREENSHOT] Screenshot saved: SSD TOSHIBA KIOXIA 2.5 480GB EXCERIA SATA_Softmenu_14040627.png
+2025-09-18 18:36:51,993 - INFO - [OK] Valid product added: SSD TOSHIBA KIOXIA 2.5 480GB EXCERIA SATA
+2025-09-18 18:36:51,994 - INFO - Processing container 2/7
+2025-09-18 18:36:51,998 - INFO - [OK] Found product box in container 2
+2025-09-18 18:36:52,114 - INFO - [SCREENSHOT] Screenshot saved: SPATIUM S270 240GB_Softmenu_14040627.png
+2025-09-18 18:36:52,114 - INFO - [OK] Valid product added: SPATIUM S270 240GB
+2025-09-18 18:36:52,114 - INFO - Processing container 3/7
+2025-09-18 18:36:52,123 - INFO - [OK] Found product box in container 3
+2025-09-18 18:36:52,210 - INFO - [SCREENSHOT] Screenshot saved: SPATIUM S270 960GB_Softmenu_14040627.png
+2025-09-18 18:36:52,210 - INFO - [OK] Valid product added: SPATIUM S270 960GB
+2025-09-18 18:36:52,211 - INFO - Processing container 4/7
+2025-09-18 18:36:52,218 - INFO - [OK] Found product box in container 4
+2025-09-18 18:36:52,306 - INFO - [SCREENSHOT] Screenshot saved: Maya Sata SSD 1TB_Softmenu_14040627.png
+2025-09-18 18:36:52,306 - WARNING - Missing or invalid data for field: Specifications
+2025-09-18 18:36:52,306 - WARNING - [ERROR] Invalid product data, skipping: Maya Sata SSD 1TB
+2025-09-18 18:36:52,306 - INFO - Processing container 5/7
+2025-09-18 18:36:52,312 - INFO - [OK] Found product box in container 5
+2025-09-18 18:36:52,355 - WARNING - Failed to take screenshot for AIO MSI MODERN AM242P 13M (Touch). Error: Message: timeout: Timed out receiving message from renderer: 10.000
+  (Session info: chrome=140.0.7339.128)
+Stacktrace:
+	GetHandleVerifier [0x0xda0c13+66051]
+	GetHandleVerifier [0x0xda0c54+66116]
+	(No symbol) [0x0xb7db33]
+	(No symbol) [0x0xb6e364]
+	(No symbol) [0x0xb6e09a]
+	(No symbol) [0x0xb6bfa0]
+	(No symbol) [0x0xb6ca87]
+	(No symbol) [0x0xb8bb9a]
+	(No symbol) [0x0xbc4c44]
+	(No symbol) [0x0xbe9f8c]
+	(No symbol) [0x0xbbcd94]
+	(No symbol) [0x0xbea144]
+	(No symbol) [0x0xc0b7f1]
+	(No symbol) [0x0xbe9d86]
+	(No symbol) [0x0xbbb53e]
+	(No symbol) [0x0xbbc414]
+	GetHandleVerifier [0x0xfe8a13+2457603]
+	GetHandleVerifier [0x0xfe39d2+2437058]
+	GetHandleVerifier [0x0xdc97f2+232930]
+	GetHandleVerifier [0x0xdb9a18+167944]
+	GetHandleVerifier [0x0xdc092d+196381]
+	GetHandleVerifier [0x0xda8ee8+99544]
+	GetHandleVerifier [0x0xda9082+99954]
+	GetHandleVerifier [0x0xd9322a+10266]
+	BaseThreadInitThunk [0x0x75be5d49+25]
+	RtlInitializeExceptionChain [0x0x77d2d6db+107]
+	RtlGetAppContainerNamedObjectPath [0x0x77d2d661+561]
+
+2025-09-18 18:36:52,356 - WARNING - Screenshot failed for product: AIO MSI MODERN AM242P 13M (Touch)
+2025-09-18 18:36:52,356 - WARNING - [ERROR] Invalid product data, skipping: AIO MSI MODERN AM242P 13M (Touch)
+2025-09-18 18:36:52,356 - INFO - Processing container 12/13
+2025-09-18 18:36:52,363 - INFO - [OK] Found product box in container 12
+2025-09-18 18:36:52,392 - INFO - [SCREENSHOT] Screenshot saved: Maya Sata SSD 512GB_Softmenu_14040627.png
+2025-09-18 18:36:52,393 - WARNING - Missing or invalid data for field: Specifications
+2025-09-18 18:36:52,393 - WARNING - [ERROR] Invalid product data, skipping: Maya Sata SSD 512GB
+2025-09-18 18:36:52,393 - INFO - Processing container 6/7
+2025-09-18 18:36:52,402 - INFO - [OK] Found product box in container 6
+2025-09-18 18:36:52,508 - INFO - [SCREENSHOT] Screenshot saved: Maya Sata SSD 256GB_Softmenu_14040627.png
+2025-09-18 18:36:52,508 - WARNING - Missing or invalid data for field: Specifications
+2025-09-18 18:36:52,508 - WARNING - [ERROR] Invalid product data, skipping: Maya Sata SSD 256GB
+2025-09-18 18:36:52,508 - INFO - Processing container 7/7
+2025-09-18 18:36:52,516 - INFO - [OK] Found product box in container 7
+2025-09-18 18:36:52,611 - INFO - [SCREENSHOT] Screenshot saved: Spatium S270 480GB 2.5 SATA SSD_Softmenu_14040627.png
+2025-09-18 18:36:52,612 - INFO - [OK] Valid product added: Spatium S270 480GB 2.5 SATA SSD
